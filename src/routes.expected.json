@@ -1,9 +1,9 @@
 {
   "engine": "Sculta --strict clearance",
-  "objects": 60753,
+  "objects": 71621,
   "garden_walk": 13,
   "garden_floor": 342,
-  "queries": 9404,
+  "queries": 10413,
   "paths": 500,
   "walk": 1680,
   "floor": 7374,

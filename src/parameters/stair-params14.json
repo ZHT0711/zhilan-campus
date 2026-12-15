@@ -1,0 +1,13 @@
+{
+  "photo_index": 11,
+  "located_to_corner": false,
+  "surveyed": false,
+  "compass_petals": 6,
+  "edge_ratio": 0.13091,
+  "south_width_m": 1.626,
+  "north_width_m": 1.72,
+  "south_edge_m": 0.21285965999999998,
+  "north_edge_m": 0.22516519999999998,
+  "four_corner_detail_reuse": "unverified estimate from one photograph",
+  "first_flight_directions": "not confirmed by a floor plan"
+}

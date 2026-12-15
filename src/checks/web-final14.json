@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "html_sha256": "6a14cb7e5e59062d147bf7e5f53639ddd5a64287dd7cb1f22d29fd34cc5d2259",
+  "desktop_3d_views": 75,
+  "gallery_counts": {
+    "desktop": 75,
+    "touch": 75,
+    "fallback": 75
+  },
+  "narrow_camera_checks": 89,
+  "maximum_eye_error": 1.4471481790678808e-09,
+  "resize_eye_displacement": 0,
+  "download_match": true,
+  "fallback_download_match": true,
+  "browser_version": "159.0.8154.59",
+  "errors": [],
+  "limitations": [
+    "touchscreen simulated, no physical phone",
+    "not a measured accuracy guarantee"
+  ]
+}

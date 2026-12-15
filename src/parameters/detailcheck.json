@@ -1,0 +1,11 @@
+{
+  "Campus": 71621,
+  "Block": 24825,
+  "Gate": 1061,
+  "Emblem": 82,
+  "North": 3833,
+  "Annex": 5085,
+  "Title": 107,
+  "mount": "query: clearance(p0, p160): CONTACT (min_dist=0.0000, aabb_gap=[-19.472,0.000,-1.817])",
+  "FrontLinks": 758
+}

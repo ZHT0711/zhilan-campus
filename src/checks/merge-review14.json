@@ -1,0 +1,113 @@
+{
+  "applied": true,
+  "changes": [
+    {
+      "task": "gym",
+      "file": "facades.py",
+      "patch": "MERGE.patch"
+    },
+    {
+      "task": "gym",
+      "file": "gym14.py",
+      "patch": "MERGE.patch"
+    },
+    {
+      "task": "gym",
+      "file": "site_source.py",
+      "patch": "MERGE.patch"
+    },
+    {
+      "task": "gallery",
+      "file": "culture.py",
+      "patch": "merge14.patch"
+    },
+    {
+      "task": "gallery",
+      "file": "teaching_source.py",
+      "patch": "merge14.patch"
+    },
+    {
+      "task": "angles",
+      "file": "angles_source.py",
+      "patch": "angles14.patch"
+    },
+    {
+      "task": "dorm",
+      "file": "wings_source.py",
+      "patch": "dorm14.patch"
+    },
+    {
+      "task": "gate",
+      "file": "entry_source.py",
+      "patch": "entry14.patch"
+    },
+    {
+      "task": "chengyun",
+      "file": "chengyun_source.py",
+      "patch": "chengyun.patch"
+    },
+    {
+      "task": "gate",
+      "file": "gate14.py"
+    },
+    {
+      "task": "courtyard",
+      "file": "court14.py"
+    },
+    {
+      "task": "courtyard",
+      "file": "gold-runs14.json"
+    }
+  ],
+  "files": {
+    "facades.py": {
+      "before": "6a97070a562c315a84566877739243326f4a47c804deab0ef1d1d3994679b775",
+      "after": "42ef3c9d954a3c86675b0cfca7701336cce51b2ee167d036e7ffe1ebbef8f738"
+    },
+    "gym14.py": {
+      "before": null,
+      "after": "8b246204c76553e7107c7afc82c3cd391236bba473998bc10d8f5a64d925a45e"
+    },
+    "site_source.py": {
+      "before": "3f35bfab929090e7de70808094a8db112bf93ed137eb82b25ddabeec90a2e313",
+      "after": "a88c7853e4b2172e947b069a0d93f2b8007b039b757f66f00ac5a92104011ac5"
+    },
+    "culture.py": {
+      "before": "7d7ae3465bff09bb965fef85557e0f487524fc3ef100a77b2fa13ab759bc7516",
+      "after": "cc44483dc453e378678850c6a40f739b05f83a67405a86491a57a983e2577079"
+    },
+    "teaching_source.py": {
+      "before": "b89fa8e81874a9aca8392ed88f66b057555293d8ac04c38207ebddee1dc8f4e7",
+      "after": "ee229a9aed2fde12a4a0889bb73e5a9b5fe51918224bcd311c5168fc03ab0098"
+    },
+    "angles_source.py": {
+      "before": "b2046139361119e595a7261bb45659b899d447096b65c108d78f258d2b1c5556",
+      "after": "1fc2c0fcf553d8583a4247f95b5d6a895c6026bf9198719627b2b291b84c4588"
+    },
+    "wings_source.py": {
+      "before": "67578e8e0238a7990c4884ff1d967975797cb40348de3ef421738af28ba5a805",
+      "after": "47d0675187e6fcaa3a0c1d1f79d07c98b1a0f8281b40ef20670c9ef682f9de94"
+    },
+    "entry_source.py": {
+      "before": "4527f58941a17dbae39f6f42d2ac0f5bfea5c56df29bfd7756c09ea2dd1556ce",
+      "after": "ee34115c352eac1207c92cbc1018948ba56cc7648d8570e53e35846a9d1f50eb"
+    },
+    "chengyun_source.py": {
+      "before": "2ca3ce7998a9d3af5ed54c2ec028a25817070009b6d1c3185583e10d9ea961ff",
+      "after": "764ca8ede6bfc910585b03f23bf3c5074709d32c8e3f94d3c24eebf052f85bd1"
+    },
+    "gate14.py": {
+      "before": null,
+      "after": "d95c025b4d3f28f6e9bcc7209f1a3cbeb3f9b3786bef62535f3eb5ace77f4c4e"
+    },
+    "court14.py": {
+      "before": null,
+      "after": "b57daa84b68b42beeb016b7c6c5fce4773157f6e376b34ecf8eecc20e1d893a9"
+    },
+    "gold-runs14.json": {
+      "before": null,
+      "after": "bbcaa8d7b12786a65febcfc9884459830e0481fb3c84e2ff1cfa81ed8663fa3f"
+    }
+  },
+  "festival_layer_preserved": true
+}

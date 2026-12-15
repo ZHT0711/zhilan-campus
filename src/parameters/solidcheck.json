@@ -1,0 +1,51 @@
+{
+  "Campus办公楼连续主体": {
+    "vertices": 52,
+    "triangles": 108,
+    "components": 1,
+    "open_edges": 0
+  },
+  "Campus办公楼通长屋面": {
+    "vertices": 20,
+    "triangles": 36,
+    "components": 1,
+    "open_edges": 0
+  },
+  "Campus图书馆连续主体": {
+    "vertices": 44,
+    "triangles": 84,
+    "components": 1,
+    "open_edges": 0
+  },
+  "Campus图书馆通长屋面": {
+    "vertices": 20,
+    "triangles": 36,
+    "components": 1,
+    "open_edges": 0
+  },
+  "Office办公楼连续主体": {
+    "vertices": 52,
+    "triangles": 108,
+    "components": 1,
+    "open_edges": 0
+  },
+  "Office办公楼通长屋面": {
+    "vertices": 20,
+    "triangles": 36,
+    "components": 1,
+    "open_edges": 0
+  },
+  "Library图书馆连续主体": {
+    "vertices": 44,
+    "triangles": 84,
+    "components": 1,
+    "open_edges": 0
+  },
+  "Library图书馆通长屋面": {
+    "vertices": 20,
+    "triangles": 36,
+    "components": 1,
+    "open_edges": 0
+  },
+  "court": "query: clearance(a, b): CLEAR min_dist=1.4386 closest_a=[119.732,22.700,0.150] closest_b=[119.732,21.261,0.150]"
+}

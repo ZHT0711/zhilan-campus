@@ -1,0 +1,86 @@
+{
+  "strict_improvement": {
+    "x_MAE_percent_width": false,
+    "window_head_MAE_px": true,
+    "roof_MAE_px": true,
+    "outer_banner_hem_MAE_px": true
+  },
+  "photo": "user_refs/main.jpg",
+  "width_px": 1706,
+  "height_px": 1280,
+  "assumptions": "scaled to a 62 m facade and 3.55 m pitch, symmetric, fitted landmarks only",
+  "top_row_x": [
+    216,
+    302,
+    320,
+    405,
+    470,
+    552,
+    570,
+    650,
+    713,
+    793,
+    943,
+    1019,
+    1079,
+    1153,
+    1169,
+    1241,
+    1300,
+    1371,
+    1386,
+    1456
+  ],
+  "outer_rows": [
+    [
+      [
+        595,
+        502,
+        410,
+        319,
+        227
+      ],
+      [
+        516,
+        425,
+        333,
+        240,
+        148
+      ],
+      106,
+      568
+    ],
+    [
+      [
+        576,
+        492,
+        407,
+        324,
+        239
+      ],
+      [
+        503,
+        418,
+        334,
+        252,
+        169
+      ],
+      130,
+      548
+    ]
+  ],
+  "v05": {
+    "x_MAE_percent_width": 0.07567,
+    "window_head_MAE_px": 4.8131,
+    "roof_MAE_px": 7.00854,
+    "outer_banner_hem_MAE_px": 9.09394
+  },
+  "v06": {
+    "x_MAE_percent_width": 0.07567,
+    "window_head_MAE_px": 0.93938,
+    "roof_MAE_px": 0.76789,
+    "outer_banner_hem_MAE_px": 1.96042
+  },
+  "mesh_nodes": 71621,
+  "sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983"
+}

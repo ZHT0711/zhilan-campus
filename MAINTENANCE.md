@@ -1,83 +1,111 @@
-# 维护和复建
+# 第十四版维护与复建
 
-本包对应第十三版提交 `0fb21b86fad1c1de88b50fba42a735c372084264` 的已发布模型和页面。第十四版开发结果未混入本包。新增维护材料不改变线上模型与页面。
+2026-12-15 核对的本地产物为 **63 份 Sculta 场景、51 个 GLB、48 张 Sculta 预设 PNG、75 张真实网页机位 PNG**，历史文件不累加到当前数量。当前统计在 `src/reproducibility.json`；V12/V13 分别在 `src/history/v12`、`src/history/v13`。**最新本地 full14 和最终网页回归已通过；LF canonical 后的 Git 快照干净复验已通过；发布沿用现有公开仓库与 Pages 配置，线上状态独立验证。** 参考 SHA、预检 ready 和旧 QA fixture 本身不代表全量通过。
 
-## 优先需要的四项
+`src/Block.sculta` 是最终独立 Block 源，不能从 Campus 反推。全部最终 GLB 与源的 SHA256 在 `src/model-map.json`。Sculta 源内包含必要几何、材质及文字轮廓，干净仓库可直接重导，不需要实拍原照或 Windows 字体。
 
-1. `src/Block.sculta` 是独立导出的原始场景，直接对应 `models/Block.glb`。不要求从 Campus 反推。`src/model-map.json` 登记全部46个GLB及其54份场景源码中的对应项和SHA256。Block与Campus的实例分组、半周旋转规约及子集不同，不应按顶点数相近认定二者可逐字节互换。
-2. `src/route_test.py` 重建当前版 `src/routes.json` 并进行Sculta精确净空/落地查询。`src/history/v12/route_test.py` 是产生 `61027 / 7796 / 500` 的旧版算法，同时保留对应Campus、Prototypes和预期routes。`src/provenance/route_test_v12.py`、`route_test_v13.py` 保留原脚本；可运行版仅拆出数字及Sculta路径依赖，不加载私有图片和整校构造模块。
-3. `src/preview-map.json` 给出原有40张预览以及新增2张楼梯预览的文件、场景、预设视角、1180像素尺寸和SHA256。`src/previews/*.png` 为原输出。`src/provenance/webpics.py` 保留原映射逻辑。
-4. Gate、Gallery、Dining、Route、Circuit、DiningOpen、StudyOpen、ShopOpen、Annex、North、Tablet等实际 `.sculta` 全部在 `src/`。独立样间来源并未丢失。
+安装使用 Node.js 18+、Python 3。JavaScript 版本固定为 `three 0.180.0`、`esbuild 0.28.2`、`sculta-3d 0.4.6`。准备器生成 package.json，不生成 package-lock.json；维护时须审查真实锁文件与版本的一致性，再在干净候选目录执行 `npm ci`，不能伪造锁文件。
 
-## 安装
-
-使用Node.js 18或以上、Python 3。执行 `npm ci`，安装版本锁定的 `three 0.180.0`、`esbuild 0.28.2`、`sculta-3d 0.4.6`。`package-lock.json` 保存完整解析版本和完整性摘要。路线校核只用Python标准库和Sculta。需要另指定Node或Sculta CLI时设置 `SCULTA_NODE`、`SCULTA_CLI`。
-
-## 重导模型
+截图另需 `playwright==1.66.0`、`Pillow==13.0.0`，见 `src/camera14/requirements.txt`；可用 `python -m pip install -r src/camera14/requirements.txt` 安装。Chromium/Chrome 由调用者提供，必要时指定 `ZHILAN_CHROME`。路线只需 Python 标准库和 Sculta；可配置 `SCULTA_NODE`、`SCULTA_CLI`，校验器可用 `SCULTA_PYTHON` 选择 Python。
 
 ```sh
-node src/render-models.mjs Block North Annex Tablet
-node src/render-models.mjs Dining Gallery DiningOpen StudyOpen ShopOpen
-# 不带名称：重导全部46个模型
 npm run geometry
-# 按原场景重导并与原GLB的SHA256逐一比较，不覆盖模型
-npm run check:rebuild
+npm run previews
+npm run routes
+npm run build
+npm run check:maintenance -- --full
 ```
 
-底层 `src/export.mjs` 保留2450行分批严格Sculta求值。`model`模式只导GLB，`audit`只生成实际观察日志；`full`模式另做lint和预设PNG。直接调用时工作目录须是场景所在目录，例如在src下执行 `node export.mjs Block full Block 2048 iso`。模型和预览全部由Sculta生成。
+不带名称时重导全部 51 个模型及 48 张 Sculta 预设图。也可运行 `node src/render-models.mjs Block North Annex Tablet`、`node src/render-previews.mjs Block North Plan`。`src/export.mjs` 每批最多 2450 行严格求值，不使用 4096 行单次导出假设。model 模式导 GLB，audit 生成实际观察日志，full 另做 lint 与预设 PNG；直接调用须在场景目录执行，如 `node export.mjs Block full Block 2048 iso`。
 
-## 路线重跑
+`npm run check:rebuild`、`npm run check:previews` 独立重导并与参考逐字节比较。当前 checks.json 记录 Campus 为 2350 部件 + 69271 实例 = **71621 实体**，Prototypes 为 **5418 原型**，WT=ok、NM=0、B=0。Campus 仍有 413 条 PART_INTERSECTION 和 CONTACT_CHECK_INCOMPLETE 提示。四角梯 19507 个候选归并为 2388 组精查；候选汇总中 CONTACT 7830、CLEAR 11677、intersections 为空；仅为该专项范围零相交，不代表整校零碰撞或实测一致。
 
-从仓库根目录运行：
+网页 `src/pack.cjs` 继承最终 pack 的资源顺序、gzip、esbuild 和换行策略。当前最终 pack 使用 LF 并清理行尾空白；不能沿用旧草稿“默认不规范化”的说法。以实际最终 HTML 的逐字节比较为标准；`ZHILAN_HTML_OUTPUT` 可指定独立输出，需要显式规范化时使用 `--normalize-html`，构建和校验保持同一策略。实际结果须见 `.rebuild-check/maintenance14.json`，参考 SHA 不是通过证据。
+
+## 预设映射、真实机位和图集
+
+`src/views.json` 动态取自最终 viewer 的 Three.js 机位；`src/preview-map.json` 从最终 rebuild/webpics 的 Sculta 预设映射得出，记录 key、source、view、size、output 和 SHA256。Plan 使用 Campus 的 top，GateIso 使用 Gate 的 iso；新增预设须提供独立场景并补齐映射。两类图不保证同角度，75 张真实截图不能计入 48 张预设。
+
+75 张真实 PNG 在 `src/view-previews/view-000.png` 至 `view-074.png`，均为 1180×1180。清洗后的同一映射同时在 `src/camera-map.json` 和 `src/view-previews/camera-map.json`，不使用旧 `camera14-map.json` 契约。仅有 cameras14.json 参数或 PNG 文件不足以证明重建完成。
+
+原 69 机位的索引 0–68 保留，标题、预设 key 和模型身份已核对；新增 69–74：
+
+| 索引 | 标题 | key / 模型 | 锚点 |
+| --- | --- | --- | --- |
+| 69 | 体育馆开顶 | GymOpen | `#gymopen` |
+| 70 | 体育馆屋架 | GymRoof | `#gymroof` |
+| 71 | 9—11号取餐窗 | DiningDetail | `#windows` |
+| 72 | 食堂梁下设备 | DiningCeiling14 | `#vents` |
+| 73 | 看台底层窗格 | StandBase | `#standbase` |
+| 74 | 楼内梯踏面 | FrontStairDetail | `#stairphoto` |
+
+图集优先取 `viewpics[current]`，缺失才取 `pics[v[5]]`；页面 `viewImage=matched/preset` 表示来源。最新最终网页回归已验证桌面三维 75/75，桌面、模拟触屏、无 WebGL 图集各 75/75 matched，225 次图片 SHA 与对应 camera-map 一致。较早 webcheck.json 的 preset 和 pagescheck.json 的 69 机位属于旧证据，不能覆盖最新结果，也不能证明 V14 已上线。
+
+## 新增截图管线
+
+公开入口 `src/camera14` 源自本地开发的 `work/camera14`，保留 capture.py、make_map.py、verify_pack.py、instrument.cjs、capture-hook.js、requirements.txt、prepare-capture.mjs、verify-cameras.mjs。run.ps1 依赖本地环境，不投放公开包。
+
+```sh
+npm run prepare:capture
+# 全新 .camera-capture 目录，保留成功/失败证据
+npm run capture -- --indices all
+```
+
+只截真实网页 `#scene canvas`，CSS 1180×1180、DPR=1；等待 ready、模型及 selected/rendered 一致、calls>0，并至少等待 3 个新实际 render 帧。记录真实 eye/target/fov/aspect、PNG/GLB/执行 JS SHA。响应式窗口保持相机位置与目标，窄屏仅适配 FOV；仍须记录实际参数，不用预设参数冒充。原生只读 hook 优先；无 hook 可读取 dataset。fallback 图集、空画布、加载失败或源码错配均应拒绝；不使用摄影或 Sculta 预设图代替采集。
+
+采集输出先保留为本地证据。公开前把 map 顶层 input 改为 `capture-bootstrap.html`，写明 Three.js Y-up 和真实网页截图性质；继续扫描 captures/statistics/console/page_errors/blocked_requests 全部字段，保留非敏感相机与哈希证据。不要直接复制私人原始 manifest。make_map.py 不自动脱敏，其输出同样须审查；最终 pack 已直接读取 camera-map，不依赖 make_map 输出。
+
+核验后用同一批 PNG 和清洗后的 map 更新 `src/view-previews` 及 `src/camera-map.json`，再运行 `npm run build`、`npm run check:cameras` 和完整维护校验。verify_pack.py 比较 bootstrap/final 的执行 JS、解压 GLB 和图集 PNG；check:cameras 另检查机位、1180 尺寸及 bootstrap 字节重建。改变模型、JS、相机或透明排序后必须重新采集。像素重放受浏览器/GPU影响，存储 SHA 验证不代表跨 GPU 逐像素一致。
+
+## V12/V13/V14 路线重跑
 
 ```sh
 node src/prepare-routes.mjs
 python src/route_test.py
-# 第十二版原统计
 node src/prepare-routes.mjs v12
 python src/history/v12/route_test.py
+node src/prepare-routes.mjs v13
+python src/history/v13/route_test.py
 ```
 
-当前版预期：60753个实体、9404次查询、500段环线、1680处净空、7374点落地，0失败。第十二版预期：61027个实体、7796次查询、500段环线、1310处净空、6306点落地，0失败。`routes.expected.json`是各版原结果。
+| 版本 | 实体 | paths | walk | floor | queries | 失败 |
+| --- | --- | --- | --- | --- | --- | --- |
+| V12 历史 | 61027 | 500 | 1310 | 6306 | 7796 | 0 |
+| V13 历史 | 60753 | 500 | 1680 | 7374 | 9404 | 0 |
+| V14 当前报告 | 71621 | 500 | 1680 | 7374 | 10413 | 0 |
 
-折线仍由 `ring()`、`garden_points` 等参数指定；它是可重跑的路线生成与几何校核，不是从任意墙体自动寻路。修改几何后先更新对应Campus与Prototypes，再刷新观察日志、重跑校核；失败会返回非零退出码。通过后才打包。不能用旧观察日志验收新墙体。检测范围是脚本明列的通路、身体净空和落地点，不代表穷举全校所有路径。
+独立运行历史脚本时将 SCULTA_CLI 指向当前 CLI，避免历史目录默认相对路径错位。先从每版自身 Campus/Prototypes 重导真实观察日志，再查询并比较自己的 routes.expected.json，不能拿旧日志验收新几何。V14 总查询包含其他查询，不等于 paths/walk/floor 的简单相加。最新 full14 已实际重跑三版且全部 0 失败；路线由 ring/garden_points 等参数生成，只检查限定通路、净空及落地点，不是任意几何自动寻路或全校穷举。
 
-## 预览和网页
+## 参数、历史与未验证项
 
-```sh
-node src/render-previews.mjs Block North Plan
-# 全部42张
-npm run previews
-# 检查路线errors为空后，组装index.html
-npm run build
-```
+`src/parameters` 保留最终构造/检查脚本和必要 JSON；Sculta 内含几何、材质及 extrude2d 文字轮廓。DEPENDENCIES.json 明示照片/字体依赖；Python 描摹及 TTFont 构造链仍需合法自备外部材料，ZHILAN_FONT_DIR 指定字体。直接重导 Sculta 不需要原照/本机字体，但 Python 完整生成链本轮未验证，不能宣称无外部材料逐字节再生。
 
-新增预设预览：提供 `.sculta`，在 `preview-map.json` 追加唯一key、source、view、size、output；运行render-previews并在viewer.js选用该key。更新图片后也更新其SHA256。Three.js网页机位来自viewer.js，Sculta预设PNG来自preview-map；二者并非自定义相机逐一同角度截图。自定义相机截图管线尚未包含在本维护包。
+原筛选规则保留在历史 provenance/detail.py：Block 按部件全路径 startswith 选两配楼、本部、两侧玻璃廊桥、北座、东西回廊、转角楼及主楼内院；Annex 选其中两配楼及北座，North 选北座，Tablet 选文化长廊匾额。Circuit 按三层重组，Route 加路线，样间均保留实际独立 Sculta 源。
 
-`src/pack.cjs`是可移植的现用打包器，读models、previews、routes和拟合相机参数。`src/provenance/pack.cjs`为原版组装脚本。现用打包器采用相同资源顺序、gzip等级、esbuild配置和发布时换行整理；已验证生成的index.html与原发布页面逐字节一致。可设置 `ZHILAN_HTML_OUTPUT` 输出到其他文件做比较。
+V13 精确基线提交为 `0fb21b86fad1c1de88b50fba42a735c372084264`，HTML SHA256 为 `4941d3842b05db642ba7c13f9b09f6493c3da8950466ba3414a92f710883328e`；基线是 54 场景、46 GLB、42 预设、69 机位，完整原证据留在 history/v13，不改写成 V14。V12 提交 af7a879，本地还有 d0e3589 维护提交，仓库非浅克隆。更早建模版本没有当时 Git 提交，不伪造历史；
 
-## 原始筛选规则
+最新 full14 日志退出码 0，maintenance14.json 的 full=true：51 个模型逐字节严格复导，48 张预设逐字节复导，三版路线重跑全部 0 失败，final HTML、75 图关联/内嵌图/源模型和 bootstrap 核验通过。models.json、previews.json、cameras.json 与该报告一致；文档代理另独立只读核对 75 图数据一致性。
 
-`src/provenance/detail.py`保留生成各局部场景的原规则。它是来源记录，不是本维护包的参数化全校构造入口；可直接编辑和导出已提供的Sculta场景。以下匹配发生在组装后的Python部件全路径上，使用 `startswith`：
+最终网页代理退出码 0，桌面三维 75/75、三类图集各 75/75 matched；89 次窄屏相机检查最大误差 1.4471481790678808e-9，直接改宽 eye 位移 0。实体手机及其他浏览器未测。这些验证不代表模型实测精度或已部署。
 
-| 场景 | 原筛选规则 |
-| --- | --- |
-| Block | `09 西配楼`、`10 东配楼`、`本部/`、`西玻璃廊桥/`、`东玻璃廊桥/`、`北座/`、`07 北座/`、`东回廊/`、`西回廊/`、`转角楼/`、`29 主楼内院/` |
-| Annex | Block中的 `09 西配楼`、`10 东配楼`、`北座/`、`07 北座/` |
-| North | Block中的 `北座/`、`07 北座/` |
-| Tablet | 全校路径包含 `文化长廊/匾额` |
+### LF canonical 与 Git 快照复验
 
-Circuit按三层重新组装并对切开的墙高作处理；Route在它上面添加三层示意线；这两份也提供真实源文件。Gallery、Dining及开顶样间保留各自实际导出源。
+当前 Sculta/Python 等文本采用 LF canonical；准备器 put 在计算当前公开输出与 source SHA 前将 CRLF 规范为 LF，历史 `/history/` 文本保持原始字节。本轮已规范 67 个当前文本并更新 51 个 source hashes；不得把历史证据一并规范，或用规范前哈希验收规范后源码。当前 index 完全不变，SHA256 为 `6a14cb7e5e59062d147bf7e5f53639ddd5a64287dd7cb1f22d29fd34cc5d2259`。
 
-## Git历史
+上述 full14 通过与 LF 修正后的 Git 快照干净复验分开记录；后者已通过并保存于 src/verification14；模型、页面和脚本等519个核心文件在添加说明与证据后未变，523个原始快照文件在复验期间均未改写。本轮已 fetch 确认远端 d0e3589 无并发，Pages 为 legacy main 根目录、状态 built；该既有配置/状态不表示新 V14 已部署。发布沿用公开仓库与 Pages 的 main 根目录配置，
 
-公开仓库原已有两个提交，且本地不是浅克隆：
+## 公开投放边界
 
-- `af7a879`：第十二版，67视角。
-- `0fb21b8`：第十三版，四角内梯，69视角。
+只投放审查过的相对路径清单，不公开原照、本机路径、凭据、浏览器数据、记忆或字体二进制；不整目录复制工作区、qa、node_modules、缓存及失败采集。准备器同步三份文档，但不自动清理目标遗留内容；发布采用隔离 Git 快照，并审查完整文件树。
 
-本次维护材料作为后续提交加入，保留上述历史。可用 `git fetch --unshallow` 补齐浅克隆（仅在is-shallow-repository为true时）；普通克隆用 `git fetch origin`。建模更早的版本存在于本地分版目录，没有当时的Git提交，不伪造历史。
+公开扫描须覆盖根文档、package/lock、src/历史/参数、GLB JSON 元数据、PNG 可读元数据及 HTML 解码资源。命中逐项核实，不能跳过扫描或整类排除校验器。check14 已接入 check-public.mjs，扫描根文档、锁文件、历史/参数、GLB JSON、PNG 可读元数据及 HTML 内嵌资源；模式扫描不保证发现未知编码或画面像素中的全部敏感内容。
 
-## 边界
+字体/题字、一比一及宿舍楼位未实测，食堂 11 组门仍为估配。上述边界与 [资料说明](SOURCES.md) 一并保留。
 
-公开包不含原始实拍、私人路径或记忆库。Sculta源可直接重导，但没有把依赖实拍描摹的全套Python建模生成器及图片一起发布。四角数量来自现场说明；具体首跑方向、楼距、题字、门数及尺寸仍有估配。严格闭合和抽检通过不等同于一比一实测验收或全场景无穿插。
+## 维护补充入口
+
+修改 viewer.js 机位后运行 `npm run update:views` 更新 src/views.json，再 prepare:capture、完整采集、清洗 map、重建与复验。Sculta 预设映射单独维护，不把新增相机截图混入 preview-map。组白名单见 src/source-groups.json，独立 Sculta 是权威源。
+
+`check:maintenance -- --full` 在 .rebuild-check/routes-v14、routes-v12、routes-v13 内重跑，不改写历史源。手工单跑 route_test.py 会更新其目录 routes.json；可用 `node src/prepare-routes.mjs v13 --output .rebuild-check/routes-v13` 后运行该目录的脚本并设置 SCULTA_CLI，保留历史字节。
+
+原版34机位页面保留于 history/ChangdeZhilanSchoolViewer.html，SHA256 为 243aaaf9e53184f46b6bf28292e2ca4d07ff07aba38a32adb662816165baf706；与 V13 的69机位维护基线分开。

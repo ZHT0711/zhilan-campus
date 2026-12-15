@@ -1,0 +1,10 @@
+{
+  "total": 6121,
+  "tested_pairs": 9632,
+  "unique_queries": 2347,
+  "results": {
+    "CONTACT": 7879,
+    "CLEAR": 1753
+  },
+  "discrepancies": []
+}

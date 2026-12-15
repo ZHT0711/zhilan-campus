@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "view_count": 75,
+  "png_count": 75,
+  "viewport": [
+    1180,
+    1180
+  ],
+  "viewer_bundle_sha256": "c2bda2b7ef3ecf0dfe6e23f3427472ee822461ae9613c77719f82cd94f86aa39",
+  "bootstrap_html_sha256": "8d2376b558667421bee4f13ac4e5202dc99d9a3db84788bb2c6084ffe6abcae2",
+  "pixel_replay": "Browser/GPU-dependent; stored capture hashes and source models verified"
+}

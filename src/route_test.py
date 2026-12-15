@@ -1,5 +1,6 @@
 from route_support import *
 import re, subprocess,sys,collections
+from route_support import node,cli
 from rear_stair_probes import rear_stair_probes
 def ring(f):
  z=54.86 if not f else 53.94
@@ -45,10 +46,10 @@ def probes():
     seg(f'L{f+1}/door{s}_{q}',(x,54.86 if f==0 else 53.94),(x,50.807),y,.91)
    if f==6:continue
    rise=LEVELS[f+1]-y
-   seg(f'L{f+1}/turn{s}',(s*20.24-.853,45.506),(s*20.24+.855,45.506),y+rise*.5,.96)
+   seg(f'L{f+1}/turn{s}',(s*20.24-.854,45.506),(s*20.24+.854,45.506),y+rise*.5,.96)
    for j in range(24):
-    x=s*20.24+s*(.855 if j>=12 else -.853)
-    z=50.116-j*.33 if j<12 else 46.496+(j-12)*.33
+    x=s*20.24+s*(.854 if j>=12 else -.854)
+    z=50.115-j*.33 if j<12 else 46.485+(j-12)*.33
     for kind in ('walk','floor'):add(f'L{f+1}/stair{s}/{j+1}',x,z,y+(j+1)*rise/24,.91,.311 if kind=='walk' else .11,kind)
  for s in (-1,1):
   # Check the outer flight, intermediate platform, and return onto level two.
@@ -127,7 +128,7 @@ def audit():
    ob,e,n=C[j]
    if any(ob[a]>bb[3+a]+.018 or ob[3+a]<bb[a]-.018 for a in range(3)):continue
    if kind=='floor' and not any(k in n for k in ('通行地面','横廊','门厅','双跑楼梯','立面与屋顶')):continue
-   stepped=n.endswith(('后梯下跑','后梯上跑')) and e.startswith('extrude2d(')
+   stepped=n.endswith(('后梯下跑','后梯上跑','前梯下跑','前梯上跑')) and e.startswith('extrude2d(')
    if kind=='floor' and not stepped and abs(ob[5]-y)>.008:continue
    if len(queries)+len(solids)>3400:
     batches.append((solids,queries));solids={};queries=[]

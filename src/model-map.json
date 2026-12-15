@@ -1,23 +1,23 @@
 {
-  "baseline_commit": "0fb21b86fad1c1de88b50fba42a735c372084264",
+  "version": 14,
   "models": [
     {
       "model": "models/Annex.glb",
-      "model_sha256": "37dae1bb8f2d307fe382d63e7d01078d2f6285b3337b6b622a52421c2497e82f",
+      "model_sha256": "ffa93969f5d2575176e0ecabb545f8fa49222f3c98015fb5f30863fb39ab176d",
       "source": "src/Annex.sculta",
-      "source_sha256": "a6b3ef38c95f554e3485369fa45e09615ff54020ece8c6b9727788297093855b"
+      "source_sha256": "1afc28867f369f97a022e6e9c627081168d3319102e83b3ab914c030d9402ff9"
     },
     {
       "model": "models/Auxiliary.glb",
-      "model_sha256": "8e5d5ac8f60c8db8b202821c37da0d2e2b18e7cf0d4c6964fdec916194d710ab",
+      "model_sha256": "3808b1b21a349dd7f6a0bafb29eaa2a5e93a33cee1839bfa9a9088515214ab1e",
       "source": "src/Auxiliary.sculta",
-      "source_sha256": "a788847f0cfabe9ffb60beb48ae8684dc49ffe073a9aee1467c1e11788bba8c7"
+      "source_sha256": "038a81f0add691a4a3256cf2dea5030e774c652b14035ccd34b8dc63885c2f03"
     },
     {
       "model": "models/Block.glb",
-      "model_sha256": "c55215d4acf47ff36a22a6447d7ee11a99fe988c2029c9c7977e6864bfbbf44b",
+      "model_sha256": "d331d3909632968fdcdcfce8cab55dc18dcd3cbec07e8bfabc8115e8c87a75dd",
       "source": "src/Block.sculta",
-      "source_sha256": "cd1b8331f5a314683574240ed0b8ba68f475d85ad62988c2d53158c1a1cb0b6a"
+      "source_sha256": "45739aae852071e3d679620f315c08eb510cdf6d01d1be33ca2a7ccfc9a56279"
     },
     {
       "model": "models/Bridge.glb",
@@ -27,27 +27,27 @@
     },
     {
       "model": "models/Bridges.glb",
-      "model_sha256": "f07462d0b25a3046af5afc84ee11a18cd8ade6db64286db45972113280098eea",
+      "model_sha256": "d961ebd158bc3b8f9d32bdf81d93537680c268fd50a7f99216bf3058b9e3f118",
       "source": "src/Bridges.sculta",
-      "source_sha256": "005076517a7c88ca1d3fe2613e4e822536d931674f82c5d133e38cacec2be7c3"
+      "source_sha256": "7098f2fa25a682d139295036ac1e70f8a8833b5b0c47860ee5055469c989c05a"
     },
     {
       "model": "models/Campus.glb",
-      "model_sha256": "b4fbe185ec2330560d4175a4945c1368258511b56649f52fe03bcfa4c401476c",
+      "model_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
       "source": "src/Campus.sculta",
-      "source_sha256": "1b04d3f11ee1357153a5a251fcdfaa5ac2e540f4368110d11b7053915e537727"
+      "source_sha256": "658ae657c8635b29584bd8d5bdfe26f788414ca63be8959b97836e8a9361c5ba"
     },
     {
       "model": "models/Chengyun.glb",
-      "model_sha256": "4c6826f0229100b618c14d6b4c1ce129ac9ff5871848ba6c73d6b67b5c036453",
+      "model_sha256": "3b3096f4b58a14d4a4f6daf3c6b34bf29c7e8f2e3ca6e439cfaf958363abc85a",
       "source": "src/Chengyun.sculta",
-      "source_sha256": "a62a64d670cbf1fcd15e7b7d773ec70d2e177579d690b72b310a1dd87ea409ab"
+      "source_sha256": "bc0c27c166fb8d6bf8c5838d36b807a2fef9920b21c7860da36c982e7ac789ba"
     },
     {
       "model": "models/Circuit.glb",
-      "model_sha256": "60497533acd4d4aab9a0897c2ecda2bf02817ef6f15768c198967cb55754ac87",
+      "model_sha256": "ec10e069157ec2e272ce1c7762fa19ed3ef6d42032a5003dc9f5d82417cdd2f7",
       "source": "src/Circuit.sculta",
-      "source_sha256": "2c533430cee6f1e6b960b364f28f02469067caaaf28d2cb1fabd02008ed21f27"
+      "source_sha256": "d4b42adc1bed911bcb91c201742890672fc56e13b83188f92858a8c157ddacc5"
     },
     {
       "model": "models/Corridor.glb",
@@ -57,33 +57,39 @@
     },
     {
       "model": "models/Court.glb",
-      "model_sha256": "a9b6d8233bfa9d62a958284b39754782efe53f634b08e05714e6896d4f286331",
+      "model_sha256": "2fc91b0a9987ecb1413bf3daf0650468c533a24e84c078733ea6d87532f221c5",
       "source": "src/Court.sculta",
-      "source_sha256": "b2ab1f4f39d66b5b387f61e0e1f83d0e5b4880c1cba8bc24c84c86c83172be9e"
+      "source_sha256": "ab6214ca1414e8b03c1e3955bb3527963b4a96aba616591efc15fbfd191fa2d3"
     },
     {
       "model": "models/Dining.glb",
-      "model_sha256": "ae781b3bc60df987eb7ccaebf38f1fb60d5170c60aa8f62e5e66b7a48b622722",
+      "model_sha256": "e61bb316733f31c30e9f8efeec6489db8449750d829422f97f261951c4fb1c3d",
       "source": "src/Dining.sculta",
-      "source_sha256": "27c9bdda8fe768e80b9dc7239c1c81b23e500d53781c2596a64e81166c90e756"
+      "source_sha256": "d4010a589c1db30dc1e385e9982867cbbe82c1e63e3bfa0eb99480ec8de9fb5e"
+    },
+    {
+      "model": "models/DiningCeiling14.glb",
+      "model_sha256": "8c221e80d4c23c2f6326d6b0953ff13d17bed57f0814f1d763291af1bb7a27b6",
+      "source": "src/DiningCeiling14.sculta",
+      "source_sha256": "7817e085255894f49385e646b340e7a98eb15345964c6c4e8adbaa2ceacd0f83"
     },
     {
       "model": "models/DiningDetail.glb",
-      "model_sha256": "0a6d9d3f0ba110d49fe780a1525065a50169afbfb220c59bbdbedfeac6aed405",
+      "model_sha256": "76211f1cfb39411c5fed25d8d1a91fab1cd6a22511e05d1f3131522247c70ff5",
       "source": "src/DiningDetail.sculta",
-      "source_sha256": "f29750b8190f27f54e025f7f6ae27d369c1a7c3534beb9344c6fe7acf4a45bb7"
+      "source_sha256": "61f5e832c3ac592223938ac266efeb79a0ba76a4fe448a0ae923d5d608c13b64"
     },
     {
       "model": "models/DiningOpen.glb",
-      "model_sha256": "8748cb5e22f3de7ac3b1a7c68f09e6841a0eb2f01ea42b107302b70cfb9af396",
+      "model_sha256": "58996115ce4e8a4aa49a66f39e110f1059f51ffb29d4c5b325855797159a529b",
       "source": "src/DiningOpen.sculta",
-      "source_sha256": "c76b25923db3722fb4d7e97ddcb59459e235d2d6b2bfa3ee53f9769fe5a4f493"
+      "source_sha256": "b2e4ab0992d0a96d94e5e3a4b0d984295ee76a709ae7dc23ba65920cd815de3a"
     },
     {
       "model": "models/Dorm.glb",
-      "model_sha256": "9ba06afb77c2e48440aab718d8ab0f13df17b04e98ad9940ec83792ee011f138",
+      "model_sha256": "d338c297cd47c55cd54e0ec50b9a2ea75b9024e90e304ebc6198a56e37d388fa",
       "source": "src/Dorm.sculta",
-      "source_sha256": "45f93adaefa9d9b6e1d3b0386fa8666d014e4d33c1e515b75fa431e2b6cd4e3a"
+      "source_sha256": "c1aa45b3ccd6e901da2b05977a098311be4ac732b77d4d43d1f028d6fe45660e"
     },
     {
       "model": "models/Emblem.glb",
@@ -99,9 +105,9 @@
     },
     {
       "model": "models/FourStairs.glb",
-      "model_sha256": "3d9d5aa6655a1446035ace0dbcec5903c90c6438cb1915136eb4f53fea551296",
+      "model_sha256": "aefc316dbd3bf695d2b6a425e17c211208b5c53a950314dd61209fd6d3f52fa2",
       "source": "src/FourStairs.sculta",
-      "source_sha256": "1f91ee926a40e96732471d2efb0b8d1b266782acb649becc1fa4ced6cbd801c6"
+      "source_sha256": "d38a554b1a89c2d0ca37364301bfa5f84ecba46cec41eed521320c0c99f95802"
     },
     {
       "model": "models/FrontLinks.glb",
@@ -110,22 +116,40 @@
       "source_sha256": "d4afa27ca96fce991af763f8dbce44cf4d2177a4a2f86bcd3a0206ddf4345b01"
     },
     {
+      "model": "models/FrontStairDetail.glb",
+      "model_sha256": "547a360c0bd48683118a8dc224b72341463c5cc0d9e5b0319553e3045480267a",
+      "source": "src/FrontStairDetail.sculta",
+      "source_sha256": "9c84dfce3ac0a961c4913a7f7a458664ce3bcb8c9a97336e60858284e427c89d"
+    },
+    {
       "model": "models/Gallery.glb",
-      "model_sha256": "459398d6b8dbe21d4c3c6b0bfd247b22fe85efe20d3fe4374355d033996f7522",
+      "model_sha256": "b3eba8aee6e9b5c8fc9ecb9dcfa162d1c06d74434f793faa34c9892495f9bd2d",
       "source": "src/Gallery.sculta",
-      "source_sha256": "ce897ec39d354b64410cb0f32260e5758f2d5c20c11f6dd7c70e16bbb472c499"
+      "source_sha256": "5915351085a414aaece28d6b31b8c3d3f5fdeae0783f4949ddd0d9bf81bdc15f"
     },
     {
       "model": "models/Gate.glb",
-      "model_sha256": "0b67c5da00b68f916635199f27304f82128550478b02fbdafeb29e87628ecd88",
+      "model_sha256": "54378a3072179901499588fc8191c97ba458526f72f784c451430e2bec82329f",
       "source": "src/Gate.sculta",
-      "source_sha256": "fbe56f1aa9f9155b55cb18420c1520ecf7897c6257aa1c1922b02a1f4c407b8b"
+      "source_sha256": "969ef167020f9d74321be08842328296aab94df2da79ab7d18dd92b2b5dbf1a1"
     },
     {
       "model": "models/Gym.glb",
-      "model_sha256": "da29c1f919312dffe992c524030e84a61d41ee06a8e3501c19c3b6dbfea5dfa4",
+      "model_sha256": "7d0d0562217eb59d6f22040b74f5554afa4f5bad9ee9fcc26067d2f4dcefd4e7",
       "source": "src/Gym.sculta",
-      "source_sha256": "99d634fb2999ea630e3437a8e37751870eb5f9249bd51c9b83e4245cb2d1c6b2"
+      "source_sha256": "7c3f776f3423bad35ce06f955eba1054e36672cbb5bc3e69728e85478b5079fc"
+    },
+    {
+      "model": "models/GymOpen.glb",
+      "model_sha256": "a00b4ef2e18a982ff2976bd6e06067a38790d5f6a3aec6571fc760f24944d701",
+      "source": "src/GymOpen.sculta",
+      "source_sha256": "8298768efa3b89ed8cd5cf061c6735706a9cd3ed2713ee13fab177a4ae36887e"
+    },
+    {
+      "model": "models/GymRoof.glb",
+      "model_sha256": "8f537c56beac01ccc90f71724fffbd942fb85c99506f56c1a3afda126499a565",
+      "source": "src/GymRoof.sculta",
+      "source_sha256": "6d50585c408e9bf4f0cc1f54b88e80c58bae9fba60e9aaeb2071fe0066e56685"
     },
     {
       "model": "models/JointTable.glb",
@@ -141,33 +165,33 @@
     },
     {
       "model": "models/Library.glb",
-      "model_sha256": "7e96041c7358726d1e7943b319f3fe9547b1812e07ef9b23d74d8e30d623f0b7",
+      "model_sha256": "7944bfe9bb044786195d8016a88a5133adf1ec5c1cd0f42772f434d0a9989b96",
       "source": "src/Library.sculta",
-      "source_sha256": "c0dc9e5f99e64b56723a82762c66a914dac469f9e874a10982a9970cbe473dc2"
+      "source_sha256": "8e4003f56ce63317f338f182d740817b7f9b625272fe5e2ed6975361c0e039d2"
     },
     {
       "model": "models/Main.glb",
-      "model_sha256": "efff6e843e09cb47b9c81d328c65f87eb744343da743f082b81b1dba24b66d24",
+      "model_sha256": "cde107801f1a4236a1c2a55134c0e336660e72f2b0bebfafbfca00475b05d8d1",
       "source": "src/Main.sculta",
-      "source_sha256": "ac9480341ebeb5ae0f67239e6c038ece686b20b841561b1edcc3d465b7240bf6"
+      "source_sha256": "2d5030b07b99223799be016a92944ab2dd46b13bc82d225356bca0dc0a8b22e5"
     },
     {
       "model": "models/North.glb",
-      "model_sha256": "a9631c1e075c961ce40e89ec0af4707e128f71e48dbe043cee17520b2c15f1c2",
+      "model_sha256": "dc8d244331ba62eaf75cc4e0d57502135f244612b253b44c5b1e95a91d97e45b",
       "source": "src/North.sculta",
-      "source_sha256": "59caa626d4c70d72a47ca86a815b2e18f9a310bfc6b59180ca1682d77c425aac"
+      "source_sha256": "5b5195cdba6d028c21745308b03c1e9ba745d35e482380e0e7beec6860691b83"
     },
     {
       "model": "models/NorthCourt.glb",
-      "model_sha256": "bd6a8e5e36bc33510754afee25cb6be1abd4fa15c571eb2c7eb61ff5fb47dd2c",
+      "model_sha256": "ee382986bb0e943bb72260f445327b15a0fb7c183be3f8d4baba3681d3fda173",
       "source": "src/NorthCourt.sculta",
-      "source_sha256": "1a1791d9a3fa3925cb705bea65826f3125f627be2f3b364733c92a2daadfb19e"
+      "source_sha256": "dc6f08b185a8cfc28d89380ebe1a807afa98f53b5d9044e7719a45c4d12aa70a"
     },
     {
       "model": "models/Office.glb",
-      "model_sha256": "69b80494ef0c95c96f326bca855f8eb3aede3b077a16b4bbdd11a21ca4c1041c",
+      "model_sha256": "449f5470b61d684f4a68beef6227679fcfe2c7e48400c8cd5b4bfd259061eeca",
       "source": "src/Office.sculta",
-      "source_sha256": "57273cfff47e7c9b244aee86768fb411633728593190ab780b153b93b2276943"
+      "source_sha256": "d4de3ebe002a93aff732f26def52f7615711ae7906a843a83578cd4e5770933a"
     },
     {
       "model": "models/Pavilion.glb",
@@ -183,21 +207,21 @@
     },
     {
       "model": "models/Pond.glb",
-      "model_sha256": "28af3a769b9b56b0bb75c081a70cb8101055ffa27f90bded1e5b828ad22fc460",
+      "model_sha256": "7d73ba698945541795cab12c456c1754419396a38bb4ab9a000b0cece416a7df",
       "source": "src/Pond.sculta",
-      "source_sha256": "d1ea243d773e40bdd37698da9d205943057859b712d1d74d809b1f9d44cf7567"
+      "source_sha256": "91b71f630cb1e55cdb7d7bdc84af5f80469a76030db06ca4d7d94e67484b1006"
     },
     {
       "model": "models/RearStairs.glb",
-      "model_sha256": "fe18e90dcb17a48b7c9bef901b72304595d26a343dcf6ae84d010baf6ee0dea1",
+      "model_sha256": "d3a4022622968b2ff2ffea0d7e180952b3586ed2aa198291c3b5b04df790f1c4",
       "source": "src/RearStairs.sculta",
-      "source_sha256": "aac90193b9cb1d9f835bc276b0f41455819ae867ac9635149b0eec68f61d9652"
+      "source_sha256": "04f5b565ef2bb38e1bdbeb7626e17bf237353ac33a5caf2044c128bed00b8d53"
     },
     {
       "model": "models/Route.glb",
-      "model_sha256": "3d673730477be662fd23e97e066f3b3578dcae0a6c9c98ee96560a7c9f0e1ae0",
+      "model_sha256": "a62f48a72f12e37310339faf39892bc47dceff5d391f6b37c74f2f555f98642f",
       "source": "src/Route.sculta",
-      "source_sha256": "c0514d6ce72365bedc2b66408c864ff58518827772b72aba5b1e7605f32ee889"
+      "source_sha256": "ac3c67fe1ddf514e560159a4efac169a454207bf370df60477698f972d4cbc62"
     },
     {
       "model": "models/Shop.glb",
@@ -225,9 +249,15 @@
     },
     {
       "model": "models/Stand.glb",
-      "model_sha256": "4a654fda18abec3a8ecae855476df84dcb1041b6a625ed8f7f160258fa98bf07",
+      "model_sha256": "4044298b145c90445db38f0faa24e75e1003ff2d745896ed1e743fb6b4096cc0",
       "source": "src/Stand.sculta",
-      "source_sha256": "e09a6e051cdc6769ab6f444f530d2ebc7d08b2c2cbbc79870a8d754a66c74b42"
+      "source_sha256": "f6ee77e1d37d430169f14aa17d1313e3d2049ab385e2d588744529a3f67acea5"
+    },
+    {
+      "model": "models/StandBase.glb",
+      "model_sha256": "69fcbab78b0b5487a3cef78e0688eac968a4cbd23d2e035e1961ea0ece21ed4e",
+      "source": "src/StandBase.sculta",
+      "source_sha256": "f39fe2bce02517bf4c5e40375fb90c5544369488db47fac3adb5895ab7e213d3"
     },
     {
       "model": "models/Study.glb",
@@ -243,9 +273,9 @@
     },
     {
       "model": "models/Tablet.glb",
-      "model_sha256": "b928efe529d23c9647c446a15a2f7ecd47f7fd06c81b2fc392dd7b72021ed3bc",
+      "model_sha256": "3259b9fb690f84ed14ff19cd2ff913794e4f106989434ece63a01673904cbbed",
       "source": "src/Tablet.sculta",
-      "source_sha256": "d193baf436fa07defe96fc8af6b86a57a9d485f0095fc50320e234962ea32174"
+      "source_sha256": "e94c4915dbb952fca9af70abf8503417db6caf57f6d2ab86f30b8b198bbacb5e"
     },
     {
       "model": "models/Title.glb",
@@ -255,9 +285,9 @@
     },
     {
       "model": "models/Track.glb",
-      "model_sha256": "25f77f59e12027c30f4a210c60d22a9421aad3b15b892512817b76f4f14d41fa",
+      "model_sha256": "0da657cb784ab92c611e7632db13db13276279eb34376e89021d124318a9a880",
       "source": "src/Track.sculta",
-      "source_sha256": "ff98f162ea8020047c9e3f2527487fd3350ae42c13b29c2322b3d260f236c158"
+      "source_sha256": "50868177f04b9b09afee0b86bd3602324b1d05a389993daecccd48b0d868417c"
     },
     {
       "model": "models/Water.glb",
@@ -273,9 +303,9 @@
     },
     {
       "model": "models/Yard.glb",
-      "model_sha256": "976223b3c13ea060a8221bde89bb6a7b1991acfb6099b50c33e4d9c88a07149c",
+      "model_sha256": "28d0b6fdb2726c42270f989577d0de4aa348ca101823a669e033fee1f474f404",
       "source": "src/Yard.sculta",
-      "source_sha256": "bff32e83e43a88c139d0c54eb4f63f255ffe57f67f38da3eea2e13aa0c84af13"
+      "source_sha256": "1afe3dc3555dbf2b59733fa5b1001df0345e17c59f130bea3baa9ded0ef79f12"
     }
   ]
 }

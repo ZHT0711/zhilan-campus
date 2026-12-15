@@ -1,0 +1,25 @@
+{
+  "unit": "metre",
+  "baseline_parts": 6140,
+  "revised_parts": 6262,
+  "added_parts": 122,
+  "baseline_components_unchanged": true,
+  "door_groups_added": 0,
+  "door_count_verified": false,
+  "baseline_estimated_door_groups": {
+    "front": 2,
+    "side": 8,
+    "rear": 1,
+    "total": 11
+  },
+  "baseline_door_group_note": "仅现有模型统计，不是实拍门数；全数沿用估配",
+  "menu_display_additions": 0,
+  "menu_display_geometry_unchanged": true,
+  "serving_aisle_estimated_clear_width": 2.07,
+  "floor_marking_bottom_gap_above_floor": 0.0005,
+  "floor_marking_segments": 60,
+  "vent_patch_count": 8,
+  "new_entrance_obstacles": 0,
+  "kitchen_machine_in_main_model": false,
+  "dimensions_measured_on_site": false
+}

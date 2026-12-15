@@ -1,0 +1,242 @@
+[
+  {
+    "key": "Pond",
+    "sha256": "fc62156285d08a55bfee50867f950b89b223664a3993d96de45ce082e74e7842",
+    "byte_exact": true
+  },
+  {
+    "key": "Poet",
+    "sha256": "199d0acb3db4349be0fe3e6fc09db2c2863fe26b8bf48dc15665622f53bf0236",
+    "byte_exact": true
+  },
+  {
+    "key": "North",
+    "sha256": "d26ddf6bd571040a620fee53d7196ace4bce5558c0e823b0078e171f99ad9224",
+    "byte_exact": true
+  },
+  {
+    "key": "Yard",
+    "sha256": "1a9ca89c8835ff231f232de8c0b63e702da63bb739447212b22b9815d0a4909b",
+    "byte_exact": true
+  },
+  {
+    "key": "Court",
+    "sha256": "514f778e09d6c89dcd2f382c12afabcc9bfa9bfdc481a4385525a6eae502bb8f",
+    "byte_exact": true
+  },
+  {
+    "key": "Campus",
+    "sha256": "1f44fb9d9bf7d0e4c9ab7cd26a9b07a515e6846e9bb0929114c300a416355bdd",
+    "byte_exact": true
+  },
+  {
+    "key": "Block",
+    "sha256": "5e5674d7c9241cbeff3e90167584f01569de43572e1cb4b87a24ca9607f2fd8f",
+    "byte_exact": true
+  },
+  {
+    "key": "Bridges",
+    "sha256": "975aafcdc54d34e4f0590281e2560000c8567a871a26b575dfa992d4d990dc60",
+    "byte_exact": true
+  },
+  {
+    "key": "West",
+    "sha256": "0171a905f4c7577ea393fbbe78335a6375ea12b1d64a854f7dd4dcdf384ff8f6",
+    "byte_exact": true
+  },
+  {
+    "key": "Office",
+    "sha256": "cce9307fbcd3e2151d38484c8cf84bcc3ead4c8b65b1ed1933f34b06300da493",
+    "byte_exact": true
+  },
+  {
+    "key": "Library",
+    "sha256": "a2ab622febc3b51ced8981b40560a566fe2f0300655559b3cb353b869d241c9b",
+    "byte_exact": true
+  },
+  {
+    "key": "Chengyun",
+    "sha256": "d4ddbae7be599b89d93485015887742a00a40fa34c71026b0a40402cc4d1d61a",
+    "byte_exact": true
+  },
+  {
+    "key": "Gym",
+    "sha256": "5a19a49b48715ab68f89f6a53d4b34cf8fbebfc8fa450155af92fb9bbdce4440",
+    "byte_exact": true
+  },
+  {
+    "key": "Gate",
+    "sha256": "290ad0e3c652cb8e54860c6eed334cd73f240bb640ff7327e7e21e8de42108b2",
+    "byte_exact": true
+  },
+  {
+    "key": "Fold",
+    "sha256": "534a0ce93d5754de0dab69b060892a63a53cfa3ea0e612dd5edb51df95e2af1b",
+    "byte_exact": true
+  },
+  {
+    "key": "Soffit",
+    "sha256": "84c772c91a0cdf111562db1b83fca9a1a6a522cd003e33adeebcce52e0930c07",
+    "byte_exact": true
+  },
+  {
+    "key": "Emblem",
+    "sha256": "ead5da91fa4e45c79d35c83172afdb894f1cdddbf7f17ef750679f530af18bef",
+    "byte_exact": true
+  },
+  {
+    "key": "Title",
+    "sha256": "49f21e8fe7727c8bc0c05368089e3530181d5ec8e3b3911d44b4ca9e1f5a3951",
+    "byte_exact": true
+  },
+  {
+    "key": "Annex",
+    "sha256": "15f4f7a475009f2c7ce9f86441d2ff3ddbfad5725bcbc85abb3d91bf4358a544",
+    "byte_exact": true
+  },
+  {
+    "key": "Tablet",
+    "sha256": "e3a22dea4cf7e77f3d323faa9a169d0b25e126fa0761f6d094fce1d6bf4bfcdb",
+    "byte_exact": true
+  },
+  {
+    "key": "Water",
+    "sha256": "0e9c71d11a2c80ded98b2ec302d3841255793614de52b68fa757c7b4e06481b6",
+    "byte_exact": true
+  },
+  {
+    "key": "Pavilion",
+    "sha256": "41d805c9209cfd860abcd5116738beac22fd04b2cca2279a32e13d80030c8a3b",
+    "byte_exact": true
+  },
+  {
+    "key": "Dorm",
+    "sha256": "ebd9826043068121469a1d9038c988a452dba79505ab6fd4224b4156ada15ae2",
+    "byte_exact": true
+  },
+  {
+    "key": "Track",
+    "sha256": "443399ed1f0b04ab9c96cfce828e6bbd8e0419d5a1beae14ef3949d7f317cd87",
+    "byte_exact": true
+  },
+  {
+    "key": "Main",
+    "sha256": "b996863970f4d7dc6f056ee6006c69dd5cf556c5575904a4941c39e8b5d41596",
+    "byte_exact": true
+  },
+  {
+    "key": "Plan",
+    "sha256": "e5fd776a9d82dcd79102c7ca089d39e9392a5bc194d13f1dfa7e80dc6906cf30",
+    "byte_exact": true
+  },
+  {
+    "key": "Route",
+    "sha256": "d2f1bcbb229f0a710b2f9c9e8f3b38eecffb44028a8321425538e2b735ec8d6d",
+    "byte_exact": true
+  },
+  {
+    "key": "StudyOpen",
+    "sha256": "37ebd238350ca1993d9092b6c086805f8b3fbf800e6a76a6bc662b090b18b973",
+    "byte_exact": true
+  },
+  {
+    "key": "Dining",
+    "sha256": "0fdc0bfce9946cc6d9ee6cc34cde3eeae1246fec9e0d22d2b9f94ddf9facaf03",
+    "byte_exact": true
+  },
+  {
+    "key": "DiningOpen",
+    "sha256": "0aa5d719094879d270e044b4b99dc4fa2ac8b5e8fc094bea54a187d32ec2ffa6",
+    "byte_exact": true
+  },
+  {
+    "key": "Gallery",
+    "sha256": "03e6030c7ba9cd56a1b32eff3b56050a8f12101c829571857913d5059648f485",
+    "byte_exact": true
+  },
+  {
+    "key": "ShopOpen",
+    "sha256": "87826010d7f1d9b5112b72342b9d6eec5e4d048d9320f415f7d31141ac54340c",
+    "byte_exact": true
+  },
+  {
+    "key": "Bridge",
+    "sha256": "230daa5c60f7f6dbc8e59b2a3f5b4b2bcbe60f5727d9a755a6873fdae568ba2c",
+    "byte_exact": true
+  },
+  {
+    "key": "Stairs",
+    "sha256": "193461520637d5034d01b81b995ad89e25530949ca648df54d9fd4e35442d441",
+    "byte_exact": true
+  },
+  {
+    "key": "Corridor",
+    "sha256": "20b896c9aa63d35d5fff9c7943f3c5d06aec162906d26a0dda1f10effc04527c",
+    "byte_exact": true
+  },
+  {
+    "key": "Circuit",
+    "sha256": "15af41675944b8cb603db5ad20fc46731715b3dacfbf8c14aacab3453742e14f",
+    "byte_exact": true
+  },
+  {
+    "key": "Stand",
+    "sha256": "bffd714f0e721ffc3969fac71c5646aa415550865c53218c33675dcc69f88e96",
+    "byte_exact": true
+  },
+  {
+    "key": "NorthCourt",
+    "sha256": "fc5ba21a6f05eaefc3dac5a8d43b17cf86b841ff5d837c4d5ad384174fe6b41b",
+    "byte_exact": true
+  },
+  {
+    "key": "Auxiliary",
+    "sha256": "c8912c432ba23c2eb6bcb297c26b40b1b7bf15cb8df22729667db26835deb085",
+    "byte_exact": true
+  },
+  {
+    "key": "GateIso",
+    "sha256": "c3bc3a8de168f5ee745830443259b200433c65d828b649cf1ddf26b82c6cc381",
+    "byte_exact": true
+  },
+  {
+    "key": "FourStairs",
+    "sha256": "58abd815d509e3ef053c7a0932a47d0532ae3afa21403f6b1ead839b72616726",
+    "byte_exact": true
+  },
+  {
+    "key": "RearStairs",
+    "sha256": "5e54c8bf561ab97d22ee363c848b60c1740b1ac335021e22ae3212ffd23d0468",
+    "byte_exact": true
+  },
+  {
+    "key": "GymOpen",
+    "sha256": "62f05360950047d38f117885d228876e8e5b14118225e23444d2b6a5909c367f",
+    "byte_exact": true
+  },
+  {
+    "key": "GymRoof",
+    "sha256": "5e158a9c3db8a6259c7f3e13947f1e80ee14334bf5b5f84bb17e480b3ac82955",
+    "byte_exact": true
+  },
+  {
+    "key": "DiningDetail",
+    "sha256": "5108133766718f95b25bd5e59ff786218cc701ec86dcf31c3fcbdaea2a3eabbd",
+    "byte_exact": true
+  },
+  {
+    "key": "DiningCeiling14",
+    "sha256": "65f4887a5d02680215d251a4f9c89dc6e2525f23f09ca119c401d468d1ea4bdb",
+    "byte_exact": true
+  },
+  {
+    "key": "StandBase",
+    "sha256": "f43f002397a4feb959159b52ceb2854d4329bb8aa420f6738e6c36093a97f116",
+    "byte_exact": true
+  },
+  {
+    "key": "FrontStairDetail",
+    "sha256": "b6333d2fc7a62920fee8eecd8fffaf29c426a577b0a82841b55ecffd72ecdf27",
+    "byte_exact": true
+  }
+]

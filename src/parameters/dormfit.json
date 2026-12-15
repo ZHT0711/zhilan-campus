@@ -1,0 +1,432 @@
+{
+  "status": "image-based ground-footprint recommendation",
+  "source": [
+    "../merge12/layout.json",
+    "../merge12/ortho.py",
+    "../merge12/traces/map0_18.jpg",
+    "../merge12/traces/aerial.jpg",
+    "../../../new-chat-3/work/check_12.jpg"
+  ],
+  "world_axes": "X east, Z south. Angle follows ortho.py and Mesh.origin; zero local +X east. 17 uses w as north–south length and d as east–west depth when angle=-90.",
+  "uv": {
+    "u": "710+1.9144*x+0.0788*z",
+    "v": "690-0.0788*x+1.9144*z",
+    "scale_px_per_m": 1.91602
+  },
+  "method": "Roof corners are manual readings in original orthophoto pixels; oblique aerial identifies blocks, storeys and visible returns, but is not metrically rectified. Ground recommendations use edge visibility and model clearances; roof-to-ground shifts are not a camera calibration.",
+  "verification": {
+    "tree_count": 443,
+    "tree_model": "Conservative plan circles for every scaled modeled crown, including offset clusters. Tree IDs are zero-based layout.json indices.",
+    "building_model": "Oriented rectangles expanded for balcony edges, windows and sill projection.",
+    "courts": "Conservative footprints for 20, 22, 22B and 35 read from merge12/site_source.py."
+  },
+  "buildings": [
+    {
+      "id": "13",
+      "name": "13 东区 · 阳台楼1",
+      "original_layout_x_z_w_d_m": [
+        102,
+        -52.5,
+        55.6,
+        13
+      ],
+      "recommended_mesh": {
+        "x_m": 98.2,
+        "z_m": -51.8,
+        "w_local_m": 63.2,
+        "d_local_m": 12.1,
+        "angle_deg": 1.1,
+        "floors_existing": 6,
+        "height_existing_m": 20.88
+      },
+      "ground_xy_orientation_equivalent": {
+        "width_near_east_west_m": 63.2,
+        "depth_near_north_south_m": 12.1,
+        "angle_deg": 1.1
+      },
+      "raw_roof_corners_uv_px": [
+        [
+          832,
+          574
+        ],
+        [
+          957,
+          566
+        ],
+        [
+          959,
+          591
+        ],
+        [
+          834,
+          599
+        ]
+      ],
+      "roof_center_projected_x_z_m": [
+        99.04,
+        -52.08
+      ],
+      "roof_center_to_recommended_center_dx_dz_m": [
+        -0.84,
+        0.28
+      ],
+      "confidence": "medium",
+      "approx_uncertainty_x_z_w_d_angle_plus_minus": [
+        1.5,
+        1.3,
+        3,
+        1.8,
+        1.5
+      ],
+      "clearance": {
+        "min_tree_crown_m": 0.254,
+        "tree_index_zero_based": 310,
+        "min_sports_envelope_m": 14.598,
+        "sports_id": "35",
+        "min_other_fitted_building_m": 5.044,
+        "other_building_id": "17"
+      },
+      "evidence": "西端屋面比原框更靠西，北檐有错台。东端受 310 号树冠限制，外檐轮廓略收。"
+    },
+    {
+      "id": "14",
+      "name": "14 东区 · 阳台楼2",
+      "original_layout_x_z_w_d_m": [
+        96,
+        -14.9,
+        52,
+        13.95
+      ],
+      "recommended_mesh": {
+        "x_m": 94.8,
+        "z_m": -14.6,
+        "w_local_m": 50,
+        "d_local_m": 12.8,
+        "angle_deg": 0.6,
+        "floors_existing": 6,
+        "height_existing_m": 20.88
+      },
+      "ground_xy_orientation_equivalent": {
+        "width_near_east_west_m": 50,
+        "depth_near_north_south_m": 12.8,
+        "angle_deg": 0.6
+      },
+      "raw_roof_corners_uv_px": [
+        [
+          842,
+          644
+        ],
+        [
+          938,
+          639
+        ],
+        [
+          939,
+          664
+        ],
+        [
+          843,
+          669
+        ]
+      ],
+      "roof_center_projected_x_z_m": [
+        94.9,
+        -14.9
+      ],
+      "roof_center_to_recommended_center_dx_dz_m": [
+        -0.1,
+        0.3
+      ],
+      "confidence": "medium-high",
+      "approx_uncertainty_x_z_w_d_angle_plus_minus": [
+        1.0,
+        1.0,
+        2.5,
+        1.5,
+        1.5
+      ],
+      "clearance": {
+        "min_tree_crown_m": 1.296,
+        "tree_index_zero_based": 306,
+        "min_sports_envelope_m": 1.288,
+        "sports_id": "35",
+        "min_other_fitted_building_m": 4.633,
+        "other_building_id": "18.1"
+      },
+      "evidence": "主楼西端和南檐可辨。东端退台及短接段留给 18.1 的交界，保留原题字。"
+    },
+    {
+      "id": "15",
+      "name": "15 东区 · 阳台楼3",
+      "original_layout_x_z_w_d_m": [
+        106,
+        35,
+        45,
+        13.4
+      ],
+      "recommended_mesh": {
+        "x_m": 108,
+        "z_m": 35,
+        "w_local_m": 45.4,
+        "d_local_m": 12.4,
+        "angle_deg": 1.6,
+        "floors_existing": 6,
+        "height_existing_m": 20.88
+      },
+      "ground_xy_orientation_equivalent": {
+        "width_near_east_west_m": 45.4,
+        "depth_near_north_south_m": 12.4,
+        "angle_deg": 1.6
+      },
+      "raw_roof_corners_uv_px": [
+        [
+          875,
+          739
+        ],
+        [
+          962,
+          733
+        ],
+        [
+          964,
+          757
+        ],
+        [
+          877,
+          763
+        ]
+      ],
+      "roof_center_projected_x_z_m": [
+        108.0,
+        34.74
+      ],
+      "roof_center_to_recommended_center_dx_dz_m": [
+        -0.0,
+        0.26
+      ],
+      "confidence": "medium",
+      "approx_uncertainty_x_z_w_d_angle_plus_minus": [
+        1.5,
+        1.5,
+        3,
+        1.8,
+        2
+      ],
+      "clearance": {
+        "min_tree_crown_m": 0.174,
+        "tree_index_zero_based": 387,
+        "min_sports_envelope_m": 50.769,
+        "sports_id": "35",
+        "min_other_fitted_building_m": 27.084,
+        "other_building_id": "18.1"
+      },
+      "evidence": "长条屋面向东偏。西北零碎浅色屋面含 18.2 与连接处，不并入矩形。"
+    },
+    {
+      "id": "16",
+      "name": "16 东区 · 北院4",
+      "original_layout_x_z_w_d_m": [
+        88,
+        -110.5,
+        53,
+        15
+      ],
+      "recommended_mesh": {
+        "x_m": 98.3,
+        "z_m": -111,
+        "w_local_m": 73.4,
+        "d_local_m": 14.7,
+        "angle_deg": 0,
+        "floors_existing": 4,
+        "height_existing_m": 13.92
+      },
+      "ground_xy_orientation_equivalent": {
+        "width_near_east_west_m": 73.4,
+        "depth_near_north_south_m": 14.7,
+        "angle_deg": 0
+      },
+      "raw_roof_corners_uv_px": [
+        [
+          817,
+          457
+        ],
+        [
+          962,
+          451
+        ],
+        [
+          963,
+          480
+        ],
+        [
+          818,
+          486
+        ]
+      ],
+      "roof_center_projected_x_z_m": [
+        98.62,
+        -111.64
+      ],
+      "roof_center_to_recommended_center_dx_dz_m": [
+        -0.32,
+        0.64
+      ],
+      "confidence": "medium-low",
+      "approx_uncertainty_x_z_w_d_angle_plus_minus": [
+        2.5,
+        1.5,
+        5,
+        2.5,
+        1.5
+      ],
+      "clearance": {
+        "min_tree_crown_m": 0.352,
+        "tree_index_zero_based": 261,
+        "min_sports_envelope_m": 73.18,
+        "sports_id": "35",
+        "min_other_fitted_building_m": 0.53,
+        "other_building_id": "17"
+      },
+      "evidence": "北院横楼连续屋面向东延至转角。按横段覆盖接头建模，树冠约束东端及北沿。"
+    },
+    {
+      "id": "17",
+      "name": "17 东区 · 北院5",
+      "original_layout_x_z_w_d_m": [
+        132,
+        -85,
+        13,
+        46.5
+      ],
+      "recommended_mesh": {
+        "x_m": 132.9,
+        "z_m": -83.3,
+        "w_local_m": 39.2,
+        "d_local_m": 14,
+        "angle_deg": -90,
+        "floors_existing": 4,
+        "height_existing_m": 13.92
+      },
+      "ground_xy_orientation_equivalent": {
+        "width_near_east_west_m": 14,
+        "depth_near_north_south_m": 39.2,
+        "angle_deg": 0
+      },
+      "raw_roof_corners_uv_px": [
+        [
+          938,
+          482
+        ],
+        [
+          968,
+          481
+        ],
+        [
+          973,
+          556
+        ],
+        [
+          941,
+          558
+        ]
+      ],
+      "roof_center_projected_x_z_m": [
+        131.43,
+        -83.78
+      ],
+      "roof_center_to_recommended_center_dx_dz_m": [
+        1.47,
+        0.48
+      ],
+      "confidence": "medium-low",
+      "approx_uncertainty_x_z_w_d_angle_plus_minus": [
+        1.8,
+        2.5,
+        5,
+        3,
+        2.5
+      ],
+      "clearance": {
+        "min_tree_crown_m": 0.609,
+        "tree_index_zero_based": 353,
+        "min_sports_envelope_m": 33.35,
+        "sports_id": "35",
+        "min_other_fitted_building_m": 0.53,
+        "other_building_id": "16"
+      },
+      "evidence": "竖段自横楼南侧起算，长轴南北，开廊朝西。北端接缝受遮挡，保留几何间隙。"
+    },
+    {
+      "id": "18.1",
+      "name": "18.1 配楼 · 影像补形",
+      "original_layout_x_z_w_d_m": [
+        127.68,
+        -9,
+        9.81,
+        17
+      ],
+      "recommended_mesh": {
+        "x_m": 128.7,
+        "z_m": -6.25,
+        "w_local_m": 8,
+        "d_local_m": 14.1,
+        "angle_deg": 1.5,
+        "floors_existing": 6,
+        "height_existing_m": 20.88
+      },
+      "ground_xy_orientation_equivalent": {
+        "width_near_east_west_m": 8,
+        "depth_near_north_south_m": 14.1,
+        "angle_deg": 1.5
+      },
+      "raw_roof_corners_uv_px": [
+        [
+          948,
+          655
+        ],
+        [
+          963,
+          654
+        ],
+        [
+          965,
+          684
+        ],
+        [
+          949,
+          686
+        ]
+      ],
+      "roof_center_projected_x_z_m": [
+        128.85,
+        -5.27
+      ],
+      "roof_center_to_recommended_center_dx_dz_m": [
+        -0.15,
+        -0.98
+      ],
+      "confidence": "low",
+      "approx_uncertainty_x_z_w_d_angle_plus_minus": [
+        1.5,
+        2.5,
+        2.5,
+        4,
+        3
+      ],
+      "clearance": {
+        "min_tree_crown_m": 0.498,
+        "tree_index_zero_based": 312,
+        "min_sports_envelope_m": 9.263,
+        "sports_id": "35",
+        "min_other_fitted_building_m": 4.633,
+        "other_building_id": "14"
+      },
+      "evidence": "14 东南侧短楼。北部和东侧有树影，南端按已建模树冠回收约 1 米。"
+    }
+  ],
+  "integration": {
+    "17": "Call building(..., 39.2, 14.0, ..., -90); if storing in original east-west/north-south layout encoding use 14.0, 39.2 and generation with the existing swap.",
+    "14_sign": "Move the existing title with the revised local west end; reference origin (94.8,-14.6), angle -89.4, local front depth 25.024 m instead of 26.024. Keep all characters and the vertical offsets.",
+    "16_17": "Position estimates model an L as two rectangles, with 16 covering the north end of the return. Fitted envelope gap 0.53 m; imagery does not resolve the construction joint. Avoid interpreting it as an actual passage."
+  }
+}

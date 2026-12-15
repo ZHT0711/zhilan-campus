@@ -1,0 +1,183 @@
+{
+  "image": "gate.jpg",
+  "resolution": [
+    660,
+    494
+  ],
+  "surveyed": false,
+  "viewer": [
+    [
+      -1.606940037548138,
+      2.430577409801426,
+      153.21872561012992
+    ],
+    [
+      0.7305846497648016,
+      10.364749992868475,
+      122.64
+    ],
+    49.82919205845235
+  ],
+  "fitted_px": {
+    "crest": {
+      "target": [
+        168,
+        222
+      ],
+      "reprojected": [
+        166.66,
+        218.42
+      ],
+      "offset": 3.82,
+      "v08_offset": 3.82
+    },
+    "return_w": {
+      "target": [
+        130,
+        235
+      ],
+      "reprojected": [
+        127.93,
+        232.74
+      ],
+      "offset": 3.07,
+      "v08_offset": 10.98
+    },
+    "return_e": {
+      "target": [
+        177,
+        256
+      ],
+      "reprojected": [
+        178.49,
+        257.03
+      ],
+      "offset": 1.82,
+      "v08_offset": 1.82
+    },
+    "cap": {
+      "target": [
+        192,
+        210
+      ],
+      "reprojected": [
+        193.02,
+        206.08
+      ],
+      "offset": 4.05,
+      "v08_offset": 5.49
+    },
+    "fold_base": {
+      "target": [
+        107,
+        291
+      ],
+      "reprojected": [
+        103.44,
+        295.87
+      ],
+      "offset": 6.03,
+      "v08_offset": 14.97
+    },
+    "sphere": {
+      "target": [
+        185,
+        152
+      ],
+      "reprojected": [
+        186.49,
+        152.92
+      ],
+      "offset": 1.75,
+      "v08_offset": 10.04
+    },
+    "base": {
+      "target": [
+        164,
+        441
+      ],
+      "reprojected": [
+        155.47,
+        427.8
+      ],
+      "offset": 15.72,
+      "v08_offset": 15.72
+    },
+    "left_wing": {
+      "target": [
+        80,
+        283
+      ],
+      "reprojected": [
+        83.19,
+        287.0
+      ],
+      "offset": 5.12,
+      "v08_offset": 11.5
+    },
+    "right_wing": {
+      "target": [
+        527,
+        294
+      ],
+      "reprojected": [
+        530.2,
+        303.81
+      ],
+      "offset": 10.32,
+      "v08_offset": 19.85
+    },
+    "right_foot": {
+      "target": [
+        536,
+        435
+      ],
+      "reprojected": [
+        540.12,
+        425.36
+      ],
+      "offset": 10.48,
+      "v08_offset": 10.48
+    },
+    "west_sill": {
+      "target": [
+        72,
+        359
+      ],
+      "reprojected": [
+        74.04,
+        364.68
+      ],
+      "offset": 6.03,
+      "v08_offset": 6.03
+    },
+    "first_char": {
+      "target": [
+        219,
+        221
+      ],
+      "reprojected": [
+        219.26,
+        221.25
+      ],
+      "offset": 0.36,
+      "v08_offset": 22.64
+    },
+    "last_char": {
+      "target": [
+        488,
+        209
+      ],
+      "reprojected": [
+        487.51,
+        215.75
+      ],
+      "offset": 6.76,
+      "v08_offset": 57.84
+    }
+  },
+  "mean_offset_px": {
+    "v08": 14.706,
+    "combined": 5.794
+  }
+}

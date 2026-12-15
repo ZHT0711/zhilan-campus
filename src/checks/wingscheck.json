@@ -1,0 +1,32 @@
+{
+  "buildings": [
+    "13 东区 · 阳台楼1",
+    "14 东区 · 阳台楼2",
+    "15 东区 · 阳台楼3",
+    "16 东区 · 北院4",
+    "17 东区 · 北院5",
+    "18.1 配楼 · 影像补形",
+    "18.2 配楼 · 影像补形",
+    "18.3 配楼 · 影像补形",
+    "18.4 配楼 · 影像补形",
+    "18.5 配楼 · 影像补形",
+    "18.6 配楼 · 影像补形"
+  ],
+  "prototypes": [
+    181,
+    231
+  ],
+  "added_prototypes": 50,
+  "changed_solids": 904,
+  "obstacles": 3486,
+  "padded_aabb_overlap_pairs": 0,
+  "pairs_tested": 2,
+  "results": {
+    "CLEAR": 2
+  },
+  "closest_bbox_pair_clearance_m": {
+    "sports": 15.1392,
+    "vegetation": 0.1181
+  },
+  "contacts": []
+}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "captured_indices": [
+    74
+  ],
+  "view_count": 75,
+  "full_gallery_replaced": false,
+  "source_sha256": "547a360c0bd48683118a8dc224b72341463c5cc0d9e5b0319553e3045480267a",
+  "rendered_frames_after_ready": 3,
+  "negative_webgl_rejected": true,
+  "pixels": "GPU-dependent; smoke PNG deliberately kept local"
+}

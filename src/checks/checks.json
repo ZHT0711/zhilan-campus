@@ -1,0 +1,661 @@
+{
+  "Prototypes": {
+    "parts": 5418,
+    "instances": 0,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "EXTREME_ASPECT": 696,
+      "THIN_WALL": 679,
+      "PART_INTERSECTION": 265,
+      "GRAZING_GAP": 771,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Campus": {
+    "parts": 2350,
+    "instances": 69271,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 679,
+      "EXTREME_ASPECT": 695,
+      "GRAZING_GAP": 2628,
+      "PART_INTERSECTION": 413,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Poet": {
+    "parts": 77,
+    "instances": 51,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "PART_INTERSECTION": 146
+    }
+  },
+  "Pond": {
+    "parts": 912,
+    "instances": 283,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 6,
+      "EXTREME_ASPECT": 21,
+      "PART_INTERSECTION": 1054
+    }
+  },
+  "Court": {
+    "parts": 1006,
+    "instances": 462,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 91,
+      "EXTREME_ASPECT": 106,
+      "PART_INTERSECTION": 771,
+      "GRAZING_GAP": 1,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "North": {
+    "parts": 248,
+    "instances": 3585,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 65,
+      "EXTREME_ASPECT": 87,
+      "PART_INTERSECTION": 54,
+      "GRAZING_GAP": 101,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Yard": {
+    "parts": 1354,
+    "instances": 8187,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 200,
+      "EXTREME_ASPECT": 253,
+      "PART_INTERSECTION": 138,
+      "GRAZING_GAP": 77,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Block": {
+    "parts": 2504,
+    "instances": 22321,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "EXTREME_ASPECT": 407,
+      "THIN_WALL": 312,
+      "PART_INTERSECTION": 420,
+      "GRAZING_GAP": 15,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Bridges": {
+    "parts": 486,
+    "instances": 9931,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 123,
+      "EXTREME_ASPECT": 171,
+      "PART_INTERSECTION": 254,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "West": {
+    "parts": 50,
+    "instances": 2070,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 22,
+      "EXTREME_ASPECT": 30,
+      "PART_INTERSECTION": 584,
+      "GRAZING_GAP": 142,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Circuit": {
+    "parts": 380,
+    "instances": 2201,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 102,
+      "EXTREME_ASPECT": 157,
+      "GRAZING_GAP": 243,
+      "PART_INTERSECTION": 249,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Route": {
+    "parts": 394,
+    "instances": 2223,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 111,
+      "EXTREME_ASPECT": 165,
+      "GRAZING_GAP": 266,
+      "PART_INTERSECTION": 231,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Main": {
+    "parts": 913,
+    "instances": 10775,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "EXTREME_ASPECT": 113,
+      "THIN_WALL": 88,
+      "PART_INTERSECTION": 224,
+      "GRAZING_GAP": 909,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Dining": {
+    "parts": 443,
+    "instances": 5819,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 52,
+      "EXTREME_ASPECT": 82,
+      "PART_INTERSECTION": 78,
+      "GRAZING_GAP": 575,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "DiningOpen": {
+    "parts": 263,
+    "instances": 4284,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 32,
+      "EXTREME_ASPECT": 44,
+      "GRAZING_GAP": 527,
+      "PART_INTERSECTION": 311,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "DiningDetail": {
+    "parts": 120,
+    "instances": 361,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 19,
+      "EXTREME_ASPECT": 19,
+      "GRAZING_GAP": 56,
+      "PART_INTERSECTION": 32
+    }
+  },
+  "Gallery": {
+    "parts": 310,
+    "instances": 3612,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 18,
+      "EXTREME_ASPECT": 23,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Study": {
+    "parts": 175,
+    "instances": 1124,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "EXTREME_ASPECT": 27,
+      "THIN_WALL": 31,
+      "PART_INTERSECTION": 1391,
+      "GRAZING_GAP": 133
+    }
+  },
+  "StudyOpen": {
+    "parts": 87,
+    "instances": 952,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "EXTREME_ASPECT": 19,
+      "THIN_WALL": 21,
+      "PART_INTERSECTION": 1115,
+      "GRAZING_GAP": 97
+    }
+  },
+  "Stairs": {
+    "parts": 30,
+    "instances": 162,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 16,
+      "EXTREME_ASPECT": 10,
+      "PART_INTERSECTION": 247,
+      "GRAZING_GAP": 89
+    }
+  },
+  "Corridor": {
+    "parts": 83,
+    "instances": 117,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 12,
+      "EXTREME_ASPECT": 6,
+      "PART_INTERSECTION": 227,
+      "GRAZING_GAP": 30
+    }
+  },
+  "Shop": {
+    "parts": 133,
+    "instances": 2556,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 6,
+      "EXTREME_ASPECT": 18,
+      "PART_INTERSECTION": 1224,
+      "GRAZING_GAP": 46
+    }
+  },
+  "ShopOpen": {
+    "parts": 54,
+    "instances": 2139,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 4,
+      "EXTREME_ASPECT": 4,
+      "PART_INTERSECTION": 420,
+      "GRAZING_GAP": 211,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Bridge": {
+    "parts": 55,
+    "instances": 911,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 7,
+      "EXTREME_ASPECT": 9,
+      "PART_INTERSECTION": 2440,
+      "GRAZING_GAP": 114
+    }
+  },
+  "JointTable": {
+    "parts": 10,
+    "instances": 12,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {}
+  },
+  "JointWindow": {
+    "parts": 4,
+    "instances": 21,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {}
+  },
+  "Measure": {
+    "parts": 5,
+    "instances": 1,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 5,
+      "EXTREME_ASPECT": 5,
+      "GRAZING_GAP": 4
+    }
+  },
+  "Annex": {
+    "parts": 347,
+    "instances": 4738,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 75,
+      "EXTREME_ASPECT": 105,
+      "PART_INTERSECTION": 160,
+      "GRAZING_GAP": 6,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Title": {
+    "parts": 60,
+    "instances": 47,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 32,
+      "EXTREME_ASPECT": 16
+    }
+  },
+  "Tablet": {
+    "parts": 23,
+    "instances": 0,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {}
+  },
+  "Office": {
+    "parts": 260,
+    "instances": 909,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 20,
+      "EXTREME_ASPECT": 16,
+      "GRAZING_GAP": 1141
+    }
+  },
+  "Library": {
+    "parts": 253,
+    "instances": 935,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 15,
+      "EXTREME_ASPECT": 9,
+      "GRAZING_GAP": 1111
+    }
+  },
+  "Chengyun": {
+    "parts": 394,
+    "instances": 7548,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 42,
+      "EXTREME_ASPECT": 71,
+      "PART_INTERSECTION": 2469,
+      "GRAZING_GAP": 321,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Gate": {
+    "parts": 312,
+    "instances": 749,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 164,
+      "EXTREME_ASPECT": 97,
+      "PART_INTERSECTION": 699,
+      "GRAZING_GAP": 82
+    }
+  },
+  "Fold": {
+    "parts": 90,
+    "instances": 37,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 8,
+      "EXTREME_ASPECT": 9,
+      "GRAZING_GAP": 1
+    }
+  },
+  "Soffit": {
+    "parts": 53,
+    "instances": 163,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "EXTREME_ASPECT": 6,
+      "THIN_WALL": 44
+    }
+  },
+  "Emblem": {
+    "parts": 82,
+    "instances": 0,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {}
+  },
+  "Gym": {
+    "parts": 533,
+    "instances": 10138,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 132,
+      "EXTREME_ASPECT": 169,
+      "GRAZING_GAP": 102,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Track": {
+    "parts": 692,
+    "instances": 17189,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 229,
+      "EXTREME_ASPECT": 270,
+      "GRAZING_GAP": 59,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Water": {
+    "parts": 28,
+    "instances": 73,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 4,
+      "EXTREME_ASPECT": 6,
+      "PART_INTERSECTION": 72,
+      "GRAZING_GAP": 29
+    }
+  },
+  "Pavilion": {
+    "parts": 270,
+    "instances": 278,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "EXTREME_ASPECT": 3,
+      "GRAZING_GAP": 119,
+      "PART_INTERSECTION": 2725,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "Dorm": {
+    "parts": 60,
+    "instances": 1236,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "EXTREME_ASPECT": 18,
+      "THIN_WALL": 12
+    }
+  },
+  "Stand": {
+    "parts": 85,
+    "instances": 6036,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 28,
+      "EXTREME_ASPECT": 36,
+      "GRAZING_GAP": 248,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "NorthCourt": {
+    "parts": 45,
+    "instances": 1471,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 12,
+      "EXTREME_ASPECT": 20
+    }
+  },
+  "Auxiliary": {
+    "parts": 80,
+    "instances": 711,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 20,
+      "EXTREME_ASPECT": 26,
+      "PART_INTERSECTION": 804,
+      "GRAZING_GAP": 52
+    }
+  },
+  "FrontLinks": {
+    "parts": 80,
+    "instances": 678,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 8,
+      "EXTREME_ASPECT": 8
+    }
+  },
+  "FourStairs": {
+    "parts": 106,
+    "instances": 702,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 79,
+      "EXTREME_ASPECT": 67,
+      "GRAZING_GAP": 144
+    }
+  },
+  "RearStairs": {
+    "parts": 58,
+    "instances": 148,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 40,
+      "EXTREME_ASPECT": 32,
+      "GRAZING_GAP": 32
+    }
+  },
+  "GymOpen": {
+    "parts": 373,
+    "instances": 3952,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 63,
+      "EXTREME_ASPECT": 98,
+      "GRAZING_GAP": 130,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "GymRoof": {
+    "parts": 14,
+    "instances": 1613,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 2,
+      "EXTREME_ASPECT": 2
+    }
+  },
+  "DiningCeiling14": {
+    "parts": 104,
+    "instances": 1368,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "EXTREME_ASPECT": 8,
+      "THIN_WALL": 4,
+      "PART_INTERSECTION": 123
+    }
+  },
+  "StandBase": {
+    "parts": 85,
+    "instances": 6036,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 28,
+      "EXTREME_ASPECT": 36,
+      "GRAZING_GAP": 59,
+      "CONTACT_CHECK_INCOMPLETE": 1
+    }
+  },
+  "FrontStairDetail": {
+    "parts": 28,
+    "instances": 242,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "warnings": {
+      "THIN_WALL": 15,
+      "EXTREME_ASPECT": 11,
+      "GRAZING_GAP": 56
+    }
+  }
+}

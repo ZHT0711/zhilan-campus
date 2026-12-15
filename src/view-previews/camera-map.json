@@ -1,0 +1,7620 @@
+{
+  "schema": 1,
+  "complete": true,
+  "size": [
+    1180,
+    1180
+  ],
+  "indices_zero_based": true,
+  "requested_indices": "all",
+  "frames_required": 3,
+  "captures": [
+    {
+      "version": 1,
+      "index": 0,
+      "title": "本部全景",
+      "model": "Campus",
+      "ready": true,
+      "frame": 5,
+      "calls": 2131,
+      "selected": 0,
+      "rendered": 0,
+      "sequence": 2,
+      "renderSequence": 2,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "0",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "0",
+        "calls": "2131",
+        "frame": "5",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-135.00000000000003,318,414.00000000000006]",
+        "cameraTarget": "[-24,2,37]",
+        "cameraFov": "58.0645943938159",
+        "cameraAspect": "1",
+        "captureSequence": "2",
+        "captureModel": "Campus",
+        "captureCamera": "[-135.00000000000003,318,414.00000000000006,-24,2,37,58.0645943938159,1]"
+      },
+      "eye": [
+        -135.00000000000003,
+        318,
+        414.00000000000006
+      ],
+      "target": [
+        -24,
+        2,
+        37
+      ],
+      "quaternion": [
+        -0.3287763226284346,
+        -0.13457899375391036,
+        -0.04739495001679901,
+        0.9335675352281769
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 58.0645943938159,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -135,
+        318,
+        414
+      ],
+      "presetTarget": [
+        -24,
+        2,
+        37
+      ],
+      "presetFov": 45,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-000.png",
+      "output_sha256": "12ce363d5f01dec06acbe4f7fcde1330bd1e0c11234718e383a9d676abcdfa73",
+      "output_bytes": 544415,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          39.28137380530656,
+          37.38875596561426,
+          44.671006342401014
+        ],
+        "rgb_mean": [
+          214.2951134731399,
+          219.428716604424,
+          210.59527865555876
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 1,
+      "title": "主楼内院",
+      "model": "Block",
+      "ready": true,
+      "frame": 9,
+      "calls": 752,
+      "selected": 1,
+      "rendered": 1,
+      "sequence": 3,
+      "renderSequence": 3,
+      "renderModel": "Block",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "1",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "877",
+        "view": "1",
+        "calls": "752",
+        "frame": "9",
+        "renderedAsset": "Block",
+        "cameraEye": "[-1,65,98]",
+        "cameraTarget": "[0,6,24.999999999999996]",
+        "cameraFov": "69.7961601818916",
+        "cameraAspect": "1",
+        "captureSequence": "3",
+        "captureModel": "Block",
+        "captureCamera": "[-1,65,98,0,6,24.999999999999996,69.7961601818916,1]",
+        "loadedBlock": "752"
+      },
+      "eye": [
+        -1,
+        65,
+        98
+      ],
+      "target": [
+        0,
+        6,
+        24.999999999999996
+      ],
+      "quaternion": [
+        -0.33333159538498314,
+        -0.006457127088809797,
+        -0.0022829860221090905,
+        0.9427847797894724
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 69.7961601818916,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -1,
+        65,
+        98
+      ],
+      "presetTarget": [
+        0,
+        6,
+        25
+      ],
+      "presetFov": 55,
+      "source_sha256": "d331d3909632968fdcdcfce8cab55dc18dcd3cbec07e8bfabc8115e8c87a75dd",
+      "source_bytes": 6990344,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-001.png",
+      "output_sha256": "958e1ad53d3dd88301cfbec05656e4b955f91ca4c801e29c894e6b17056ca50d",
+      "output_bytes": 383668,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          37.680806257592764,
+          36.35367055974419,
+          43.30392310290091
+        ],
+        "rgb_mean": [
+          212.45066001149095,
+          216.60327420281527,
+          207.69345733984488
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 2,
+      "title": "双桥俯视",
+      "model": "Block",
+      "ready": true,
+      "frame": 13,
+      "calls": 752,
+      "selected": 2,
+      "rendered": 2,
+      "sequence": 4,
+      "renderSequence": 4,
+      "renderModel": "Block",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "2",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "877",
+        "view": "2",
+        "calls": "752",
+        "frame": "13",
+        "renderedAsset": "Block",
+        "cameraEye": "[0,86,25.010000000032793]",
+        "cameraTarget": "[0,0,25]",
+        "cameraFov": "72.07632242114275",
+        "cameraAspect": "1",
+        "captureSequence": "4",
+        "captureModel": "Block",
+        "captureCamera": "[0,86,25.010000000032793,0,0,25,72.07632242114275,1]",
+        "loadedBlock": "752"
+      },
+      "eye": [
+        0,
+        86,
+        25.010000000032793
+      ],
+      "target": [
+        0,
+        0,
+        25
+      ],
+      "quaternion": [
+        -0.7070656691321666,
+        0,
+        0,
+        0.7071478908507621
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 72.07632242114275,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        0,
+        86,
+        25.01
+      ],
+      "presetTarget": [
+        0,
+        0,
+        25
+      ],
+      "presetFov": 57,
+      "source_sha256": "d331d3909632968fdcdcfce8cab55dc18dcd3cbec07e8bfabc8115e8c87a75dd",
+      "source_bytes": 6990344,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-002.png",
+      "output_sha256": "f0841d47548c2f6e43c5a6bd150237a12dd86a35e786a89471ec5edb29adbe9d",
+      "output_bytes": 337269,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          43.971026796826735,
+          39.23596386110852,
+          56.018327414049324
+        ],
+        "rgb_mean": [
+          196.5818773340994,
+          201.94475653547832,
+          183.789304797472
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 3,
+      "title": "西玻璃廊桥",
+      "model": "Campus",
+      "ready": true,
+      "frame": 17,
+      "calls": 424,
+      "selected": 3,
+      "rendered": 3,
+      "sequence": 5,
+      "renderSequence": 5,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "3",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "3",
+        "calls": "424",
+        "frame": "17",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-8,9.999999999999998,19.8]",
+        "cameraTarget": "[-24.45,10.4,18.3]",
+        "cameraFov": "86.35221622592509",
+        "cameraAspect": "1",
+        "captureSequence": "5",
+        "captureModel": "Campus",
+        "captureCamera": "[-8,9.999999999999998,19.8,-24.45,10.4,18.3,86.35221622592509,1]",
+        "loadedBlock": "752"
+      },
+      "eye": [
+        -8,
+        9.999999999999998,
+        19.8
+      ],
+      "target": [
+        -24.45,
+        10.4,
+        18.3
+      ],
+      "quaternion": [
+        0.00893984200330387,
+        0.6741876989642698,
+        -0.008161748309361035,
+        0.7384608396216782
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 86.35221622592509,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -8,
+        10,
+        19.8
+      ],
+      "presetTarget": [
+        -24.45,
+        10.4,
+        18.3
+      ],
+      "presetFov": 70,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-003.png",
+      "output_sha256": "5c0a57d7d54721e2cafb397f8610a21d0ac831f64af50ad9f1763ece5cfde9d8",
+      "output_bytes": 352233,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          53.23471050117736,
+          44.78941089095577,
+          52.22346266752175
+        ],
+        "rgb_mean": [
+          138.52783036483768,
+          148.88040649238724,
+          140.1478691467969
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 4,
+      "title": "东玻璃廊桥",
+      "model": "Campus",
+      "ready": true,
+      "frame": 21,
+      "calls": 441,
+      "selected": 4,
+      "rendered": 4,
+      "sequence": 6,
+      "renderSequence": 6,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "4",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "4",
+        "calls": "441",
+        "frame": "21",
+        "renderedAsset": "Campus",
+        "cameraEye": "[6,10.000000000000002,20.999999999999996]",
+        "cameraTarget": "[22.05,10,18.399999999999995]",
+        "cameraFov": "86.35221622592509",
+        "cameraAspect": "1",
+        "captureSequence": "6",
+        "captureModel": "Campus",
+        "captureCamera": "[6,10.000000000000002,20.999999999999996,22.05,10,18.399999999999995,86.35221622592509,1]",
+        "loadedBlock": "752"
+      },
+      "eye": [
+        6,
+        10.000000000000002,
+        20.999999999999996
+      ],
+      "target": [
+        22.05,
+        10,
+        18.399999999999995
+      ],
+      "quaternion": [
+        -4.160037911776653e-17,
+        -0.6481090996909948,
+        -3.540368033974391e-17,
+        0.7615475000928886
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 86.35221622592509,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        6,
+        10,
+        21
+      ],
+      "presetTarget": [
+        22.05,
+        10,
+        18.4
+      ],
+      "presetFov": 70,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-004.png",
+      "output_sha256": "61c17788538b1608af8bac16dd14ae7a3010f65ad38d61f05a66b019e2a2f324",
+      "output_bytes": 392014,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          55.080434679550066,
+          44.414208830253614,
+          56.214241836656655
+        ],
+        "rgb_mean": [
+          156.0798333812123,
+          169.79145935076127,
+          159.0988918414249
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 5,
+      "title": "桥内向北",
+      "model": "Campus",
+      "ready": true,
+      "frame": 25,
+      "calls": 512,
+      "selected": 5,
+      "rendered": 5,
+      "sequence": 7,
+      "renderSequence": 7,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "5",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "5",
+        "calls": "512",
+        "frame": "25",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-24.45,8.48,28.6]",
+        "cameraTarget": "[-24.45,8.49,11.999999999999998]",
+        "cameraFov": "72",
+        "cameraAspect": "1",
+        "captureSequence": "7",
+        "captureModel": "Campus",
+        "captureCamera": "[-24.45,8.48,28.6,-24.45,8.49,11.999999999999998,72,1]",
+        "loadedBlock": "752"
+      },
+      "eye": [
+        -24.45,
+        8.48,
+        28.6
+      ],
+      "target": [
+        -24.45,
+        8.49,
+        11.999999999999998
+      ],
+      "quaternion": [
+        0.0003012047782871975,
+        0,
+        0,
+        0.9999999546378399
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 72,
+      "aspect": 1,
+      "near": 0.028,
+      "far": 2600,
+      "presetEye": [
+        -24.45,
+        8.48,
+        28.6
+      ],
+      "presetTarget": [
+        -24.45,
+        8.49,
+        12
+      ],
+      "presetFov": 72,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-005.png",
+      "output_sha256": "687a49824b434b87bd172415b7553f649f57084ff23bd5fc2a553d183aa51a77",
+      "output_bytes": 128611,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          50.40039490288299,
+          43.86816004167358,
+          40.71270269385061
+        ],
+        "rgb_mean": [
+          169.87317940247056,
+          172.12858733122667,
+          165.7417301062913
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 6,
+      "title": "楼道平面",
+      "model": "Route",
+      "ready": true,
+      "frame": 29,
+      "calls": 61,
+      "selected": 6,
+      "rendered": 6,
+      "sequence": 8,
+      "renderSequence": 8,
+      "renderModel": "Route",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "6",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "136",
+        "view": "6",
+        "calls": "61",
+        "frame": "29",
+        "renderedAsset": "Route",
+        "cameraEye": "[0,81,26.019999999993676]",
+        "cameraTarget": "[0,6.92,25.999999999999996]",
+        "cameraFov": "72.07632242114275",
+        "cameraAspect": "1",
+        "captureSequence": "8",
+        "captureModel": "Route",
+        "captureCamera": "[0,81,26.019999999993676,0,6.92,25.999999999999996,72.07632242114275,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61"
+      },
+      "eye": [
+        0,
+        81,
+        26.019999999993676
+      ],
+      "target": [
+        0,
+        6.92,
+        25.999999999999996
+      ],
+      "quaternion": [
+        -0.7070113229673896,
+        0,
+        0,
+        0.7072022265207468
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 72.07632242114275,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        0,
+        81,
+        26.02
+      ],
+      "presetTarget": [
+        0,
+        6.92,
+        26
+      ],
+      "presetFov": 57,
+      "source_sha256": "a62f48a72f12e37310339faf39892bc47dceff5d391f6b37c74f2f555f98642f",
+      "source_bytes": 480104,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-006.png",
+      "output_sha256": "7a9576c28423c3a89744a60dcbf1714407d54dc7dd29803123a2965a2cc1d729",
+      "output_bytes": 387535,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          19.83491830209156,
+          20.24510539574252,
+          24.60217616293675
+        ],
+        "rgb_mean": [
+          230.0996136167768,
+          231.88078784831944,
+          224.28619362252226
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 7,
+      "title": "三层剖看",
+      "model": "Circuit",
+      "ready": true,
+      "frame": 33,
+      "calls": 58,
+      "selected": 7,
+      "rendered": 7,
+      "sequence": 9,
+      "renderSequence": 9,
+      "renderModel": "Circuit",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "7",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "136",
+        "view": "7",
+        "calls": "58",
+        "frame": "33",
+        "renderedAsset": "Circuit",
+        "cameraEye": "[-56.99999999999999,58.00000000000001,95.99999999999999]",
+        "cameraTarget": "[0,7.6000000000000005,28]",
+        "cameraFov": "65.16913317832346",
+        "cameraAspect": "1",
+        "captureSequence": "9",
+        "captureModel": "Circuit",
+        "captureCamera": "[-56.99999999999999,58.00000000000001,95.99999999999999,0,7.6000000000000005,28,65.16913317832346,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58"
+      },
+      "eye": [
+        -56.99999999999999,
+        58.00000000000001,
+        95.99999999999999
+      ],
+      "target": [
+        0,
+        7.6000000000000005,
+        28
+      ],
+      "quaternion": [
+        -0.2400409202740845,
+        -0.3304446472116823,
+        -0.08729878645815745,
+        0.9086064129236875
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 65.16913317832346,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -57,
+        58,
+        96
+      ],
+      "presetTarget": [
+        0,
+        7.6,
+        28
+      ],
+      "presetFov": 51,
+      "source_sha256": "ec10e069157ec2e272ce1c7762fa19ed3ef6d42032a5003dc9f5d82417cdd2f7",
+      "source_bytes": 468312,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-007.png",
+      "output_sha256": "ed403362a8058b51ed731c9080bb2515f7175d8b89f29b7a3d6c079687367bdd",
+      "output_bytes": 375950,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          17.959162421080766,
+          15.293770004705108,
+          14.013395024969295
+        ],
+        "rgb_mean": [
+          230.17236067222063,
+          234.5614047687446,
+          229.278952168917
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 8,
+      "title": "主楼正面",
+      "model": "Campus",
+      "ready": true,
+      "frame": 37,
+      "calls": 1252,
+      "selected": 8,
+      "rendered": 8,
+      "sequence": 10,
+      "renderSequence": 10,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "8",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "8",
+        "calls": "1252",
+        "frame": "37",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-1.6000000000000003,4.300000000000005,106.00000000000001]",
+        "cameraTarget": "[0,11.700000000000001,54.00000000000001]",
+        "cameraFov": "62.82258642457197",
+        "cameraAspect": "1",
+        "captureSequence": "10",
+        "captureModel": "Campus",
+        "captureCamera": "[-1.6000000000000003,4.300000000000005,106.00000000000001,0,11.700000000000001,54.00000000000001,62.82258642457197,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58"
+      },
+      "eye": [
+        -1.6000000000000003,
+        4.300000000000005,
+        106.00000000000001
+      ],
+      "target": [
+        0,
+        11.700000000000001,
+        54.00000000000001
+      ],
+      "quaternion": [
+        0.07057918705526033,
+        -0.015340794788964633,
+        0.0010855767665432115,
+        0.9973876176757688
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 62.82258642457197,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -1.6,
+        4.3,
+        106
+      ],
+      "presetTarget": [
+        0,
+        11.7,
+        54
+      ],
+      "presetFov": 49,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-008.png",
+      "output_sha256": "82787c60f72b9a6cfa56f7dc6221c1120d7023c29f257caeafbfbe86e02d04d0",
+      "output_bytes": 289949,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          45.47615304364086,
+          48.961376124053416,
+          47.109974832430986
+        ],
+        "rgb_mean": [
+          184.4911174949727,
+          184.26477664464235,
+          180.6301716460787
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 9,
+      "title": "南楼楼道",
+      "model": "Campus",
+      "ready": true,
+      "frame": 41,
+      "calls": 1025,
+      "selected": 9,
+      "rendered": 9,
+      "sequence": 11,
+      "renderSequence": 11,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "9",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "9",
+        "calls": "1025",
+        "frame": "41",
+        "renderedAsset": "Campus",
+        "cameraEye": "[22.72,12.04,53.89999999999999]",
+        "cameraTarget": "[-8,12.039999999999997,53.89999999999999]",
+        "cameraFov": "71",
+        "cameraAspect": "1",
+        "captureSequence": "11",
+        "captureModel": "Campus",
+        "captureCamera": "[22.72,12.04,53.89999999999999,-8,12.039999999999997,53.89999999999999,71,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58"
+      },
+      "eye": [
+        22.72,
+        12.04,
+        53.89999999999999
+      ],
+      "target": [
+        -8,
+        12.039999999999997,
+        53.89999999999999
+      ],
+      "quaternion": [
+        -2.044391222244499e-17,
+        0.7071067811865475,
+        2.044391222244499e-17,
+        0.7071067811865476
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 71,
+      "aspect": 1,
+      "near": 0.028,
+      "far": 2600,
+      "presetEye": [
+        22.72,
+        12.04,
+        53.9
+      ],
+      "presetTarget": [
+        -8,
+        12.04,
+        53.9
+      ],
+      "presetFov": 71,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-009.png",
+      "output_sha256": "0c938066d0e28810d0133a8f6dd568be74dcb36665312faab0b13eb956249c9e",
+      "output_bytes": 135181,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          50.34817039950818,
+          47.10473513284075,
+          44.84210513154692
+        ],
+        "rgb_mean": [
+          173.3906707842574,
+          170.06485923585177,
+          160.4101307095662
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 10,
+      "title": "北楼横廊",
+      "model": "Campus",
+      "ready": true,
+      "frame": 45,
+      "calls": 509,
+      "selected": 10,
+      "rendered": 10,
+      "sequence": 12,
+      "renderSequence": 12,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "10",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "10",
+        "calls": "509",
+        "frame": "45",
+        "renderedAsset": "Campus",
+        "cameraEye": "[21.799999999999997,8.480000000000002,5.080000000000003]",
+        "cameraTarget": "[-14,8.48,5.080000000000001]",
+        "cameraFov": "71",
+        "cameraAspect": "1",
+        "captureSequence": "12",
+        "captureModel": "Campus",
+        "captureCamera": "[21.799999999999997,8.480000000000002,5.080000000000003,-14,8.48,5.080000000000001,71,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58"
+      },
+      "eye": [
+        21.799999999999997,
+        8.480000000000002,
+        5.080000000000003
+      ],
+      "target": [
+        -14,
+        8.48,
+        5.080000000000001
+      ],
+      "quaternion": [
+        -1.7542932499260057e-17,
+        0.7071067811865475,
+        1.7542932499260057e-17,
+        0.7071067811865476
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 71,
+      "aspect": 1,
+      "near": 0.028,
+      "far": 2600,
+      "presetEye": [
+        21.8,
+        8.48,
+        5.08
+      ],
+      "presetTarget": [
+        -14,
+        8.48,
+        5.08
+      ],
+      "presetFov": 71,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-010.png",
+      "output_sha256": "1fa649fdc8bbf22a1d89acd0143b2aa58cd648e9b971f20f6050fef4af5bf711",
+      "output_bytes": 30998,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          56.08945339659972,
+          49.23853978052122,
+          44.40390856058854
+        ],
+        "rgb_mean": [
+          174.4681973570813,
+          172.56421286986497,
+          162.8977441827061
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 11,
+      "title": "楼梯间",
+      "model": "Campus",
+      "ready": true,
+      "frame": 49,
+      "calls": 764,
+      "selected": 11,
+      "rendered": 11,
+      "sequence": 13,
+      "renderSequence": 13,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "11",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "11",
+        "calls": "764",
+        "frame": "49",
+        "renderedAsset": "Campus",
+        "cameraEye": "[19.39,8.49,52.18]",
+        "cameraTarget": "[19.39,9.11,46.31]",
+        "cameraFov": "74",
+        "cameraAspect": "1",
+        "captureSequence": "13",
+        "captureModel": "Campus",
+        "captureCamera": "[19.39,8.49,52.18,19.39,9.11,46.31,74,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58"
+      },
+      "eye": [
+        19.39,
+        8.49,
+        52.18
+      ],
+      "target": [
+        19.39,
+        9.11,
+        46.31
+      ],
+      "quaternion": [
+        0.05259154769420685,
+        0,
+        0,
+        0.9986161069756125
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 74,
+      "aspect": 1,
+      "near": 0.028,
+      "far": 2600,
+      "presetEye": [
+        19.39,
+        8.49,
+        52.18
+      ],
+      "presetTarget": [
+        19.39,
+        9.11,
+        46.31
+      ],
+      "presetFov": 74,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-011.png",
+      "output_sha256": "d52c5dd48cea656fb1fb999892ee56c091e01c66118ff5a96cc49e3fb6a9b353",
+      "output_bytes": 163896,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          49.32028824308898,
+          50.435468258110454,
+          49.93095419863169
+        ],
+        "rgb_mean": [
+          144.07241669060616,
+          139.0756011203677,
+          131.69667839701236
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 12,
+      "title": "屈原像",
+      "model": "Block",
+      "ready": true,
+      "frame": 53,
+      "calls": 274,
+      "selected": 12,
+      "rendered": 12,
+      "sequence": 14,
+      "renderSequence": 14,
+      "renderModel": "Block",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "12",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "877",
+        "view": "12",
+        "calls": "274",
+        "frame": "53",
+        "renderedAsset": "Block",
+        "cameraEye": "[0,1.8200000000000007,33.75]",
+        "cameraTarget": "[0,4.04,22]",
+        "cameraFov": "62.82258642457197",
+        "cameraAspect": "1",
+        "captureSequence": "14",
+        "captureModel": "Block",
+        "captureCamera": "[0,1.8200000000000007,33.75,0,4.04,22,62.82258642457197,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58"
+      },
+      "eye": [
+        0,
+        1.8200000000000007,
+        33.75
+      ],
+      "target": [
+        0,
+        4.04,
+        22
+      ],
+      "quaternion": [
+        0.09323189556575402,
+        0,
+        0,
+        0.9956444212916661
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 62.82258642457197,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        0,
+        1.82,
+        33.75
+      ],
+      "presetTarget": [
+        0,
+        4.04,
+        22
+      ],
+      "presetFov": 49,
+      "source_sha256": "d331d3909632968fdcdcfce8cab55dc18dcd3cbec07e8bfabc8115e8c87a75dd",
+      "source_bytes": 6990344,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-012.png",
+      "output_sha256": "587deaea99560e9c20317e5e63023934ee51c429dc1f17451bce43ccb5b455af",
+      "output_bytes": 329965,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          49.01024201602991,
+          58.73416556894384,
+          57.83475038826841
+        ],
+        "rgb_mean": [
+          161.19131643205975,
+          151.18864765871876,
+          147.55010772766445
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 13,
+      "title": "石刻与衣褶",
+      "model": "Block",
+      "ready": true,
+      "frame": 57,
+      "calls": 250,
+      "selected": 13,
+      "rendered": 13,
+      "sequence": 15,
+      "renderSequence": 15,
+      "renderModel": "Block",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "13",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "877",
+        "view": "13",
+        "calls": "250",
+        "frame": "57",
+        "renderedAsset": "Block",
+        "cameraEye": "[1.8400000000000003,4.33,29.87]",
+        "cameraTarget": "[0,4.3,22]",
+        "cameraFov": "72.07632242114275",
+        "cameraAspect": "1",
+        "captureSequence": "15",
+        "captureModel": "Block",
+        "captureCamera": "[1.8400000000000003,4.33,29.87,0,4.3,22,72.07632242114275,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58"
+      },
+      "eye": [
+        1.8400000000000003,
+        4.33,
+        29.87
+      ],
+      "target": [
+        0,
+        4.3,
+        22
+      ],
+      "quaternion": [
+        -0.0018436890213752526,
+        0.1145844349530171,
+        0.00021265910993615328,
+        0.9934117790993789
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 72.07632242114275,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        1.84,
+        4.33,
+        29.87
+      ],
+      "presetTarget": [
+        0,
+        4.3,
+        22
+      ],
+      "presetFov": 57,
+      "source_sha256": "d331d3909632968fdcdcfce8cab55dc18dcd3cbec07e8bfabc8115e8c87a75dd",
+      "source_bytes": 6990344,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-013.png",
+      "output_sha256": "17817093a010267d329f2d83cb4a08914dfb4efeaa2d4b37e35154b22f194cb1",
+      "output_bytes": 372863,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          51.65112775127091,
+          59.53967583905672,
+          57.8008581603515
+        ],
+        "rgb_mean": [
+          152.14064277506463,
+          145.08456406205113,
+          141.1782045389256
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 14,
+      "title": "内院全貌",
+      "model": "Block",
+      "ready": true,
+      "frame": 61,
+      "calls": 295,
+      "selected": 14,
+      "rendered": 14,
+      "sequence": 16,
+      "renderSequence": 16,
+      "renderModel": "Block",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "14",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "877",
+        "view": "14",
+        "calls": "295",
+        "frame": "61",
+        "renderedAsset": "Block",
+        "cameraEye": "[-13.999999999999998,19.100000000000005,42.7]",
+        "cameraTarget": "[0,2.72,21]",
+        "cameraFov": "89.51367459260906",
+        "cameraAspect": "1",
+        "captureSequence": "16",
+        "captureModel": "Block",
+        "captureCamera": "[-13.999999999999998,19.100000000000005,42.7,0,2.72,21,89.51367459260906,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58"
+      },
+      "eye": [
+        -13.999999999999998,
+        19.100000000000005,
+        42.7
+      ],
+      "target": [
+        0,
+        2.72,
+        21
+      ],
+      "quaternion": [
+        -0.2675117857131901,
+        -0.2713694597011145,
+        -0.07880540736144329,
+        0.9211871517865751
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 89.51367459260906,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -14,
+        19.1,
+        42.7
+      ],
+      "presetTarget": [
+        0,
+        2.72,
+        21
+      ],
+      "presetFov": 73,
+      "source_sha256": "d331d3909632968fdcdcfce8cab55dc18dcd3cbec07e8bfabc8115e8c87a75dd",
+      "source_bytes": 6990344,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-014.png",
+      "output_sha256": "26ef156e3ede09b5aec868d0fdb7f12e2f265336fe17ac82b184de2c0cdccec5",
+      "output_bytes": 525967,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          44.215042479990196,
+          38.54083060699199,
+          47.33747293196771
+        ],
+        "rgb_mean": [
+          187.88266230968114,
+          173.43009982763573,
+          158.34196064349325
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 15,
+      "title": "北楼正面",
+      "model": "North",
+      "ready": true,
+      "frame": 65,
+      "calls": 37,
+      "selected": 15,
+      "rendered": 15,
+      "sequence": 17,
+      "renderSequence": 17,
+      "renderModel": "North",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "15",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "0",
+        "view": "15",
+        "calls": "37",
+        "frame": "65",
+        "renderedAsset": "North",
+        "cameraEye": "[-0.75,12.200000000000003,51.7]",
+        "cameraTarget": "[-0.75,12.2,6.800000000000001]",
+        "cameraFov": "62.82258642457197",
+        "cameraAspect": "1",
+        "captureSequence": "17",
+        "captureModel": "North",
+        "captureCamera": "[-0.75,12.200000000000003,51.7,-0.75,12.2,6.800000000000001,62.82258642457197,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37"
+      },
+      "eye": [
+        -0.75,
+        12.200000000000003,
+        51.7
+      ],
+      "target": [
+        -0.75,
+        12.2,
+        6.800000000000001
+      ],
+      "quaternion": [
+        -3.956251312695435e-17,
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 62.82258642457197,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -0.75,
+        12.2,
+        51.7
+      ],
+      "presetTarget": [
+        -0.75,
+        12.2,
+        6.8
+      ],
+      "presetFov": 49,
+      "source_sha256": "dc8d244331ba62eaf75cc4e0d57502135f244612b253b44c5b1e95a91d97e45b",
+      "source_bytes": 654084,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-015.png",
+      "output_sha256": "bc8944e6c2f4b3fa5bf22070c6bcaf470701df844d9ec90b1a16e58eee7c4905",
+      "output_bytes": 210293,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          40.9526345262002,
+          33.533246543779306,
+          29.077745677342705
+        ],
+        "rgb_mean": [
+          210.69652686009766,
+          217.1747084171215,
+          213.82934070669347
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 16,
+      "title": "池边看双桥",
+      "model": "Block",
+      "ready": true,
+      "frame": 69,
+      "calls": 284,
+      "selected": 16,
+      "rendered": 16,
+      "sequence": 18,
+      "renderSequence": 18,
+      "renderModel": "Block",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "16",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "877",
+        "view": "16",
+        "calls": "284",
+        "frame": "69",
+        "renderedAsset": "Block",
+        "cameraEye": "[0.10000000000000002,1.9199999999999982,41.38000000000001]",
+        "cameraTarget": "[0,7,17.65]",
+        "cameraFov": "88.46530721928858",
+        "cameraAspect": "1",
+        "captureSequence": "18",
+        "captureModel": "Block",
+        "captureCamera": "[0.10000000000000002,1.9199999999999982,41.38000000000001,0,7,17.65,88.46530721928858,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37"
+      },
+      "eye": [
+        0.10000000000000002,
+        1.9199999999999982,
+        41.38000000000001
+      ],
+      "target": [
+        0,
+        7,
+        17.65
+      ],
+      "quaternion": [
+        0.10524950069052122,
+        0.0020953206909406306,
+        -0.00022176366082647488,
+        0.9944436148201048
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 88.46530721928858,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        0.1,
+        1.92,
+        41.38
+      ],
+      "presetTarget": [
+        0,
+        7,
+        17.65
+      ],
+      "presetFov": 72,
+      "source_sha256": "d331d3909632968fdcdcfce8cab55dc18dcd3cbec07e8bfabc8115e8c87a75dd",
+      "source_bytes": 6990344,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-016.png",
+      "output_sha256": "91f1f7272ba22fa856a58a1f9abc9309ca20c78cdc122c14304752174010a650",
+      "output_bytes": 450069,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          50.44006604624137,
+          49.48723429174239,
+          56.93781495251045
+        ],
+        "rgb_mean": [
+          189.2503260557311,
+          176.55980034472853,
+          163.06731327204827
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 17,
+      "title": "文化长廊",
+      "model": "Campus",
+      "ready": true,
+      "frame": 73,
+      "calls": 942,
+      "selected": 17,
+      "rendered": 17,
+      "sequence": 19,
+      "renderSequence": 19,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "17",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "17",
+        "calls": "942",
+        "frame": "73",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-8.51,1.5099999999999998,63.38000000000001]",
+        "cameraTarget": "[-8.83,2.24,54.14000000000001]",
+        "cameraFov": "68.64771706502492",
+        "cameraAspect": "1",
+        "captureSequence": "19",
+        "captureModel": "Campus",
+        "captureCamera": "[-8.51,1.5099999999999998,63.38000000000001,-8.83,2.24,54.14000000000001,68.64771706502492,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37"
+      },
+      "eye": [
+        -8.51,
+        1.5099999999999998,
+        63.38000000000001
+      ],
+      "target": [
+        -8.83,
+        2.24,
+        54.14000000000001
+      ],
+      "quaternion": [
+        0.03938067266493314,
+        0.017294804814046702,
+        -0.0006817120634535426,
+        0.999074365408083
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 68.64771706502492,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -8.51,
+        1.51,
+        63.38
+      ],
+      "presetTarget": [
+        -8.83,
+        2.24,
+        54.14
+      ],
+      "presetFov": 54,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-017.png",
+      "output_sha256": "749b2465d6137a714cbdd78d6d0345b55327b14dc0447453b03e46df2b456918",
+      "output_bytes": 151311,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          54.322103147877236,
+          59.15950266315932,
+          60.07289941585117
+        ],
+        "rgb_mean": [
+          159.35454754380925,
+          157.32532533754667,
+          146.83241166331513
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 18,
+      "title": "教室开顶",
+      "model": "StudyOpen",
+      "ready": true,
+      "frame": 77,
+      "calls": 48,
+      "selected": 18,
+      "rendered": 18,
+      "sequence": 20,
+      "renderSequence": 20,
+      "renderModel": "StudyOpen",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "18",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "24",
+        "view": "18",
+        "calls": "48",
+        "frame": "77",
+        "renderedAsset": "StudyOpen",
+        "cameraEye": "[-1.9999999999999998,13,15.999999999999996]",
+        "cameraTarget": "[0,1,0.20000000000000004]",
+        "cameraFov": "67.49371880796113",
+        "cameraAspect": "1",
+        "captureSequence": "20",
+        "captureModel": "StudyOpen",
+        "captureCamera": "[-1.9999999999999998,13,15.999999999999996,0,1,0.20000000000000004,67.49371880796113,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48"
+      },
+      "eye": [
+        -1.9999999999999998,
+        13,
+        15.999999999999996
+      ],
+      "target": [
+        0,
+        1,
+        0.20000000000000004
+      ],
+      "quaternion": [
+        -0.31665403217883037,
+        -0.05966399408849727,
+        -0.019961750065017336,
+        0.9464523021519033
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 67.49371880796113,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -2,
+        13,
+        16
+      ],
+      "presetTarget": [
+        0,
+        1,
+        0.2
+      ],
+      "presetFov": 53,
+      "source_sha256": "901dfc4229d6e8687943701c2baf76fe2bd06d44cb00b59f09f0360968301d85",
+      "source_bytes": 198008,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-018.png",
+      "output_sha256": "73f0997a408ed4f3ff8cbc5d9c932ce484f884881d6e2d0245b873610a4181c7",
+      "output_bytes": 331283,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          24.611759075139236,
+          28.0790752311068,
+          31.48362644461055
+        ],
+        "rgb_mean": [
+          224.80817796610168,
+          226.7734436943407,
+          219.3880501292732
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 19,
+      "title": "餐英厅",
+      "model": "Campus",
+      "ready": true,
+      "frame": 81,
+      "calls": 482,
+      "selected": 19,
+      "rendered": 19,
+      "sequence": 21,
+      "renderSequence": 21,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "19",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "19",
+        "calls": "482",
+        "frame": "81",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-12.700000000000001,2.509999999999998,-58]",
+        "cameraTarget": "[8.9,4.9,-58]",
+        "cameraFov": "67.49371880796113",
+        "cameraAspect": "1",
+        "captureSequence": "21",
+        "captureModel": "Campus",
+        "captureCamera": "[-12.700000000000001,2.509999999999998,-58,8.9,4.9,-58,67.49371880796113,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48"
+      },
+      "eye": [
+        -12.700000000000001,
+        2.509999999999998,
+        -58
+      ],
+      "target": [
+        8.9,
+        4.9,
+        -58
+      ],
+      "quaternion": [
+        0.03894182996309051,
+        -0.7060336634177762,
+        0.03894182996309051,
+        0.7060336634177763
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 67.49371880796113,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -12.7,
+        2.51,
+        -58
+      ],
+      "presetTarget": [
+        8.9,
+        4.9,
+        -58
+      ],
+      "presetFov": 53,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-019.png",
+      "output_sha256": "88dc70b7fcc86a63df35f3be1f441f9776a5ab018b569bd87e631d1a142015ca",
+      "output_bytes": 146929,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          71.71544638475262,
+          64.36639411621056,
+          70.2687449398734
+        ],
+        "rgb_mean": [
+          135.5444060614766,
+          143.7349037632864,
+          128.05995978167192
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 20,
+      "title": "就餐区",
+      "model": "DiningOpen",
+      "ready": true,
+      "frame": 85,
+      "calls": 171,
+      "selected": 20,
+      "rendered": 20,
+      "sequence": 22,
+      "renderSequence": 22,
+      "renderModel": "DiningOpen",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "20",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "62",
+        "view": "20",
+        "calls": "171",
+        "frame": "85",
+        "renderedAsset": "DiningOpen",
+        "cameraEye": "[23.999999999999996,28,27]",
+        "cameraTarget": "[1,1,0]",
+        "cameraFov": "68.64771706502492",
+        "cameraAspect": "1",
+        "captureSequence": "22",
+        "captureModel": "DiningOpen",
+        "captureCamera": "[23.999999999999996,28,27,1,1,0,68.64771706502492,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171"
+      },
+      "eye": [
+        23.999999999999996,
+        28,
+        27
+      ],
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "quaternion": [
+        -0.29993654058140384,
+        0.3273881657023819,
+        0.11043266597648581,
+        0.889190467148302
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 68.64771706502492,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        24,
+        28,
+        27
+      ],
+      "presetTarget": [
+        1,
+        1,
+        0
+      ],
+      "presetFov": 54,
+      "source_sha256": "58996115ce4e8a4aa49a66f39e110f1059f51ffb29d4c5b325855797159a529b",
+      "source_bytes": 1194308,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-020.png",
+      "output_sha256": "a968affc59f8cceb03cbee24b8c81ab2b5c5668db21ce7aaf6712333ace07bcb",
+      "output_bytes": 420732,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          34.2265315012073,
+          33.24109718263005,
+          33.01272076776753
+        ],
+        "rgb_mean": [
+          219.08473068083885,
+          224.7408352484918,
+          218.51999138178684
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 21,
+      "title": "商店开顶",
+      "model": "ShopOpen",
+      "ready": true,
+      "frame": 89,
+      "calls": 53,
+      "selected": 21,
+      "rendered": 21,
+      "sequence": 23,
+      "renderSequence": 23,
+      "renderModel": "ShopOpen",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "21",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "7",
+        "view": "21",
+        "calls": "53",
+        "frame": "89",
+        "renderedAsset": "ShopOpen",
+        "cameraEye": "[9.999999999999998,14.000000000000002,15.999999999999996]",
+        "cameraTarget": "[0,1.1,0]",
+        "cameraFov": "66.33418373279967",
+        "cameraAspect": "1",
+        "captureSequence": "23",
+        "captureModel": "ShopOpen",
+        "captureCamera": "[9.999999999999998,14.000000000000002,15.999999999999996,0,1.1,0,66.33418373279967,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53"
+      },
+      "eye": [
+        9.999999999999998,
+        14.000000000000002,
+        15.999999999999996
+      ],
+      "target": [
+        0,
+        1.1,
+        0
+      ],
+      "quaternion": [
+        -0.2839313492989975,
+        0.263381722057491,
+        0.08143043953882707,
+        0.9183583945757748
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 66.33418373279967,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        10,
+        14,
+        16
+      ],
+      "presetTarget": [
+        0,
+        1.1,
+        0
+      ],
+      "presetFov": 52,
+      "source_sha256": "31acad713027b38d3870da46bdc7cd27284f82a7d0ea6d602bda01776c6de2c1",
+      "source_bytes": 306468,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-021.png",
+      "output_sha256": "44fffdb4f8638ecfa573839204b9929a917206820cb071ba8808dcc8eaf8e888",
+      "output_bytes": 368973,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          38.558289673063165,
+          38.191234532904794,
+          37.74071060636951
+        ],
+        "rgb_mean": [
+          216.4846186440678,
+          222.58310183855215,
+          216.590521401896
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 22,
+      "title": "南门",
+      "model": "Campus",
+      "ready": true,
+      "frame": 93,
+      "calls": 1847,
+      "selected": 22,
+      "rendered": 22,
+      "sequence": 24,
+      "renderSequence": 24,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "22",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "22",
+        "calls": "1847",
+        "frame": "93",
+        "renderedAsset": "Campus",
+        "cameraEye": "[0.39999999999999997,2.599999999999996,161]",
+        "cameraTarget": "[0,9.83,118]",
+        "cameraFov": "65.16913317832346",
+        "cameraAspect": "1",
+        "captureSequence": "24",
+        "captureModel": "Campus",
+        "captureCamera": "[0.39999999999999997,2.599999999999996,161,0,9.83,118,65.16913317832346,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53"
+      },
+      "eye": [
+        0.39999999999999997,
+        2.599999999999996,
+        161
+      ],
+      "target": [
+        0,
+        9.83,
+        118
+      ],
+      "quaternion": [
+        0.08319000363303926,
+        0.004634889736032947,
+        -0.00038692187923405614,
+        0.9965228504074201
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 65.16913317832346,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        0.4,
+        2.6,
+        161
+      ],
+      "presetTarget": [
+        0,
+        9.83,
+        118
+      ],
+      "presetFov": 51,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-022.png",
+      "output_sha256": "f9934641e07e345007fa1962e456b4c39a31fc8c46e78455378d1b4fb1332815",
+      "output_bytes": 278515,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          67.08650298029055,
+          62.36888354012999,
+          68.06660954126203
+        ],
+        "rgb_mean": [
+          172.4385693766159,
+          178.6762596954898,
+          167.0067861246768
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 23,
+      "title": "乘云楼",
+      "model": "Campus",
+      "ready": true,
+      "frame": 97,
+      "calls": 243,
+      "selected": 23,
+      "rendered": 23,
+      "sequence": 25,
+      "renderSequence": 25,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "23",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "23",
+        "calls": "243",
+        "frame": "97",
+        "renderedAsset": "Campus",
+        "cameraEye": "[56.000000000000014,8.400000000000006,91.00000000000001]",
+        "cameraTarget": "[91.00000000000001,11.000000000000002,88.50000000000001]",
+        "cameraFov": "78.78246711403203",
+        "cameraAspect": "1",
+        "captureSequence": "25",
+        "captureModel": "Campus",
+        "captureCamera": "[56.000000000000014,8.400000000000006,91.00000000000001,91.00000000000001,11.000000000000002,88.50000000000001,78.78246711403203,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53"
+      },
+      "eye": [
+        56.000000000000014,
+        8.400000000000006,
+        91.00000000000001
+      ],
+      "target": [
+        91.00000000000001,
+        11.000000000000002,
+        88.50000000000001
+      ],
+      "quaternion": [
+        0.027058775088280546,
+        -0.6809858219869123,
+        0.025194945105214722,
+        0.7313626649513062
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 78.78246711403203,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        56,
+        8.4,
+        91
+      ],
+      "presetTarget": [
+        91,
+        11,
+        88.5
+      ],
+      "presetFov": 63,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-023.png",
+      "output_sha256": "3120c1ec07b3548990e1506ff9ac596950b5d5235948efb034c5635a9eba90cf",
+      "output_bytes": 276547,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          45.542883482677034,
+          42.34195150383133,
+          47.550873522358074
+        ],
+        "rgb_mean": [
+          197.76928612467682,
+          200.35435435219765,
+          185.5634774490089
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 24,
+      "title": "运动区",
+      "model": "Campus",
+      "ready": true,
+      "frame": 101,
+      "calls": 765,
+      "selected": 24,
+      "rendered": 24,
+      "sequence": 26,
+      "renderSequence": 26,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "24",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "24",
+        "calls": "765",
+        "frame": "101",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-15.999999999999986,126.99999999999999,83]",
+        "cameraTarget": "[-113.99999999999999,2,-40]",
+        "cameraFov": "72.07632242114275",
+        "cameraAspect": "1",
+        "captureSequence": "26",
+        "captureModel": "Campus",
+        "captureCamera": "[-15.999999999999986,126.99999999999999,83,-113.99999999999999,2,-40,72.07632242114275,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53"
+      },
+      "eye": [
+        -15.999999999999986,
+        126.99999999999999,
+        83
+      ],
+      "target": [
+        -113.99999999999999,
+        2,
+        -40
+      ],
+      "quaternion": [
+        -0.31104691294172765,
+        0.3116355435215543,
+        0.10876259460227283,
+        0.8912372321547325
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 72.07632242114275,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -16,
+        127,
+        83
+      ],
+      "presetTarget": [
+        -114,
+        2,
+        -40
+      ],
+      "presetFov": 57,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-024.png",
+      "output_sha256": "abae13488d33e60b471206d03b377facdadcb6a2985b73e7faca95f21f6e9691",
+      "output_bytes": 573323,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          50.98751935855681,
+          48.15509578889413,
+          62.40587483552156
+        ],
+        "rgb_mean": [
+          191.48547615627695,
+          194.23336972134445,
+          174.1811634587762
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 25,
+      "title": "柳叶大道天桥",
+      "model": "Campus",
+      "ready": true,
+      "frame": 105,
+      "calls": 1694,
+      "selected": 25,
+      "rendered": 25,
+      "sequence": 27,
+      "renderSequence": 27,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "25",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "25",
+        "calls": "1694",
+        "frame": "105",
+        "renderedAsset": "Campus",
+        "cameraEye": "[89,16,182]",
+        "cameraTarget": "[54,6,155.6]",
+        "cameraFov": "67.49371880796113",
+        "cameraAspect": "1",
+        "captureSequence": "27",
+        "captureModel": "Campus",
+        "captureCamera": "[89,16,182,54,6,155.6,67.49371880796113,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53"
+      },
+      "eye": [
+        89,
+        16,
+        182
+      ],
+      "target": [
+        54,
+        6,
+        155.6
+      ],
+      "quaternion": [
+        -0.1001524248953064,
+        0.44318814195122064,
+        0.04990499252955098,
+        0.8894173679111739
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 67.49371880796113,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        89,
+        16,
+        182
+      ],
+      "presetTarget": [
+        54,
+        6,
+        155.6
+      ],
+      "presetFov": 53,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-025.png",
+      "output_sha256": "b4166a2a2ea8cd53ac5bd8e919134f68bd42e9cb0c0410d1c95ef3c9f942580a",
+      "output_bytes": 409501,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          61.28417745378021,
+          56.88560239870296,
+          60.87953301165063
+        ],
+        "rgb_mean": [
+          157.4754029014651,
+          164.81443191611606,
+          159.1173283539213
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 26,
+      "title": "北向总图",
+      "model": "Campus",
+      "ready": true,
+      "frame": 109,
+      "calls": 2131,
+      "selected": 26,
+      "rendered": 26,
+      "sequence": 28,
+      "renderSequence": 28,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "26",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "26",
+        "calls": "2131",
+        "frame": "109",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-22,520,25.0499999994743]",
+        "cameraTarget": "[-22,0,25]",
+        "cameraFov": "54.44056849347531",
+        "cameraAspect": "1",
+        "captureSequence": "28",
+        "captureModel": "Campus",
+        "captureCamera": "[-22,520,25.0499999994743,-22,0,25,54.44056849347531,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53"
+      },
+      "eye": [
+        -22,
+        520,
+        25.0499999994743
+      ],
+      "target": [
+        -22,
+        0,
+        25
+      ],
+      "quaternion": [
+        -0.7070727848514966,
+        0,
+        0,
+        0.7071407758871986
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 54.44056849347531,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -22,
+        520,
+        25.05
+      ],
+      "presetTarget": [
+        -22,
+        0,
+        25
+      ],
+      "presetFov": 42,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-026.png",
+      "output_sha256": "17a270b798ad0236cda3d769b97407560a868401d700f387f39364701f9056fc",
+      "output_bytes": 431991,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          43.56339584485731,
+          41.664944948447705,
+          53.80929118634179
+        ],
+        "rgb_mean": [
+          203.95460499856364,
+          209.3801350186728,
+          194.9476256822752
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 27,
+      "title": "办公楼",
+      "model": "Campus",
+      "ready": true,
+      "frame": 113,
+      "calls": 565,
+      "selected": 27,
+      "rendered": 27,
+      "sequence": 29,
+      "renderSequence": 29,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "27",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "27",
+        "calls": "565",
+        "frame": "113",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-28.000000000000004,5.599999999999999,99]",
+        "cameraTarget": "[-46.00000000000001,10.610000000000001,70]",
+        "cameraFov": "65.16913317832346",
+        "cameraAspect": "1",
+        "captureSequence": "29",
+        "captureModel": "Campus",
+        "captureCamera": "[-28.000000000000004,5.599999999999999,99,-46.00000000000001,10.610000000000001,70,65.16913317832346,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53"
+      },
+      "eye": [
+        -28.000000000000004,
+        5.599999999999999,
+        99
+      ],
+      "target": [
+        -46.00000000000001,
+        10.610000000000001,
+        70
+      ],
+      "quaternion": [
+        0.07001623003841183,
+        0.2734618882431426,
+        -0.01996277985240218,
+        0.959123459534938
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 65.16913317832346,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -28,
+        5.6,
+        99
+      ],
+      "presetTarget": [
+        -46,
+        10.61,
+        70
+      ],
+      "presetFov": 51,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-027.png",
+      "output_sha256": "fcf7f1d5b9c925de42efba871882383ea2e2464f0b1d03d2e147090144184cfd",
+      "output_bytes": 252980,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          55.93870669852162,
+          50.51204093763234,
+          50.40414809302515
+        ],
+        "rgb_mean": [
+          180.63094728526286,
+          185.57342214880782,
+          177.68575553002012
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 28,
+      "title": "图书馆",
+      "model": "Campus",
+      "ready": true,
+      "frame": 117,
+      "calls": 747,
+      "selected": 28,
+      "rendered": 28,
+      "sequence": 30,
+      "renderSequence": 30,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "28",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "28",
+        "calls": "747",
+        "frame": "117",
+        "renderedAsset": "Campus",
+        "cameraEye": "[28.000000000000004,5.599999999999999,99]",
+        "cameraTarget": "[46.00000000000001,10.610000000000001,70]",
+        "cameraFov": "65.16913317832346",
+        "cameraAspect": "1",
+        "captureSequence": "30",
+        "captureModel": "Campus",
+        "captureCamera": "[28.000000000000004,5.599999999999999,99,46.00000000000001,10.610000000000001,70,65.16913317832346,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53"
+      },
+      "eye": [
+        28.000000000000004,
+        5.599999999999999,
+        99
+      ],
+      "target": [
+        46.00000000000001,
+        10.610000000000001,
+        70
+      ],
+      "quaternion": [
+        0.07001623003841183,
+        -0.2734618882431426,
+        0.01996277985240218,
+        0.959123459534938
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 65.16913317832346,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        28,
+        5.6,
+        99
+      ],
+      "presetTarget": [
+        46,
+        10.61,
+        70
+      ],
+      "presetFov": 51,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-028.png",
+      "output_sha256": "41232f960ace2f2d5c19a33dd0989dda9ca8267cd56ff2f26767989115a9ce77",
+      "output_bytes": 255819,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          56.19261948832049,
+          49.48095500886035,
+          62.14115263828324
+        ],
+        "rgb_mean": [
+          176.41629991381788,
+          184.65892775064637,
+          167.43863114047687
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 29,
+      "title": "体育馆",
+      "model": "Campus",
+      "ready": true,
+      "frame": 121,
+      "calls": 293,
+      "selected": 29,
+      "rendered": 29,
+      "sequence": 31,
+      "renderSequence": 31,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "29",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "29",
+        "calls": "293",
+        "frame": "121",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-130,7.239999999999999,9]",
+        "cameraTarget": "[-131,12,63]",
+        "cameraFov": "66.33418373279967",
+        "cameraAspect": "1",
+        "captureSequence": "31",
+        "captureModel": "Campus",
+        "captureCamera": "[-130,7.239999999999999,9,-131,12,63,66.33418373279967,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53"
+      },
+      "eye": [
+        -130,
+        7.239999999999999,
+        9
+      ],
+      "target": [
+        -131,
+        12,
+        63
+      ],
+      "quaternion": [
+        0.000406788455365891,
+        0.9989914090094871,
+        -0.043936919416421694,
+        0.009249127558152789
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 66.33418373279967,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -130,
+        7.24,
+        9
+      ],
+      "presetTarget": [
+        -131,
+        12,
+        63
+      ],
+      "presetFov": 52,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-029.png",
+      "output_sha256": "4987da06645f8bcff3bcbb40c8d65b9474c785bba0612b0ff6d2480f4eef899f",
+      "output_bytes": 347608,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          57.550060146465476,
+          59.92244670047461,
+          63.693895899131476
+        ],
+        "rgb_mean": [
+          174.1770245619075,
+          159.10564062051134,
+          149.3101594369434
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 30,
+      "title": "乘云楼院口",
+      "model": "Campus",
+      "ready": true,
+      "frame": 125,
+      "calls": 196,
+      "selected": 30,
+      "rendered": 30,
+      "sequence": 32,
+      "renderSequence": 32,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "30",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "30",
+        "calls": "196",
+        "frame": "125",
+        "renderedAsset": "Campus",
+        "cameraEye": "[79,3.6000000000000005,87.7]",
+        "cameraTarget": "[102,8.1,99.8]",
+        "cameraFov": "85.2874451454898",
+        "cameraAspect": "1",
+        "captureSequence": "32",
+        "captureModel": "Campus",
+        "captureCamera": "[79,3.6000000000000005,87.7,102,8.1,99.8,85.2874451454898,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53"
+      },
+      "eye": [
+        79,
+        3.6000000000000005,
+        87.7
+      ],
+      "target": [
+        102,
+        8.1,
+        99.8
+      ],
+      "quaternion": [
+        0.04425934089026456,
+        -0.8528902641393884,
+        0.07329472195689271,
+        0.5150215449992996
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 85.2874451454898,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        79,
+        3.6,
+        87.7
+      ],
+      "presetTarget": [
+        102,
+        8.1,
+        99.8
+      ],
+      "presetFov": 69,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-030.png",
+      "output_sha256": "855a7b238c819c539dfc926c0ce92a4f722299dce11beb8d3d7833e0add1909c",
+      "output_bytes": 359000,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          52.86683505506414,
+          48.25016946337969,
+          45.18020659134727
+        ],
+        "rgb_mean": [
+          190.55651249640908,
+          188.62155846021258,
+          177.53668055156564
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 31,
+      "title": "兰亭",
+      "model": "Campus",
+      "ready": true,
+      "frame": 129,
+      "calls": 225,
+      "selected": 31,
+      "rendered": 31,
+      "sequence": 33,
+      "renderSequence": 33,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "31",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "31",
+        "calls": "225",
+        "frame": "129",
+        "renderedAsset": "Campus",
+        "cameraEye": "[77.6,2.200000000000001,11]",
+        "cameraTarget": "[83,3.27,0.8800000000000001]",
+        "cameraFov": "66.33418373279967",
+        "cameraAspect": "1",
+        "captureSequence": "33",
+        "captureModel": "Campus",
+        "captureCamera": "[77.6,2.200000000000001,11,83,3.27,0.8800000000000001,66.33418373279967,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53"
+      },
+      "eye": [
+        77.6,
+        2.200000000000001,
+        11
+      ],
+      "target": [
+        83,
+        3.27,
+        0.8800000000000001
+      ],
+      "quaternion": [
+        0.04510045874893998,
+        -0.2423727812372265,
+        0.011280029606788498,
+        0.9690686995605816
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 66.33418373279967,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        77.6,
+        2.2,
+        11
+      ],
+      "presetTarget": [
+        83,
+        3.27,
+        0.88
+      ],
+      "presetFov": 52,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-031.png",
+      "output_sha256": "8b3ad0eff5d6f96d04693a479111c5707d9a26881a896a93e92da2c2124c7ce2",
+      "output_bytes": 181152,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          55.73828589938687,
+          53.193425456327006,
+          51.79431740632617
+        ],
+        "rgb_mean": [
+          156.33378914105143,
+          158.58997989083596,
+          149.56863975869004
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 32,
+      "title": "躬行桥",
+      "model": "Campus",
+      "ready": true,
+      "frame": 133,
+      "calls": 268,
+      "selected": 32,
+      "rendered": 32,
+      "sequence": 34,
+      "renderSequence": 34,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "32",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "32",
+        "calls": "268",
+        "frame": "133",
+        "renderedAsset": "Campus",
+        "cameraEye": "[106.99999999999999,1.6799999999999988,21.68]",
+        "cameraTarget": "[106.99999999999999,1.4899999999999998,13.999999999999998]",
+        "cameraFov": "67.49371880796113",
+        "cameraAspect": "1",
+        "captureSequence": "34",
+        "captureModel": "Campus",
+        "captureCamera": "[106.99999999999999,1.6799999999999988,21.68,106.99999999999999,1.4899999999999998,13.999999999999998,67.49371880796113,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53"
+      },
+      "eye": [
+        106.99999999999999,
+        1.6799999999999988,
+        21.68
+      ],
+      "target": [
+        106.99999999999999,
+        1.4899999999999998,
+        13.999999999999998
+      ],
+      "quaternion": [
+        -0.012366953703254921,
+        0,
+        0,
+        0.9999235263039375
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 67.49371880796113,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        107,
+        1.68,
+        21.68
+      ],
+      "presetTarget": [
+        107,
+        1.49,
+        14
+      ],
+      "presetFov": 53,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-032.png",
+      "output_sha256": "153f479c7b715697c93c0773836325720afb56022f7bdf58a5b3b36e1cafd443",
+      "output_bytes": 150694,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          49.98404316168708,
+          43.71773611328876,
+          48.41634405602859
+        ],
+        "rgb_mean": [
+          122.14258618213157,
+          149.1335255673657,
+          141.83855860384946
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 33,
+      "title": "东区阳台楼",
+      "model": "Campus",
+      "ready": true,
+      "frame": 137,
+      "calls": 245,
+      "selected": 33,
+      "rendered": 33,
+      "sequence": 35,
+      "renderSequence": 35,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "33",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "33",
+        "calls": "245",
+        "frame": "137",
+        "renderedAsset": "Campus",
+        "cameraEye": "[61,7.1,11.799999999999999]",
+        "cameraTarget": "[93,10.8,-14.000000000000002]",
+        "cameraFov": "65.16913317832346",
+        "cameraAspect": "1",
+        "captureSequence": "35",
+        "captureModel": "Campus",
+        "captureCamera": "[61,7.1,11.799999999999999,93,10.8,-14.000000000000002,65.16913317832346,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53"
+      },
+      "eye": [
+        61,
+        7.1,
+        11.799999999999999
+      ],
+      "target": [
+        93,
+        10.8,
+        -14.000000000000002
+      ],
+      "quaternion": [
+        0.04047869088639533,
+        -0.4310411805562244,
+        0.019360490841587683,
+        0.9012159273133121
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 65.16913317832346,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        61,
+        7.1,
+        11.8
+      ],
+      "presetTarget": [
+        93,
+        10.8,
+        -14
+      ],
+      "presetFov": 51,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-033.png",
+      "output_sha256": "c69501e11bd13a8a05a810cb2a70a8a2d3f09c764ec2319a88850f23437f1008",
+      "output_bytes": 255207,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          52.80814389863275,
+          49.43146275766407,
+          53.28003140377085
+        ],
+        "rgb_mean": [
+          183.4389263142775,
+          187.76706047112899,
+          175.17725509910946
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 34,
+      "title": "南门题字",
+      "model": "Gate",
+      "ready": true,
+      "frame": 141,
+      "calls": 130,
+      "selected": 34,
+      "rendered": 34,
+      "sequence": 36,
+      "renderSequence": 36,
+      "renderModel": "Gate",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "34",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "0",
+        "view": "34",
+        "calls": "130",
+        "frame": "141",
+        "renderedAsset": "Gate",
+        "cameraEye": "[2.5500000000000003,12.340000000000003,138.5]",
+        "cameraTarget": "[2.5500000000000003,12.340000000000002,121.9]",
+        "cameraFov": "61.64114851100499",
+        "cameraAspect": "1",
+        "captureSequence": "36",
+        "captureModel": "Gate",
+        "captureCamera": "[2.5500000000000003,12.340000000000003,138.5,2.5500000000000003,12.340000000000002,121.9,61.64114851100499,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218"
+      },
+      "eye": [
+        2.5500000000000003,
+        12.340000000000003,
+        138.5
+      ],
+      "target": [
+        2.5500000000000003,
+        12.340000000000002,
+        121.9
+      ],
+      "quaternion": [
+        -5.3504724078320815e-17,
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 61.64114851100499,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        2.55,
+        12.34,
+        138.5
+      ],
+      "presetTarget": [
+        2.55,
+        12.34,
+        121.9
+      ],
+      "presetFov": 48,
+      "source_sha256": "54378a3072179901499588fc8191c97ba458526f72f784c451430e2bec82329f",
+      "source_bytes": 1802176,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-034.png",
+      "output_sha256": "d9e836131b9961e27a0dd6c80997a8ee14f0b8abd17059a8b055fe335cb8fc2c",
+      "output_bytes": 367507,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          53.78706837700356,
+          54.21406307039971,
+          55.345555372427945
+        ],
+        "rgb_mean": [
+          206.36686584314853,
+          208.24149238724505,
+          201.81843723068084
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 35,
+      "title": "主楼外梯",
+      "model": "Campus",
+      "ready": true,
+      "frame": 145,
+      "calls": 473,
+      "selected": 35,
+      "rendered": 35,
+      "sequence": 37,
+      "renderSequence": 37,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "35",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "35",
+        "calls": "473",
+        "frame": "145",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-25.8,2.6499999999999995,72.7]",
+        "cameraTarget": "[-29.85,3.9199999999999995,56]",
+        "cameraFov": "60.454311797629444",
+        "cameraAspect": "1",
+        "captureSequence": "37",
+        "captureModel": "Campus",
+        "captureCamera": "[-25.8,2.6499999999999995,72.7,-29.85,3.9199999999999995,56,60.454311797629444,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218"
+      },
+      "eye": [
+        -25.8,
+        2.6499999999999995,
+        72.7
+      ],
+      "target": [
+        -29.85,
+        3.9199999999999995,
+        56
+      ],
+      "quaternion": [
+        0.03661675997736524,
+        0.11859969796906962,
+        -0.00437662440108854,
+        0.9922571086614885
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 60.454311797629444,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -25.8,
+        2.65,
+        72.7
+      ],
+      "presetTarget": [
+        -29.85,
+        3.92,
+        56
+      ],
+      "presetFov": 47,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-035.png",
+      "output_sha256": "cb1d116eb13b0684fc24133b247e58f90399b23a4ec4c6941ff313c2ea2635b9",
+      "output_bytes": 190762,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          46.472702430523256,
+          46.72882217926511,
+          48.16644200097004
+        ],
+        "rgb_mean": [
+          176.70893924159725,
+          178.08869721344442,
+          171.3694376615915
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 36,
+      "title": "南门校徽",
+      "model": "Gate",
+      "ready": true,
+      "frame": 149,
+      "calls": 129,
+      "selected": 36,
+      "rendered": 36,
+      "sequence": 38,
+      "renderSequence": 38,
+      "renderModel": "Gate",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "36",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "0",
+        "view": "36",
+        "calls": "129",
+        "frame": "149",
+        "renderedAsset": "Gate",
+        "cameraEye": "[-8.89,11.865,126.19]",
+        "cameraTarget": "[-8.89,11.865,122.8]",
+        "cameraFov": "59.26211355521853",
+        "cameraAspect": "1",
+        "captureSequence": "38",
+        "captureModel": "Gate",
+        "captureCamera": "[-8.89,11.865,126.19,-8.89,11.865,122.8,59.26211355521853,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218"
+      },
+      "eye": [
+        -8.89,
+        11.865,
+        126.19
+      ],
+      "target": [
+        -8.89,
+        11.865,
+        122.8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 59.26211355521853,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -8.89,
+        11.865,
+        126.19
+      ],
+      "presetTarget": [
+        -8.89,
+        11.865,
+        122.8
+      ],
+      "presetFov": 46,
+      "source_sha256": "54378a3072179901499588fc8191c97ba458526f72f784c451430e2bec82329f",
+      "source_bytes": 1802176,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-036.png",
+      "output_sha256": "72e8221dd880cc98a7812ee10053b218e56db77cd7b12e3ec0563739651e2794",
+      "output_bytes": 144482,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          54.4904246058899,
+          55.30691837608102,
+          38.09184085198428
+        ],
+        "rgb_mean": [
+          184.43035765584602,
+          180.5417351335823,
+          179.76735923585176
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 37,
+      "title": "北楼与配楼",
+      "model": "Annex",
+      "ready": true,
+      "frame": 153,
+      "calls": 40,
+      "selected": 37,
+      "rendered": 37,
+      "sequence": 39,
+      "renderSequence": 39,
+      "renderModel": "Annex",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "37",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "0",
+        "view": "37",
+        "calls": "40",
+        "frame": "153",
+        "renderedAsset": "Annex",
+        "cameraEye": "[-3,77,36.99999999999999]",
+        "cameraTarget": "[-1,11.000000000000002,-3.0000000000000004]",
+        "cameraFov": "67.49371880796113",
+        "cameraAspect": "1",
+        "captureSequence": "39",
+        "captureModel": "Annex",
+        "captureCamera": "[-3,77,36.99999999999999,-1,11.000000000000002,-3.0000000000000004,67.49371880796113,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40"
+      },
+      "eye": [
+        -3,
+        77,
+        36.99999999999999
+      ],
+      "target": [
+        -1,
+        11.000000000000002,
+        -3.0000000000000004
+      ],
+      "quaternion": [
+        -0.4903696470923986,
+        -0.02176531954868903,
+        -0.012251588714167563,
+        0.8711565752776012
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 67.49371880796113,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -3,
+        77,
+        37
+      ],
+      "presetTarget": [
+        -1,
+        11,
+        -3
+      ],
+      "presetFov": 53,
+      "source_sha256": "ffa93969f5d2575176e0ecabb545f8fa49222f3c98015fb5f30863fb39ab176d",
+      "source_bytes": 853844,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-037.png",
+      "output_sha256": "0b528b31f8cfc72f3366216aafa6e4727f81448bd1b94bf44837ba9ef4cae49d",
+      "output_bytes": 306752,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          32.64677295938278,
+          26.887032906859922,
+          37.437228512663374
+        ],
+        "rgb_mean": [
+          220.47065498419994,
+          226.84580149382361,
+          218.0000603274921
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 38,
+      "title": "西侧接廊",
+      "model": "Annex",
+      "ready": true,
+      "frame": 157,
+      "calls": 36,
+      "selected": 38,
+      "rendered": 38,
+      "sequence": 40,
+      "renderSequence": 40,
+      "renderModel": "Annex",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "38",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "0",
+        "view": "38",
+        "calls": "36",
+        "frame": "157",
+        "renderedAsset": "Annex",
+        "cameraEye": "[-22.44,8.5,-1.0599999999999994]",
+        "cameraTarget": "[-34.5,8.5,-1.06]",
+        "cameraFov": "77",
+        "cameraAspect": "1",
+        "captureSequence": "40",
+        "captureModel": "Annex",
+        "captureCamera": "[-22.44,8.5,-1.0599999999999994,-34.5,8.5,-1.06,77,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40"
+      },
+      "eye": [
+        -22.44,
+        8.5,
+        -1.0599999999999994
+      ],
+      "target": [
+        -34.5,
+        8.5,
+        -1.06
+      ],
+      "quaternion": [
+        0,
+        0.7071067811865475,
+        0,
+        0.7071067811865476
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 77,
+      "aspect": 1,
+      "near": 0.028,
+      "far": 2600,
+      "presetEye": [
+        -22.44,
+        8.5,
+        -1.06
+      ],
+      "presetTarget": [
+        -34.5,
+        8.5,
+        -1.06
+      ],
+      "presetFov": 77,
+      "source_sha256": "ffa93969f5d2575176e0ecabb545f8fa49222f3c98015fb5f30863fb39ab176d",
+      "source_bytes": 853844,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-038.png",
+      "output_sha256": "cd1a70a85137ab2bec25cbc9c72f9d25fb28704c44bef97d2b43ee8369784828",
+      "output_bytes": 32808,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          46.183758265259925,
+          43.555312945156814,
+          40.94756391354994
+        ],
+        "rgb_mean": [
+          181.84788925596092,
+          176.70468184429762,
+          164.74086900316001
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 39,
+      "title": "东侧接廊",
+      "model": "Annex",
+      "ready": true,
+      "frame": 161,
+      "calls": 36,
+      "selected": 39,
+      "rendered": 39,
+      "sequence": 41,
+      "renderSequence": 41,
+      "renderModel": "Annex",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "39",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "0",
+        "view": "39",
+        "calls": "36",
+        "frame": "161",
+        "renderedAsset": "Annex",
+        "cameraEye": "[20.88,8.5,-1.0599999999999992]",
+        "cameraTarget": "[34.3,8.5,-1.06]",
+        "cameraFov": "77",
+        "cameraAspect": "1",
+        "captureSequence": "41",
+        "captureModel": "Annex",
+        "captureCamera": "[20.88,8.5,-1.0599999999999992,34.3,8.5,-1.06,77,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40"
+      },
+      "eye": [
+        20.88,
+        8.5,
+        -1.0599999999999992
+      ],
+      "target": [
+        34.3,
+        8.5,
+        -1.06
+      ],
+      "quaternion": [
+        0,
+        -0.7071067811865475,
+        -0.0,
+        0.7071067811865476
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 77,
+      "aspect": 1,
+      "near": 0.028,
+      "far": 2600,
+      "presetEye": [
+        20.88,
+        8.5,
+        -1.06
+      ],
+      "presetTarget": [
+        34.3,
+        8.5,
+        -1.06
+      ],
+      "presetFov": 77,
+      "source_sha256": "ffa93969f5d2575176e0ecabb545f8fa49222f3c98015fb5f30863fb39ab176d",
+      "source_bytes": 853844,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-039.png",
+      "output_sha256": "a7a43350509a75e01f5599cac026365cbff6d42d391a0e03e195c4d70cf817b5",
+      "output_bytes": 21209,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          46.358890500126556,
+          44.51438406281927,
+          43.53171955415003
+        ],
+        "rgb_mean": [
+          194.20671430623383,
+          188.95112539500144,
+          175.85488580867568
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 40,
+      "title": "文化長廊匾额",
+      "model": "Tablet",
+      "ready": true,
+      "frame": 165,
+      "calls": 23,
+      "selected": 40,
+      "rendered": 40,
+      "sequence": 42,
+      "renderSequence": 42,
+      "renderModel": "Tablet",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "40",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "0",
+        "view": "40",
+        "calls": "23",
+        "frame": "165",
+        "renderedAsset": "Tablet",
+        "cameraEye": "[-9.03,3.8899999999999997,59.68]",
+        "cameraTarget": "[-9.03,3.8899999999999997,57.85]",
+        "cameraFov": "63.998591559429876",
+        "cameraAspect": "1",
+        "captureSequence": "42",
+        "captureModel": "Tablet",
+        "captureCamera": "[-9.03,3.8899999999999997,59.68,-9.03,3.8899999999999997,57.85,63.998591559429876,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23"
+      },
+      "eye": [
+        -9.03,
+        3.8899999999999997,
+        59.68
+      ],
+      "target": [
+        -9.03,
+        3.8899999999999997,
+        57.85
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 63.998591559429876,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -9.03,
+        3.89,
+        59.68
+      ],
+      "presetTarget": [
+        -9.03,
+        3.89,
+        57.85
+      ],
+      "presetFov": 50,
+      "source_sha256": "3259b9fb690f84ed14ff19cd2ff913794e4f106989434ece63a01673904cbbed",
+      "source_bytes": 223068,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-040.png",
+      "output_sha256": "a120c2091c8f1828c14c470150a3309508f0d71fa1cd7e53a4a14bf829f64c8c",
+      "output_bytes": 197417,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          17.84977444703192,
+          40.014111746999276,
+          67.52011882537771
+        ],
+        "rgb_mean": [
+          227.16734846308532,
+          216.34253016374606,
+          184.29497773628268
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 41,
+      "title": "Z 形门楣",
+      "model": "Campus",
+      "ready": true,
+      "frame": 169,
+      "calls": 1411,
+      "selected": 41,
+      "rendered": 41,
+      "sequence": 43,
+      "renderSequence": 43,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "41",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "41",
+        "calls": "1411",
+        "frame": "169",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-9.499999999999998,8.249999999999996,142.5]",
+        "cameraTarget": "[-9.449999999999998,11.599999999999998,122.49999999999999]",
+        "cameraFov": "44.55577551401957",
+        "cameraAspect": "1",
+        "captureSequence": "43",
+        "captureModel": "Campus",
+        "captureCamera": "[-9.499999999999998,8.249999999999996,142.5,-9.449999999999998,11.599999999999998,122.49999999999999,44.55577551401957,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23"
+      },
+      "eye": [
+        -9.499999999999998,
+        8.249999999999996,
+        142.5
+      ],
+      "target": [
+        -9.449999999999998,
+        11.599999999999998,
+        122.49999999999999
+      ],
+      "quaternion": [
+        0.08288417568435415,
+        -0.0012456960575652856,
+        0.00010360505772279433,
+        0.996558403169854
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 44.55577551401957,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -9.5,
+        8.25,
+        142.5
+      ],
+      "presetTarget": [
+        -9.45,
+        11.6,
+        122.5
+      ],
+      "presetFov": 34,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-041.png",
+      "output_sha256": "d6a3082c0fd94c58152aa6cbd7de7cd9bc2f4985e219bfd937f58b80da3299e6",
+      "output_bytes": 339764,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          58.06799812580074,
+          55.0675342591282,
+          53.43911134252432
+        ],
+        "rgb_mean": [
+          184.97805731111748,
+          186.81621660442403,
+          181.1736440677966
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 42,
+      "title": "门下仰视",
+      "model": "Campus",
+      "ready": true,
+      "frame": 173,
+      "calls": 1632,
+      "selected": 42,
+      "rendered": 42,
+      "sequence": 44,
+      "renderSequence": 44,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "42",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "42",
+        "calls": "1632",
+        "frame": "173",
+        "renderedAsset": "Campus",
+        "cameraEye": "[2.7,1.6399999999999988,131.5]",
+        "cameraTarget": "[2.8,7.35,117.4]",
+        "cameraFov": "72.07632242114275",
+        "cameraAspect": "1",
+        "captureSequence": "44",
+        "captureModel": "Campus",
+        "captureCamera": "[2.7,1.6399999999999988,131.5,2.8,7.35,117.4,72.07632242114275,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23"
+      },
+      "eye": [
+        2.7,
+        1.6399999999999988,
+        131.5
+      ],
+      "target": [
+        2.8,
+        7.35,
+        117.4
+      ],
+      "quaternion": [
+        0.1911992643157346,
+        -0.0034806116827268358,
+        0.000678003049928482,
+        0.9815448369683885
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 72.07632242114275,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        2.7,
+        1.64,
+        131.5
+      ],
+      "presetTarget": [
+        2.8,
+        7.35,
+        117.4
+      ],
+      "presetFov": 57,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-042.png",
+      "output_sha256": "b202b23129bacdcb16704e455bed668e0ae2c243e27978a3a6a3df65b73788f6",
+      "output_bytes": 403088,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          64.00250660080589,
+          61.57768417543902,
+          60.142905445028475
+        ],
+        "rgb_mean": [
+          165.56070310255674,
+          162.83384803217467,
+          155.46651249640908
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 43,
+      "title": "西翼挑窗",
+      "model": "Campus",
+      "ready": true,
+      "frame": 177,
+      "calls": 881,
+      "selected": 43,
+      "rendered": 43,
+      "sequence": 45,
+      "renderSequence": 45,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "43",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "43",
+        "calls": "881",
+        "frame": "177",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-10.100000000000001,3.669999999999999,138.6]",
+        "cameraTarget": "[-19.7,5.45,120.7]",
+        "cameraFov": "59.26211355521853",
+        "cameraAspect": "1",
+        "captureSequence": "45",
+        "captureModel": "Campus",
+        "captureCamera": "[-10.100000000000001,3.669999999999999,138.6,-19.7,5.45,120.7,59.26211355521853,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23"
+      },
+      "eye": [
+        -10.100000000000001,
+        3.669999999999999,
+        138.6
+      ],
+      "target": [
+        -19.7,
+        5.45,
+        120.7
+      ],
+      "quaternion": [
+        0.0423744719562632,
+        0.24342661050984202,
+        -0.010645788111915239,
+        0.9689347535399863
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 59.26211355521853,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -10.1,
+        3.67,
+        138.6
+      ],
+      "presetTarget": [
+        -19.7,
+        5.45,
+        120.7
+      ],
+      "presetFov": 46,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-043.png",
+      "output_sha256": "041320e31060ae1f8096e51b5176fa482390db859df756b34da7c6b13d726bb5",
+      "output_bytes": 262892,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          67.09353955637792,
+          60.6365110573228,
+          57.21410335691665
+        ],
+        "rgb_mean": [
+          172.88356506750932,
+          171.11928612467682,
+          162.08163099683998
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 44,
+      "title": "实拍机位",
+      "model": "Campus",
+      "ready": true,
+      "frame": 181,
+      "calls": 1767,
+      "selected": 44,
+      "rendered": 44,
+      "sequence": 46,
+      "renderSequence": 46,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "44",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "44",
+        "calls": "1767",
+        "frame": "181",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-1.6069400375481382,2.430577409801427,153.2187256101299]",
+        "cameraTarget": "[0.7305846497648015,10.364749992868475,122.63999999999999]",
+        "cameraFov": "63.798106640149506",
+        "cameraAspect": "1",
+        "captureSequence": "46",
+        "captureModel": "Campus",
+        "captureCamera": "[-1.6069400375481382,2.430577409801427,153.2187256101299,0.7305846497648015,10.364749992868475,122.63999999999999,63.798106640149506,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23"
+      },
+      "eye": [
+        -1.6069400375481382,
+        2.430577409801427,
+        153.2187256101299
+      ],
+      "target": [
+        0.7305846497648015,
+        10.364749992868475,
+        122.63999999999999
+      ],
+      "quaternion": [
+        0.1261511512917437,
+        -0.03783285174176348,
+        0.004814652886413895,
+        0.9912776510516298
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 63.798106640149506,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -1.606940037548138,
+        2.430577409801426,
+        153.21872561012992
+      ],
+      "presetTarget": [
+        0.7305846497648016,
+        10.364749992868475,
+        122.64
+      ],
+      "presetFov": 49.82919205845235,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-044.png",
+      "output_sha256": "dac3b843a16b60599528367bdd97dd40a108e9e4c46327d0078ed6ec1a74e5a6",
+      "output_bytes": 334830,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          64.07943049573886,
+          62.853177614713374,
+          60.24991862789463
+        ],
+        "rgb_mean": [
+          183.45370511347315,
+          184.6316697787992,
+          179.85845949439818
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 45,
+      "title": "前侧西直廊",
+      "model": "Campus",
+      "ready": true,
+      "frame": 185,
+      "calls": 445,
+      "selected": 45,
+      "rendered": 45,
+      "sequence": 47,
+      "renderSequence": 47,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "45",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "45",
+        "calls": "445",
+        "frame": "185",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-11.999999999999998,38,41.99999999999999]",
+        "cameraTarget": "[-27.349999999999998,17.6,41.099999999999994]",
+        "cameraFov": "62.82258642457197",
+        "cameraAspect": "1",
+        "captureSequence": "47",
+        "captureModel": "Campus",
+        "captureCamera": "[-11.999999999999998,38,41.99999999999999,-27.349999999999998,17.6,41.099999999999994,62.82258642457197,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23"
+      },
+      "eye": [
+        -11.999999999999998,
+        38,
+        41.99999999999999
+      ],
+      "target": [
+        -27.349999999999998,
+        17.6,
+        41.099999999999994
+      ],
+      "quaternion": [
+        -0.32457253197588465,
+        0.6140336419572212,
+        0.3060996338734916,
+        0.6510901413583443
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 62.82258642457197,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -12,
+        38,
+        42
+      ],
+      "presetTarget": [
+        -27.35,
+        17.6,
+        41.1
+      ],
+      "presetFov": 49,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-045.png",
+      "output_sha256": "cdb194f7a713443b88a4b3fd3fb06e6e5196fe2d50982483ac36fbf3f7075f35",
+      "output_bytes": 218882,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          38.330323725805364,
+          28.809923571333293,
+          38.83394840634705
+        ],
+        "rgb_mean": [
+          154.67135952312555,
+          161.97118356794024,
+          130.8671495259983
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 46,
+      "title": "前侧东直廊",
+      "model": "Campus",
+      "ready": true,
+      "frame": 189,
+      "calls": 521,
+      "selected": 46,
+      "rendered": 46,
+      "sequence": 48,
+      "renderSequence": 48,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "46",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "46",
+        "calls": "521",
+        "frame": "189",
+        "renderedAsset": "Campus",
+        "cameraEye": "[11.999999999999998,38,41.99999999999999]",
+        "cameraTarget": "[27.349999999999998,17.6,41.099999999999994]",
+        "cameraFov": "62.82258642457197",
+        "cameraAspect": "1",
+        "captureSequence": "48",
+        "captureModel": "Campus",
+        "captureCamera": "[11.999999999999998,38,41.99999999999999,27.349999999999998,17.6,41.099999999999994,62.82258642457197,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23"
+      },
+      "eye": [
+        11.999999999999998,
+        38,
+        41.99999999999999
+      ],
+      "target": [
+        27.349999999999998,
+        17.6,
+        41.099999999999994
+      ],
+      "quaternion": [
+        -0.32457253197588465,
+        -0.6140336419572212,
+        -0.3060996338734916,
+        0.6510901413583443
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 62.82258642457197,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        12,
+        38,
+        42
+      ],
+      "presetTarget": [
+        27.35,
+        17.6,
+        41.1
+      ],
+      "presetFov": 49,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-046.png",
+      "output_sha256": "f25351c0d7a0aa96af5a148290f67eae785c9935de36c7571af2396655404604",
+      "output_bytes": 222110,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          43.19669887495387,
+          32.63994305357565,
+          48.82032826349824
+        ],
+        "rgb_mean": [
+          162.63829215742604,
+          172.3287230680839,
+          138.96132792301063
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 47,
+      "title": "北侧全景",
+      "model": "Campus",
+      "ready": true,
+      "frame": 193,
+      "calls": 1698,
+      "selected": 47,
+      "rendered": 47,
+      "sequence": 49,
+      "renderSequence": 49,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "47",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "47",
+        "calls": "1698",
+        "frame": "193",
+        "renderedAsset": "Campus",
+        "cameraEye": "[6.000000000000003,55,-61.99999999999999]",
+        "cameraTarget": "[-0.9999999999999999,11,-3.9999999999999996]",
+        "cameraFov": "68.64771706502492",
+        "cameraAspect": "1",
+        "captureSequence": "49",
+        "captureModel": "Campus",
+        "captureCamera": "[6.000000000000003,55,-61.99999999999999,-0.9999999999999999,11,-3.9999999999999996,68.64771706502492,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23"
+      },
+      "eye": [
+        6.000000000000003,
+        55,
+        -61.99999999999999
+      ],
+      "target": [
+        -0.9999999999999999,
+        11,
+        -3.9999999999999996
+      ],
+      "quaternion": [
+        -0.01903683905130003,
+        0.946654369777586,
+        0.31661224026557366,
+        0.05691917299075212
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 68.64771706502492,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        6,
+        55,
+        -62
+      ],
+      "presetTarget": [
+        -1,
+        11,
+        -4
+      ],
+      "presetFov": 54,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-047.png",
+      "output_sha256": "7b2e10163d465326e8d53f8ea04d1693b9c55b04d6a3778ed41f9e2245cdbbba",
+      "output_bytes": 448591,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          52.74000407143914,
+          46.092373330393364,
+          50.38248679306891
+        ],
+        "rgb_mean": [
+          158.86871301350186,
+          167.7404172651537,
+          148.83551422005172
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 48,
+      "title": "前后四廊",
+      "model": "Campus",
+      "ready": true,
+      "frame": 197,
+      "calls": 1322,
+      "selected": 48,
+      "rendered": 48,
+      "sequence": 50,
+      "renderSequence": 50,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "48",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "48",
+        "calls": "1322",
+        "frame": "197",
+        "renderedAsset": "Campus",
+        "cameraEye": "[0,420,22.009999998552853]",
+        "cameraTarget": "[0,17,21.999999999999996]",
+        "cameraFov": "15.502048683632877",
+        "cameraAspect": "1",
+        "captureSequence": "50",
+        "captureModel": "Campus",
+        "captureCamera": "[0,420,22.009999998552853,0,17,21.999999999999996,15.502048683632877,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23"
+      },
+      "eye": [
+        0,
+        420,
+        22.009999998552853
+      ],
+      "target": [
+        0,
+        17,
+        21.999999999999996
+      ],
+      "quaternion": [
+        -0.7070980080964083,
+        0,
+        0,
+        0.70711555416784
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 15.502048683632877,
+      "aspect": 1,
+      "near": 10,
+      "far": 2600,
+      "presetEye": [
+        0,
+        420,
+        22.01
+      ],
+      "presetTarget": [
+        0,
+        17,
+        22
+      ],
+      "presetFov": 11.6,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-048.png",
+      "output_sha256": "3399df95daeefd6441b82a1b737cc40748db51e64660697baedd734fec23fa74",
+      "output_bytes": 225475,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          38.39800725214202,
+          29.710516119505247,
+          39.72375221864389
+        ],
+        "rgb_mean": [
+          164.33051781097384,
+          173.35631427750647,
+          134.8822464808963
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 49,
+      "title": "前侧廊内",
+      "model": "Block",
+      "ready": true,
+      "frame": 201,
+      "calls": 176,
+      "selected": 49,
+      "rendered": 49,
+      "sequence": 51,
+      "renderSequence": 51,
+      "renderModel": "Block",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "49",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "877",
+        "view": "49",
+        "calls": "176",
+        "frame": "201",
+        "renderedAsset": "Block",
+        "cameraEye": "[-27.350000000000005,8.5,38.09]",
+        "cameraTarget": "[-27.350000000000005,8.5,44.39]",
+        "cameraFov": "76",
+        "cameraAspect": "1",
+        "captureSequence": "51",
+        "captureModel": "Block",
+        "captureCamera": "[-27.350000000000005,8.5,38.09,-27.350000000000005,8.5,44.39,76,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23"
+      },
+      "eye": [
+        -27.350000000000005,
+        8.5,
+        38.09
+      ],
+      "target": [
+        -27.350000000000005,
+        8.5,
+        44.39
+      ],
+      "quaternion": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 76,
+      "aspect": 1,
+      "near": 0.028,
+      "far": 2600,
+      "presetEye": [
+        -27.35,
+        8.5,
+        38.09
+      ],
+      "presetTarget": [
+        -27.35,
+        8.5,
+        44.39
+      ],
+      "presetFov": 76,
+      "source_sha256": "d331d3909632968fdcdcfce8cab55dc18dcd3cbec07e8bfabc8115e8c87a75dd",
+      "source_bytes": 6990344,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-049.png",
+      "output_sha256": "b2e38f094d32b80205aebf33623beb46e5d236c443c719c4ee2e9dcd9121a787",
+      "output_bytes": 52137,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          45.829149845839076,
+          41.7566882616888,
+          39.03613281761561
+        ],
+        "rgb_mean": [
+          177.92918486067222,
+          175.13453318012066,
+          165.38796251077278
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 50,
+      "title": "航拍角度",
+      "model": "Campus",
+      "ready": true,
+      "frame": 205,
+      "calls": 1448,
+      "selected": 50,
+      "rendered": 50,
+      "sequence": 52,
+      "renderSequence": 52,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "50",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "50",
+        "calls": "1448",
+        "frame": "205",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-0.4041681060280008,121.94852792059645,238.1951484345705]",
+        "cameraTarget": "[-0.4041681060280008,12.749515757510705,22.999999999999996]",
+        "cameraFov": "23.602129901990182",
+        "cameraAspect": "1",
+        "captureSequence": "52",
+        "captureModel": "Campus",
+        "captureCamera": "[-0.4041681060280008,121.94852792059645,238.1951484345705,-0.4041681060280008,12.749515757510705,22.999999999999996,23.602129901990182,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23"
+      },
+      "eye": [
+        -0.4041681060280008,
+        121.94852792059645,
+        238.1951484345705
+      ],
+      "target": [
+        -0.4041681060280008,
+        12.749515757510705,
+        22.999999999999996
+      ],
+      "quaternion": [
+        -0.2326403596848833,
+        0,
+        0,
+        0.972562832441014
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 23.602129901990182,
+      "aspect": 1,
+      "near": 10,
+      "far": 2600,
+      "presetEye": [
+        -0.4041681060280008,
+        121.94852792059643,
+        238.1951484345705
+      ],
+      "presetTarget": [
+        -0.4041681060280008,
+        12.749515757510707,
+        23
+      ],
+      "presetFov": 17.724192275004825,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-050.png",
+      "output_sha256": "873d77be6286516b6c6639db85611aa5bd2919769798358c7879d1ec0a75d390",
+      "output_bytes": 364428,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          47.327937707762665,
+          41.30906119794673,
+          49.02207973499572
+        ],
+        "rgb_mean": [
+          178.4025265728239,
+          182.174314852054,
+          166.98710499856364
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 51,
+      "title": "广场两侧",
+      "model": "Campus",
+      "ready": true,
+      "frame": 209,
+      "calls": 1755,
+      "selected": 51,
+      "rendered": 51,
+      "sequence": 53,
+      "renderSequence": 53,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "51",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "51",
+        "calls": "1755",
+        "frame": "209",
+        "renderedAsset": "Campus",
+        "cameraEye": "[0,164,119]",
+        "cameraTarget": "[0,7.999999999999999,61.99999999999999]",
+        "cameraFov": "50.77044550241142",
+        "cameraAspect": "1",
+        "captureSequence": "53",
+        "captureModel": "Campus",
+        "captureCamera": "[0,164,119,0,7.999999999999999,61.99999999999999,50.77044550241142,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23"
+      },
+      "eye": [
+        0,
+        164,
+        119
+      ],
+      "target": [
+        0,
+        7.999999999999999,
+        61.99999999999999
+      ],
+      "quaternion": [
+        -0.5730650255758333,
+        0,
+        0,
+        0.8195099001609252
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 50.77044550241142,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        0,
+        164,
+        119
+      ],
+      "presetTarget": [
+        0,
+        8,
+        62
+      ],
+      "presetFov": 39,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-051.png",
+      "output_sha256": "357799ebeaa740c385ab1aa62eeb920f4b968748d9d5715470f0d40f4a39ea38",
+      "output_bytes": 414262,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          43.47739199551029,
+          34.471442604088395,
+          44.31381465481513
+        ],
+        "rgb_mean": [
+          167.54212510772766,
+          173.97508402757828,
+          144.66941252513647
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 52,
+      "title": "办公楼屋面",
+      "model": "Campus",
+      "ready": true,
+      "frame": 213,
+      "calls": 483,
+      "selected": 52,
+      "rendered": 52,
+      "sequence": 54,
+      "renderSequence": 54,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "52",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "52",
+        "calls": "483",
+        "frame": "213",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-40.00000000000001,48,107]",
+        "cameraTarget": "[-56.00000000000001,11,67]",
+        "cameraFov": "49.53710593403369",
+        "cameraAspect": "1",
+        "captureSequence": "54",
+        "captureModel": "Campus",
+        "captureCamera": "[-40.00000000000001,48,107,-56.00000000000001,11,67,49.53710593403369,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23"
+      },
+      "eye": [
+        -40.00000000000001,
+        48,
+        107
+      ],
+      "target": [
+        -56.00000000000001,
+        11,
+        67
+      ],
+      "quaternion": [
+        -0.3411364273278551,
+        0.17732900332358917,
+        0.06569687311914355,
+        0.9207954623001878
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 49.53710593403369,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -40,
+        48,
+        107
+      ],
+      "presetTarget": [
+        -56,
+        11,
+        67
+      ],
+      "presetFov": 38,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-052.png",
+      "output_sha256": "3914f1a09f05f687f28a64f535a8611bfc83f1b62cbfe1f4dfe9f10b442e3fe8",
+      "output_bytes": 297367,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          50.72917663170934,
+          41.94505180340769,
+          51.209254908909095
+        ],
+        "rgb_mean": [
+          165.79570166618788,
+          168.9969548980178,
+          140.38588695777077
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 53,
+      "title": "图书馆屋面",
+      "model": "Campus",
+      "ready": true,
+      "frame": 217,
+      "calls": 647,
+      "selected": 53,
+      "rendered": 53,
+      "sequence": 55,
+      "renderSequence": 55,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "53",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "53",
+        "calls": "647",
+        "frame": "217",
+        "renderedAsset": "Campus",
+        "cameraEye": "[40.00000000000001,48,107]",
+        "cameraTarget": "[56.00000000000001,11,67]",
+        "cameraFov": "49.53710593403369",
+        "cameraAspect": "1",
+        "captureSequence": "55",
+        "captureModel": "Campus",
+        "captureCamera": "[40.00000000000001,48,107,56.00000000000001,11,67,49.53710593403369,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23"
+      },
+      "eye": [
+        40.00000000000001,
+        48,
+        107
+      ],
+      "target": [
+        56.00000000000001,
+        11,
+        67
+      ],
+      "quaternion": [
+        -0.3411364273278551,
+        -0.17732900332358917,
+        -0.06569687311914355,
+        0.9207954623001878
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 49.53710593403369,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        40,
+        48,
+        107
+      ],
+      "presetTarget": [
+        56,
+        11,
+        67
+      ],
+      "presetFov": 38,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-053.png",
+      "output_sha256": "307c81df8dbb27c972a0be7aa4b54a2607c9d9937d902fa6751295542f385a8c",
+      "output_bytes": 275959,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          48.66399059763283,
+          38.608024951671304,
+          47.823698100156356
+        ],
+        "rgb_mean": [
+          175.01061907497845,
+          182.3914263142775,
+          158.87821531169203
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 54,
+      "title": "长廊正面",
+      "model": "Gallery",
+      "ready": true,
+      "frame": 221,
+      "calls": 170,
+      "selected": 54,
+      "rendered": 54,
+      "sequence": 56,
+      "renderSequence": 56,
+      "renderModel": "Gallery",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "54",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "5",
+        "view": "54",
+        "calls": "170",
+        "frame": "221",
+        "renderedAsset": "Gallery",
+        "cameraEye": "[-0.25,1.6200000000000006,8.71]",
+        "cameraTarget": "[-0.55,2.17,-0.8]",
+        "cameraFov": "62.82258642457197",
+        "cameraAspect": "1",
+        "captureSequence": "56",
+        "captureModel": "Gallery",
+        "captureCamera": "[-0.25,1.6200000000000006,8.71,-0.55,2.17,-0.8,62.82258642457197,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170"
+      },
+      "eye": [
+        -0.25,
+        1.6200000000000006,
+        8.71
+      ],
+      "target": [
+        -0.55,
+        2.17,
+        -0.8
+      ],
+      "quaternion": [
+        0.028862825893596095,
+        0.015760417951591756,
+        -0.00045513641752096607,
+        0.999459023351267
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 62.82258642457197,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -0.25,
+        1.62,
+        8.71
+      ],
+      "presetTarget": [
+        -0.55,
+        2.17,
+        -0.8
+      ],
+      "presetFov": 49,
+      "source_sha256": "b3eba8aee6e9b5c8fc9ecb9dcfa162d1c06d74434f793faa34c9892495f9bd2d",
+      "source_bytes": 1277928,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-054.png",
+      "output_sha256": "2f2260b970b5f48a44250d0568ee85ac59888e9cfabb25aa4e9d7c5949d38d4d",
+      "output_bytes": 244304,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          66.04139024172713,
+          73.02458655786546,
+          74.66653091992454
+        ],
+        "rgb_mean": [
+          182.2547658718759,
+          178.23856363114047,
+          167.54988437230682
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 55,
+      "title": "长廊展墙",
+      "model": "Campus",
+      "ready": true,
+      "frame": 225,
+      "calls": 832,
+      "selected": 55,
+      "rendered": 55,
+      "sequence": 57,
+      "renderSequence": 57,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "55",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "55",
+        "calls": "832",
+        "frame": "225",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-9.28,1.5700000000000003,56.43999999999999]",
+        "cameraTarget": "[-9.28,1.59,53.629999999999995]",
+        "cameraFov": "68",
+        "cameraAspect": "1",
+        "captureSequence": "57",
+        "captureModel": "Campus",
+        "captureCamera": "[-9.28,1.5700000000000003,56.43999999999999,-9.28,1.59,53.629999999999995,68,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170"
+      },
+      "eye": [
+        -9.28,
+        1.5700000000000003,
+        56.43999999999999
+      ],
+      "target": [
+        -9.28,
+        1.59,
+        53.629999999999995
+      ],
+      "quaternion": [
+        0.0035586512594362124,
+        0,
+        0,
+        0.9999936679805596
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 68,
+      "aspect": 1,
+      "near": 0.028,
+      "far": 2600,
+      "presetEye": [
+        -9.28,
+        1.57,
+        56.44
+      ],
+      "presetTarget": [
+        -9.28,
+        1.59,
+        53.63
+      ],
+      "presetFov": 68,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-055.png",
+      "output_sha256": "381ebc01ef7ceb4f7b3cb077ec6b27d7d8d8aa192070f5658d001840d29b1c74",
+      "output_bytes": 89704,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          63.30424500479842,
+          65.36920331253327,
+          55.584980561852056
+        ],
+        "rgb_mean": [
+          139.69110241309969,
+          131.63406564205687,
+          114.06825481183569
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 56,
+      "title": "长廊通道",
+      "model": "Campus",
+      "ready": true,
+      "frame": 229,
+      "calls": 817,
+      "selected": 56,
+      "rendered": 56,
+      "sequence": 58,
+      "renderSequence": 58,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "56",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "56",
+        "calls": "817",
+        "frame": "229",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-5.54,1.5899999999999999,55.26]",
+        "cameraTarget": "[-5.54,1.5999999999999999,45.2]",
+        "cameraFov": "75",
+        "cameraAspect": "1",
+        "captureSequence": "58",
+        "captureModel": "Campus",
+        "captureCamera": "[-5.54,1.5899999999999999,55.26,-5.54,1.5999999999999999,45.2,75,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170"
+      },
+      "eye": [
+        -5.54,
+        1.5899999999999999,
+        55.26
+      ],
+      "target": [
+        -5.54,
+        1.5999999999999999,
+        45.2
+      ],
+      "quaternion": [
+        0.0004970177084791548,
+        0,
+        0,
+        0.999999876486691
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 75,
+      "aspect": 1,
+      "near": 0.028,
+      "far": 2600,
+      "presetEye": [
+        -5.54,
+        1.59,
+        55.26
+      ],
+      "presetTarget": [
+        -5.54,
+        1.6,
+        45.2
+      ],
+      "presetFov": 75,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-056.png",
+      "output_sha256": "05af675b56764ed72718b2d4ca0419ad3568e2cebbad566f8d5e681c8fd95fb3",
+      "output_bytes": 80039,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          68.56181744646989,
+          71.36434453705846,
+          68.73242541420973
+        ],
+        "rgb_mean": [
+          119.26428612467681,
+          109.94857799482907,
+          103.8389356506751
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 57,
+      "title": "体育馆包角",
+      "model": "Campus",
+      "ready": true,
+      "frame": 233,
+      "calls": 247,
+      "selected": 57,
+      "rendered": 57,
+      "sequence": 59,
+      "renderSequence": 59,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "57",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "57",
+        "calls": "247",
+        "frame": "233",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-88.9,13,43.7]",
+        "cameraTarget": "[-106,17,62.18]",
+        "cameraFov": "60.454311797629444",
+        "cameraAspect": "1",
+        "captureSequence": "59",
+        "captureModel": "Campus",
+        "captureCamera": "[-88.9,13,43.7,-106,17,62.18,60.454311797629444,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170"
+      },
+      "eye": [
+        -88.9,
+        13,
+        43.7
+      ],
+      "target": [
+        -106,
+        17,
+        62.18
+      ],
+      "quaternion": [
+        0.02870056867465933,
+        0.9282354704207278,
+        -0.07327502899512006,
+        0.36357386998562674
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 60.454311797629444,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -88.9,
+        13,
+        43.7
+      ],
+      "presetTarget": [
+        -106,
+        17,
+        62.18
+      ],
+      "presetFov": 47,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-057.png",
+      "output_sha256": "1a5b40ca68cbacf3334244848f84b5f3abb8fb7957da1e390ed330677bd02d4d",
+      "output_bytes": 430402,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          52.44628609742894,
+          49.41634351814103,
+          49.424839191805795
+        ],
+        "rgb_mean": [
+          129.28799554725654,
+          139.33361605860384,
+          137.80735636311405
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 58,
+      "title": "看台座席",
+      "model": "Campus",
+      "ready": true,
+      "frame": 237,
+      "calls": 156,
+      "selected": 58,
+      "rendered": 58,
+      "sequence": 60,
+      "renderSequence": 60,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "58",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "58",
+        "calls": "156",
+        "frame": "237",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-148.8,9.8,-25]",
+        "cameraTarget": "[-166,5.6,-36]",
+        "cameraFov": "55.653772713408706",
+        "cameraAspect": "1",
+        "captureSequence": "60",
+        "captureModel": "Campus",
+        "captureCamera": "[-148.8,9.8,-25,-166,5.6,-36,55.653772713408706,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170"
+      },
+      "eye": [
+        -148.8,
+        9.8,
+        -25
+      ],
+      "target": [
+        -166,
+        5.6,
+        -36
+      ],
+      "quaternion": [
+        -0.08882709382443785,
+        0.4777522092694122,
+        0.048631077281826224,
+        0.8726382940619265
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 55.653772713408706,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -148.8,
+        9.8,
+        -25
+      ],
+      "presetTarget": [
+        -166,
+        5.6,
+        -36
+      ],
+      "presetFov": 43,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-058.png",
+      "output_sha256": "06237ea804f1e66a900739ef61913bbe7ca18b7d6a899850fafb1d8814727bcb",
+      "output_bytes": 311984,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          64.91685362413999,
+          63.687402911151246,
+          61.12486148479
+        ],
+        "rgb_mean": [
+          163.13213731686298,
+          154.38079790290146,
+          147.3577535191037
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 59,
+      "title": "乘云楼北翼",
+      "model": "Campus",
+      "ready": true,
+      "frame": 241,
+      "calls": 274,
+      "selected": 59,
+      "rendered": 59,
+      "sequence": 61,
+      "renderSequence": 61,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "59",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "59",
+        "calls": "274",
+        "frame": "241",
+        "renderedAsset": "Campus",
+        "cameraEye": "[92.6,5.200000000000003,99.5]",
+        "cameraTarget": "[105,10,75]",
+        "cameraFov": "56",
+        "cameraAspect": "1",
+        "captureSequence": "61",
+        "captureModel": "Campus",
+        "captureCamera": "[92.6,5.200000000000003,99.5,105,10,75,56,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170"
+      },
+      "eye": [
+        92.6,
+        5.200000000000003,
+        99.5
+      ],
+      "target": [
+        105,
+        10,
+        75
+      ],
+      "quaternion": [
+        0.08405948509812337,
+        -0.2312614107084792,
+        0.020060677650031118,
+        0.9690457843127869
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 56,
+      "aspect": 1,
+      "near": 0.028,
+      "far": 2600,
+      "presetEye": [
+        92.6,
+        5.2,
+        99.5
+      ],
+      "presetTarget": [
+        105,
+        10,
+        75
+      ],
+      "presetFov": 56,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-059.png",
+      "output_sha256": "23a3133479082f2a9d5462e1907d40d5264a12862e656e3a03cfc7e34236debb",
+      "output_bytes": 325941,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          56.52912843231262,
+          46.45491566330003,
+          43.68494043385369
+        ],
+        "rgb_mean": [
+          188.30665685147946,
+          191.84433783395576,
+          183.85771904625108
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 60,
+      "title": "餐英厅门廊",
+      "model": "Campus",
+      "ready": true,
+      "frame": 245,
+      "calls": 479,
+      "selected": 60,
+      "rendered": 60,
+      "sequence": 62,
+      "renderSequence": 62,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "60",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "60",
+        "calls": "479",
+        "frame": "245",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-5,2.21,-58.00000000000001]",
+        "cameraTarget": "[7.3100000000000005,5.44,-58.00000000000001]",
+        "cameraFov": "73.20801942399629",
+        "cameraAspect": "1",
+        "captureSequence": "62",
+        "captureModel": "Campus",
+        "captureCamera": "[-5,2.21,-58.00000000000001,7.3100000000000005,5.44,-58.00000000000001,73.20801942399629,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170"
+      },
+      "eye": [
+        -5,
+        2.21,
+        -58.00000000000001
+      ],
+      "target": [
+        7.3100000000000005,
+        5.44,
+        -58.00000000000001
+      ],
+      "quaternion": [
+        0.09047445427814264,
+        -0.7012947833280041,
+        0.09047445427814263,
+        0.7012947833280042
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 73.20801942399629,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -5,
+        2.21,
+        -58
+      ],
+      "presetTarget": [
+        7.31,
+        5.44,
+        -58
+      ],
+      "presetFov": 58,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-060.png",
+      "output_sha256": "3a0f6afc350f5d7aa0077b526bc46045dd96d0dd32599d02d7844a3d4f1d7f95",
+      "output_bytes": 158917,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          51.55305069351322,
+          52.940947412396596,
+          57.20089041416987
+        ],
+        "rgb_mean": [
+          186.504744326343,
+          189.78694125251366,
+          173.7532074116633
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 61,
+      "title": "阳台楼屋面",
+      "model": "Campus",
+      "ready": true,
+      "frame": 249,
+      "calls": 212,
+      "selected": 61,
+      "rendered": 61,
+      "sequence": 63,
+      "renderSequence": 63,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "61",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "61",
+        "calls": "212",
+        "frame": "249",
+        "renderedAsset": "Campus",
+        "cameraEye": "[86,42,8]",
+        "cameraTarget": "[96,19,-14.899999999999999]",
+        "cameraFov": "62.82258642457197",
+        "cameraAspect": "1",
+        "captureSequence": "63",
+        "captureModel": "Campus",
+        "captureCamera": "[86,42,8,96,19,-14.899999999999999,62.82258642457197,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170"
+      },
+      "eye": [
+        86,
+        42,
+        8
+      ],
+      "target": [
+        96,
+        19,
+        -14.899999999999999
+      ],
+      "quaternion": [
+        -0.3558004281540037,
+        -0.19042966230787023,
+        -0.07429814627702089,
+        0.9119333223972774
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 62.82258642457197,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        86,
+        42,
+        8
+      ],
+      "presetTarget": [
+        96,
+        19,
+        -14.9
+      ],
+      "presetFov": 49,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-061.png",
+      "output_sha256": "135c735483b62d8174ecff1f284221622a555f5cd882fa152f3f036dbea78e3f",
+      "output_bytes": 287991,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          58.13987298187601,
+          50.35930021665263,
+          53.45484578826767
+        ],
+        "rgb_mean": [
+          187.50563559322035,
+          193.56811189313416,
+          182.1366288422867
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 62,
+      "title": "北院两楼",
+      "model": "Campus",
+      "ready": true,
+      "frame": 253,
+      "calls": 187,
+      "selected": 62,
+      "rendered": 62,
+      "sequence": 64,
+      "renderSequence": 64,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "62",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "62",
+        "calls": "187",
+        "frame": "253",
+        "renderedAsset": "Campus",
+        "cameraEye": "[72.99999999999999,45,-56]",
+        "cameraTarget": "[102.99999999999999,9,-98]",
+        "cameraFov": "67.49371880796113",
+        "cameraAspect": "1",
+        "captureSequence": "64",
+        "captureModel": "Campus",
+        "captureCamera": "[72.99999999999999,45,-56,102.99999999999999,9,-98,67.49371880796113,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170"
+      },
+      "eye": [
+        72.99999999999999,
+        45,
+        -56
+      ],
+      "target": [
+        102.99999999999999,
+        9,
+        -98
+      ],
+      "quaternion": [
+        -0.28553026392577713,
+        -0.2911366726239048,
+        -0.09150247127872452,
+        0.9084818126885335
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 67.49371880796113,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        73,
+        45,
+        -56
+      ],
+      "presetTarget": [
+        103,
+        9,
+        -98
+      ],
+      "presetFov": 53,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-062.png",
+      "output_sha256": "a9355177d71c5dfbc922c203cb6f1b0ad38283d66209f6b174074f0b00e99868",
+      "output_bytes": 424752,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          58.160952724168496,
+          50.29795553412289,
+          62.524715235725886
+        ],
+        "rgb_mean": [
+          178.5737546681988,
+          189.4671164895145,
+          168.36029876472278
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 63,
+      "title": "北侧配楼",
+      "model": "Campus",
+      "ready": true,
+      "frame": 257,
+      "calls": 270,
+      "selected": 63,
+      "rendered": 63,
+      "sequence": 65,
+      "renderSequence": 65,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "63",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "63",
+        "calls": "270",
+        "frame": "257",
+        "renderedAsset": "Campus",
+        "cameraEye": "[12.000000000000004,25,-67]",
+        "cameraTarget": "[28.999999999999996,6,-92]",
+        "cameraFov": "62.82258642457197",
+        "cameraAspect": "1",
+        "captureSequence": "65",
+        "captureModel": "Campus",
+        "captureCamera": "[12.000000000000004,25,-67,28.999999999999996,6,-92,62.82258642457197,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170"
+      },
+      "eye": [
+        12.000000000000004,
+        25,
+        -67
+      ],
+      "target": [
+        28.999999999999996,
+        6,
+        -92
+      ],
+      "quaternion": [
+        -0.2646266171349916,
+        -0.28267071389991594,
+        -0.08144947187396478,
+        0.9183877201587871
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 62.82258642457197,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        12,
+        25,
+        -67
+      ],
+      "presetTarget": [
+        29,
+        6,
+        -92
+      ],
+      "presetFov": 49,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-063.png",
+      "output_sha256": "b612960911f0bbcdc34ef41eae97f8511fa62de5715ec681ffcf1d39db2e6a43",
+      "output_bytes": 212895,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          48.51541980075752,
+          41.91037878528474,
+          46.21797676571903
+        ],
+        "rgb_mean": [
+          185.3483560758403,
+          191.06764794599252,
+          177.76189816144785
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 64,
+      "title": "东区楼距",
+      "model": "Campus",
+      "ready": true,
+      "frame": 261,
+      "calls": 1454,
+      "selected": 64,
+      "rendered": 64,
+      "sequence": 66,
+      "renderSequence": 66,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "64",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "64",
+        "calls": "1454",
+        "frame": "261",
+        "renderedAsset": "Campus",
+        "cameraEye": "[100.99999999999999,210,-35.950000000046025]",
+        "cameraTarget": "[100.99999999999999,0,-36]",
+        "cameraFov": "61.64114851100499",
+        "cameraAspect": "1",
+        "captureSequence": "66",
+        "captureModel": "Campus",
+        "captureCamera": "[100.99999999999999,210,-35.950000000046025,100.99999999999999,0,-36,61.64114851100499,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170"
+      },
+      "eye": [
+        100.99999999999999,
+        210,
+        -35.950000000046025
+      ],
+      "target": [
+        100.99999999999999,
+        0,
+        -36
+      ],
+      "quaternion": [
+        -0.7070225967990247,
+        0,
+        0,
+        0.7071909555527162
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 61.64114851100499,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        101,
+        210,
+        -35.95
+      ],
+      "presetTarget": [
+        101,
+        0,
+        -36
+      ],
+      "presetFov": 48,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-064.png",
+      "output_sha256": "143dca541bce159d6c0d04ca2a4a5a4bb61c8d4866c6878cd8aab21e3d1c6322",
+      "output_bytes": 474658,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          48.58881338895733,
+          43.3546528480562,
+          54.42029512874569
+        ],
+        "rgb_mean": [
+          188.0463243320885,
+          195.80224432634301,
+          176.45393924159725
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 65,
+      "title": "体育馆南面",
+      "model": "Campus",
+      "ready": true,
+      "frame": 265,
+      "calls": 2063,
+      "selected": 65,
+      "rendered": 65,
+      "sequence": 67,
+      "renderSequence": 67,
+      "renderModel": "Campus",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "65",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "true",
+        "sortedGlass": "2395",
+        "view": "65",
+        "calls": "2063",
+        "frame": "265",
+        "renderedAsset": "Campus",
+        "cameraEye": "[-180,20,147]",
+        "cameraTarget": "[-126,13,108]",
+        "cameraFov": "59.26211355521853",
+        "cameraAspect": "1",
+        "captureSequence": "67",
+        "captureModel": "Campus",
+        "captureCamera": "[-180,20,147,-126,13,108,59.26211355521853,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170"
+      },
+      "eye": [
+        -180,
+        20,
+        147
+      ],
+      "target": [
+        -126,
+        13,
+        108
+      ],
+      "quaternion": [
+        -0.046590852049886736,
+        -0.45462865611302344,
+        -0.023822428899821085,
+        0.8891426035386251
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 59.26211355521853,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -180,
+        20,
+        147
+      ],
+      "presetTarget": [
+        -126,
+        13,
+        108
+      ],
+      "presetFov": 46,
+      "source_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "source_bytes": 20621972,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-065.png",
+      "output_sha256": "02bcff3081dcac8407518fbe1f788e45cd328aa1fc568ac4f1467e95e4baf63e",
+      "output_bytes": 483388,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          58.10805050540477,
+          50.49264323684069,
+          51.853035147246565
+        ],
+        "rgb_mean": [
+          167.94946351623096,
+          177.57449870726802,
+          168.3856542660155
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 66,
+      "title": "餐厅侧门",
+      "model": "Dining",
+      "ready": true,
+      "frame": 269,
+      "calls": 201,
+      "selected": 66,
+      "rendered": 66,
+      "sequence": 68,
+      "renderSequence": 68,
+      "renderModel": "Dining",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "66",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "118",
+        "view": "66",
+        "calls": "201",
+        "frame": "269",
+        "renderedAsset": "Dining",
+        "cameraEye": "[-32,4.8000000000000025,9.000000000000002]",
+        "cameraTarget": "[-12.9,3.4000000000000004,-1.7200000000000002]",
+        "cameraFov": "74.33411691794569",
+        "cameraAspect": "1",
+        "captureSequence": "68",
+        "captureModel": "Dining",
+        "captureCamera": "[-32,4.8000000000000025,9.000000000000002,-12.9,3.4000000000000004,-1.7200000000000002,74.33411691794569,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170",
+        "loadedDining": "231"
+      },
+      "eye": [
+        -32,
+        4.8000000000000025,
+        9.000000000000002
+      ],
+      "target": [
+        -12.9,
+        3.4000000000000004,
+        -1.7200000000000002
+      ],
+      "quaternion": [
+        -0.027537993571399008,
+        -0.50499643090959,
+        -0.016122994981057487,
+        0.8625313401329125
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 74.33411691794569,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -32,
+        4.8,
+        9
+      ],
+      "presetTarget": [
+        -12.9,
+        3.4,
+        -1.72
+      ],
+      "presetFov": 59,
+      "source_sha256": "e61bb316733f31c30e9f8efeec6489db8449750d829422f97f261951c4fb1c3d",
+      "source_bytes": 1687372,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-066.png",
+      "output_sha256": "f456c20ae7f00ce9fdd58457ac4bbf951235089082ee817e67dd59e22ef0caa9",
+      "output_bytes": 256501,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          50.67678299854011,
+          48.216457782204536,
+          46.12018577062899
+        ],
+        "rgb_mean": [
+          211.24077348463086,
+          215.8941654696926,
+          210.9846064349325
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 67,
+      "title": "四角楼内梯",
+      "model": "FourStairs",
+      "ready": true,
+      "frame": 273,
+      "calls": 24,
+      "selected": 67,
+      "rendered": 67,
+      "sequence": 69,
+      "renderSequence": 69,
+      "renderModel": "FourStairs",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "67",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "0",
+        "view": "67",
+        "calls": "24",
+        "frame": "273",
+        "renderedAsset": "FourStairs",
+        "cameraEye": "[0,108,23.50999999991348]",
+        "cameraTarget": "[0,0,23.5]",
+        "cameraFov": "61.64114851100499",
+        "cameraAspect": "1",
+        "captureSequence": "69",
+        "captureModel": "FourStairs",
+        "captureCamera": "[0,108,23.50999999991348,0,0,23.5,61.64114851100499,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170",
+        "loadedDining": "231",
+        "loadedFourStairs": "24"
+      },
+      "eye": [
+        0,
+        108,
+        23.50999999991348
+      ],
+      "target": [
+        0,
+        0,
+        23.5
+      ],
+      "quaternion": [
+        -0.7070740440040936,
+        0,
+        0,
+        0.7071395168534264
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 61.64114851100499,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        0,
+        108,
+        23.51
+      ],
+      "presetTarget": [
+        0,
+        0,
+        23.5
+      ],
+      "presetFov": 48,
+      "source_sha256": "aefc316dbd3bf695d2b6a425e17c211208b5c53a950314dd61209fd6d3f52fa2",
+      "source_bytes": 142264,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-067.png",
+      "output_sha256": "b197e711d6cc71994684a3fd4292af7536e44f425e246ae17deaa15624ba5de9",
+      "output_bytes": 317614,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          12.802633470145777,
+          13.049691705287032,
+          15.594877506953383
+        ],
+        "rgb_mean": [
+          232.71416906061478,
+          234.92004740017236,
+          227.32557742028152
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 68,
+      "title": "后部楼内梯",
+      "model": "RearStairs",
+      "ready": true,
+      "frame": 277,
+      "calls": 14,
+      "selected": 68,
+      "rendered": 68,
+      "sequence": 70,
+      "renderSequence": 70,
+      "renderModel": "RearStairs",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "68",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "0",
+        "view": "68",
+        "calls": "14",
+        "frame": "277",
+        "renderedAsset": "RearStairs",
+        "cameraEye": "[-21.55,1.78,-4.3]",
+        "cameraTarget": "[-21.55,2.1,-9]",
+        "cameraFov": "93.65325765301635",
+        "cameraAspect": "1",
+        "captureSequence": "70",
+        "captureModel": "RearStairs",
+        "captureCamera": "[-21.55,1.78,-4.3,-21.55,2.1,-9,93.65325765301635,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170",
+        "loadedDining": "231",
+        "loadedFourStairs": "24",
+        "loadedRearStairs": "14"
+      },
+      "eye": [
+        -21.55,
+        1.78,
+        -4.3
+      ],
+      "target": [
+        -21.55,
+        2.1,
+        -9
+      ],
+      "quaternion": [
+        0.03398355210247582,
+        0,
+        0,
+        0.9994223922779087
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 93.65325765301635,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -21.55,
+        1.78,
+        -4.3
+      ],
+      "presetTarget": [
+        -21.55,
+        2.1,
+        -9
+      ],
+      "presetFov": 77,
+      "source_sha256": "d3a4022622968b2ff2ffea0d7e180952b3586ed2aa198291c3b5b04df790f1c4",
+      "source_bytes": 66948,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-068.png",
+      "output_sha256": "adf90d17367c02a74ab2ac5e7ea0c75de77f2ed37b3d879a294351ba35e913af",
+      "output_bytes": 387866,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          64.8391196205708,
+          67.83217930118614,
+          67.91705893800074
+        ],
+        "rgb_mean": [
+          166.3401953461649,
+          162.15251723642632,
+          152.81170281528296
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 69,
+      "title": "体育馆开顶",
+      "model": "GymOpen",
+      "ready": true,
+      "frame": 281,
+      "calls": 64,
+      "selected": 69,
+      "rendered": 69,
+      "sequence": 71,
+      "renderSequence": 71,
+      "renderModel": "GymOpen",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "69",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "14",
+        "view": "69",
+        "calls": "64",
+        "frame": "281",
+        "renderedAsset": "GymOpen",
+        "cameraEye": "[-102,43,128]",
+        "cameraTarget": "[-131,8.4,91]",
+        "cameraFov": "69.7961601818916",
+        "cameraAspect": "1",
+        "captureSequence": "71",
+        "captureModel": "GymOpen",
+        "captureCamera": "[-102,43,128,-131,8.4,91,69.7961601818916,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170",
+        "loadedDining": "231",
+        "loadedFourStairs": "24",
+        "loadedRearStairs": "14",
+        "loadedGymOpen": "64"
+      },
+      "eye": [
+        -102,
+        43,
+        128
+      ],
+      "target": [
+        -131,
+        8.4,
+        91
+      ],
+      "quaternion": [
+        -0.2948728667058161,
+        0.31001798724307006,
+        0.10178845715552638,
+        0.8980968489290825
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 69.7961601818916,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -102,
+        43,
+        128
+      ],
+      "presetTarget": [
+        -131,
+        8.4,
+        91
+      ],
+      "presetFov": 55,
+      "source_sha256": "a00b4ef2e18a982ff2976bd6e06067a38790d5f6a3aec6571fc760f24944d701",
+      "source_bytes": 772612,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-069.png",
+      "output_sha256": "680b5e7af7095b47ae28b775b406c9142c01fabe0a7484363711277132cdfcd0",
+      "output_bytes": 670283,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          47.438948910227786,
+          52.489589739968714,
+          58.62561704834866
+        ],
+        "rgb_mean": [
+          209.94764076414825,
+          200.85743823613905,
+          184.85171286986497
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 70,
+      "title": "体育馆屋架",
+      "model": "GymRoof",
+      "ready": true,
+      "frame": 285,
+      "calls": 10,
+      "selected": 70,
+      "rendered": 70,
+      "sequence": 72,
+      "renderSequence": 72,
+      "renderModel": "GymRoof",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "70",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "0",
+        "view": "70",
+        "calls": "10",
+        "frame": "285",
+        "renderedAsset": "GymRoof",
+        "cameraEye": "[-100,34.00000000000001,123.99999999999997]",
+        "cameraTarget": "[-131,21.3,90.99999999999999]",
+        "cameraFov": "67.49371880796113",
+        "cameraAspect": "1",
+        "captureSequence": "72",
+        "captureModel": "GymRoof",
+        "captureCamera": "[-100,34.00000000000001,123.99999999999997,-131,21.3,90.99999999999999,67.49371880796113,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170",
+        "loadedDining": "231",
+        "loadedFourStairs": "24",
+        "loadedRearStairs": "14",
+        "loadedGymOpen": "64",
+        "loadedGymRoof": "10"
+      },
+      "eye": [
+        -100,
+        34.00000000000001,
+        123.99999999999997
+      ],
+      "target": [
+        -131,
+        21.3,
+        90.99999999999999
+      ],
+      "quaternion": [
+        -0.12673216391805478,
+        0.36476972987476425,
+        0.050189721259417217,
+        0.921066227084481
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 67.49371880796113,
+      "aspect": 1,
+      "near": 0.1,
+      "far": 2600,
+      "presetEye": [
+        -100,
+        34,
+        124
+      ],
+      "presetTarget": [
+        -131,
+        21.3,
+        91
+      ],
+      "presetFov": 53,
+      "source_sha256": "8f537c56beac01ccc90f71724fffbd942fb85c99506f56c1a3afda126499a565",
+      "source_bytes": 172880,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-070.png",
+      "output_sha256": "174219641e2024dba44d14b23dc840105e5fa7608511069b5adc734863f8c6c1",
+      "output_bytes": 564898,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          46.256776607523676,
+          38.33636945449211,
+          33.10796802450718
+        ],
+        "rgb_mean": [
+          214.08422866992242,
+          221.1700430910658,
+          217.17200876185004
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 71,
+      "title": "9—11号取餐窗",
+      "model": "DiningDetail",
+      "ready": true,
+      "frame": 289,
+      "calls": 45,
+      "selected": 71,
+      "rendered": 71,
+      "sequence": 73,
+      "renderSequence": 73,
+      "renderModel": "DiningDetail",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "71",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "0",
+        "view": "71",
+        "calls": "45",
+        "frame": "289",
+        "renderedAsset": "DiningDetail",
+        "cameraEye": "[-3.7,2.2000000000000006,-5.4]",
+        "cameraTarget": "[-3.7,2.72,-9.03]",
+        "cameraFov": "48",
+        "cameraAspect": "1",
+        "captureSequence": "73",
+        "captureModel": "DiningDetail",
+        "captureCamera": "[-3.7,2.2000000000000006,-5.4,-3.7,2.72,-9.03,48,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170",
+        "loadedDining": "231",
+        "loadedFourStairs": "24",
+        "loadedRearStairs": "14",
+        "loadedGymOpen": "64",
+        "loadedGymRoof": "10",
+        "loadedDiningDetail": "88"
+      },
+      "eye": [
+        -3.7,
+        2.2000000000000006,
+        -5.4
+      ],
+      "target": [
+        -3.7,
+        2.72,
+        -9.03
+      ],
+      "quaternion": [
+        0.07108136049147513,
+        0,
+        0,
+        0.9974705209632418
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 48,
+      "aspect": 1,
+      "near": 0.028,
+      "far": 2600,
+      "presetEye": [
+        -3.7,
+        2.2,
+        -5.4
+      ],
+      "presetTarget": [
+        -3.7,
+        2.72,
+        -9.03
+      ],
+      "presetFov": 48,
+      "source_sha256": "76211f1cfb39411c5fed25d8d1a91fab1cd6a22511e05d1f3131522247c70ff5",
+      "source_bytes": 380288,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-071.png",
+      "output_sha256": "8aa1fef67f6e869f2d97eb44dfe4f74827cf18f3bec06d048836e21c278bbf08",
+      "output_bytes": 60973,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          65.62725196623839,
+          61.65883409166084,
+          59.49878811052578
+        ],
+        "rgb_mean": [
+          149.67822464808964,
+          145.06719908072392,
+          134.40756607296754
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 72,
+      "title": "食堂梁下设备",
+      "model": "DiningCeiling14",
+      "ready": true,
+      "frame": 293,
+      "calls": 101,
+      "selected": 72,
+      "rendered": 72,
+      "sequence": 74,
+      "renderSequence": 74,
+      "renderModel": "DiningCeiling14",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "72",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "0",
+        "view": "72",
+        "calls": "101",
+        "frame": "293",
+        "renderedAsset": "DiningCeiling14",
+        "cameraEye": "[5,2.0000000000000004,-3.000000000000001]",
+        "cameraTarget": "[-1,3.85,-5.000000000000001]",
+        "cameraFov": "60",
+        "cameraAspect": "1",
+        "captureSequence": "74",
+        "captureModel": "DiningCeiling14",
+        "captureCamera": "[5,2.0000000000000004,-3.000000000000001,-1,3.85,-5.000000000000001,60,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170",
+        "loadedDining": "231",
+        "loadedFourStairs": "24",
+        "loadedRearStairs": "14",
+        "loadedGymOpen": "64",
+        "loadedGymRoof": "10",
+        "loadedDiningDetail": "88",
+        "loadedDiningCeiling14": "101"
+      },
+      "eye": [
+        5,
+        2.0000000000000004,
+        -3.000000000000001
+      ],
+      "target": [
+        -1,
+        3.85,
+        -5.000000000000001
+      ],
+      "quaternion": [
+        0.1150392301669483,
+        0.5788014535410237,
+        -0.08291558581098687,
+        0.8030441199155964
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 60,
+      "aspect": 1,
+      "near": 0.028,
+      "far": 2600,
+      "presetEye": [
+        5,
+        2,
+        -3
+      ],
+      "presetTarget": [
+        -1,
+        3.85,
+        -5
+      ],
+      "presetFov": 60,
+      "source_sha256": "8c221e80d4c23c2f6326d6b0953ff13d17bed57f0814f1d763291af1bb7a27b6",
+      "source_bytes": 595492,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-072.png",
+      "output_sha256": "88a6857ae1f0640b3136e39126c2596812c1512c092e5921baa23efc0c07855a",
+      "output_bytes": 333156,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          66.54084923519392,
+          67.44658767541307,
+          65.6751651686305
+        ],
+        "rgb_mean": [
+          188.3381880206837,
+          191.5208955759839,
+          187.63047471990808
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 73,
+      "title": "看台底层窗格",
+      "model": "StandBase",
+      "ready": true,
+      "frame": 297,
+      "calls": 48,
+      "selected": 73,
+      "rendered": 73,
+      "sequence": 75,
+      "renderSequence": 75,
+      "renderModel": "StandBase",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "73",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "0",
+        "view": "73",
+        "calls": "48",
+        "frame": "297",
+        "renderedAsset": "StandBase",
+        "cameraEye": "[-150,2.200000000000002,-32]",
+        "cameraTarget": "[-164,3.2000000000000006,-36]",
+        "cameraFov": "48",
+        "cameraAspect": "1",
+        "captureSequence": "75",
+        "captureModel": "StandBase",
+        "captureCamera": "[-150,2.200000000000002,-32,-164,3.2000000000000006,-36,48,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170",
+        "loadedDining": "231",
+        "loadedFourStairs": "24",
+        "loadedRearStairs": "14",
+        "loadedGymOpen": "64",
+        "loadedGymRoof": "10",
+        "loadedDiningDetail": "88",
+        "loadedDiningCeiling14": "101",
+        "loadedStandBase": "48"
+      },
+      "eye": [
+        -150,
+        2.200000000000002,
+        -32
+      ],
+      "target": [
+        -164,
+        3.2000000000000006,
+        -36
+      ],
+      "quaternion": [
+        0.027367058111034032,
+        0.6018415922523476,
+        -0.02064301059608363,
+        0.7978794445773347
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 48,
+      "aspect": 1,
+      "near": 0.028,
+      "far": 2600,
+      "presetEye": [
+        -150,
+        2.2,
+        -32
+      ],
+      "presetTarget": [
+        -164,
+        3.2,
+        -36
+      ],
+      "presetFov": 48,
+      "source_sha256": "69fcbab78b0b5487a3cef78e0688eac968a4cbd23d2e035e1961ea0ece21ed4e",
+      "source_bytes": 851104,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-073.png",
+      "output_sha256": "4583a6b37d81f5686ff13fda1220fe0ff7b6542e6f8f9fb394552d34a6daf5d7",
+      "output_bytes": 173309,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          68.22714679028901,
+          68.610764146144,
+          65.37274474801877
+        ],
+        "rgb_mean": [
+          148.32290721057169,
+          148.58686943407068,
+          146.01286627405918
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "index": 74,
+      "title": "楼内梯踏面",
+      "model": "FrontStairDetail",
+      "ready": true,
+      "frame": 301,
+      "calls": 16,
+      "selected": 74,
+      "rendered": 74,
+      "sequence": 76,
+      "renderSequence": 76,
+      "renderModel": "FrontStairDetail",
+      "statistics": {
+        "tour": "off",
+        "ready": "true",
+        "viewImage": "preset",
+        "mode": "3d",
+        "selected": "74",
+        "festival": "81",
+        "loadedCampus": "2131",
+        "showFestival": "false",
+        "sortedGlass": "0",
+        "view": "74",
+        "calls": "16",
+        "frame": "301",
+        "renderedAsset": "FrontStairDetail",
+        "cameraEye": "[-19.386,3.351,45.7]",
+        "cameraTarget": "[-19.386,0.6499999999999999,50.7]",
+        "cameraFov": "68",
+        "cameraAspect": "1",
+        "captureSequence": "76",
+        "captureModel": "FrontStairDetail",
+        "captureCamera": "[-19.386,3.351,45.7,-19.386,0.6499999999999999,50.7,68,1]",
+        "loadedBlock": "752",
+        "loadedRoute": "61",
+        "loadedCircuit": "58",
+        "loadedNorth": "37",
+        "loadedStudyOpen": "48",
+        "loadedDiningOpen": "171",
+        "loadedShopOpen": "53",
+        "loadedGate": "218",
+        "loadedAnnex": "40",
+        "loadedTablet": "23",
+        "loadedGallery": "170",
+        "loadedDining": "231",
+        "loadedFourStairs": "24",
+        "loadedRearStairs": "14",
+        "loadedGymOpen": "64",
+        "loadedGymRoof": "10",
+        "loadedDiningDetail": "88",
+        "loadedDiningCeiling14": "101",
+        "loadedStandBase": "48",
+        "loadedFrontStairDetail": "16"
+      },
+      "eye": [
+        -19.386,
+        3.351,
+        45.7
+      ],
+      "target": [
+        -19.386,
+        0.6499999999999999,
+        50.7
+      ],
+      "quaternion": [
+        0,
+        0.9694926038965488,
+        0.2451205641921737,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov": 68,
+      "aspect": 1,
+      "near": 0.028,
+      "far": 2600,
+      "presetEye": [
+        -19.386,
+        3.351,
+        45.7
+      ],
+      "presetTarget": [
+        -19.386,
+        0.65,
+        50.7
+      ],
+      "presetFov": 68,
+      "source_sha256": "547a360c0bd48683118a8dc224b72341463c5cc0d9e5b0319553e3045480267a",
+      "source_bytes": 69524,
+      "source_generator": "sculta-core 0.4",
+      "output": "view-074.png",
+      "output_sha256": "5f815eecea8803e2f2fc362a7efed82c75b8362177344531928c41e91a41b13d",
+      "output_bytes": 340470,
+      "rendered_frames_after_ready": 3,
+      "pixels": {
+        "rgb_stddev": [
+          63.319405576863275,
+          65.35285307300119,
+          64.7619068237549
+        ],
+        "rgb_mean": [
+          164.2199662453318,
+          161.7268629704108,
+          155.2535090491238
+        ]
+      }
+    }
+  ],
+  "input": "capture-bootstrap.html",
+  "html_sha256": "8d2376b558667421bee4f13ac4e5202dc99d9a3db84788bb2c6084ffe6abcae2",
+  "input_viewer_bundle_sha256": "c2bda2b7ef3ecf0dfe6e23f3427472ee822461ae9613c77719f82cd94f86aa39",
+  "executed_viewer_bundle_sha256": "c2bda2b7ef3ecf0dfe6e23f3427472ee822461ae9613c77719f82cd94f86aa39",
+  "view_count": 75,
+  "selected_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+  ],
+  "views": [
+    "本部全景",
+    "主楼内院",
+    "双桥俯视",
+    "西玻璃廊桥",
+    "东玻璃廊桥",
+    "桥内向北",
+    "楼道平面",
+    "三层剖看",
+    "主楼正面",
+    "南楼楼道",
+    "北楼横廊",
+    "楼梯间",
+    "屈原像",
+    "石刻与衣褶",
+    "内院全貌",
+    "北楼正面",
+    "池边看双桥",
+    "文化长廊",
+    "教室开顶",
+    "餐英厅",
+    "就餐区",
+    "商店开顶",
+    "南门",
+    "乘云楼",
+    "运动区",
+    "柳叶大道天桥",
+    "北向总图",
+    "办公楼",
+    "图书馆",
+    "体育馆",
+    "乘云楼院口",
+    "兰亭",
+    "躬行桥",
+    "东区阳台楼",
+    "南门题字",
+    "主楼外梯",
+    "南门校徽",
+    "北楼与配楼",
+    "西侧接廊",
+    "东侧接廊",
+    "文化長廊匾额",
+    "Z 形门楣",
+    "门下仰视",
+    "西翼挑窗",
+    "实拍机位",
+    "前侧西直廊",
+    "前侧东直廊",
+    "北侧全景",
+    "前后四廊",
+    "前侧廊内",
+    "航拍角度",
+    "广场两侧",
+    "办公楼屋面",
+    "图书馆屋面",
+    "长廊正面",
+    "长廊展墙",
+    "长廊通道",
+    "体育馆包角",
+    "看台座席",
+    "乘云楼北翼",
+    "餐英厅门廊",
+    "阳台楼屋面",
+    "北院两楼",
+    "北侧配楼",
+    "东区楼距",
+    "体育馆南面",
+    "餐厅侧门",
+    "四角楼内梯",
+    "后部楼内梯",
+    "体育馆开顶",
+    "体育馆屋架",
+    "9—11号取餐窗",
+    "食堂梁下设备",
+    "看台底层窗格",
+    "楼内梯踏面"
+  ],
+  "page_errors": [],
+  "console": [],
+  "blocked_requests": [],
+  "elapsed_seconds": 23.982,
+  "coordinate_frame": "Three.js Y-up; actual responsive 1180-square camera",
+  "image_kind": "Sculta GLB rendered by the live WebGL viewer; not a photograph"
+}

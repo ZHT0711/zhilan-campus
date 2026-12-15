@@ -1,0 +1,32 @@
+{
+  "authority": "Independent .sculta files and model-map.json hashes; do not infer the original Block from Campus",
+  "generator": "parameters/detail.py make_details(), filters original Python part paths using startswith",
+  "groups": {
+    "Block": [
+      "09 西配楼",
+      "10 东配楼",
+      "本部/",
+      "西玻璃廊桥/",
+      "东玻璃廊桥/",
+      "北座/",
+      "07 北座/",
+      "东回廊/",
+      "西回廊/",
+      "转角楼/",
+      "29 主楼内院/"
+    ],
+    "Annex": [
+      "09 西配楼",
+      "10 东配楼",
+      "北座/",
+      "07 北座/"
+    ],
+    "North": [
+      "北座/",
+      "07 北座/"
+    ],
+    "Tablet": {
+      "contains": "文化长廊/匾额"
+    }
+  }
+}

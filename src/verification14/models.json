@@ -1,0 +1,512 @@
+[
+  {
+    "name": "Annex",
+    "parts": 347,
+    "instances": 4738,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "ffa93969f5d2575176e0ecabb545f8fa49222f3c98015fb5f30863fb39ab176d",
+    "byte_exact": true
+  },
+  {
+    "name": "Auxiliary",
+    "parts": 80,
+    "instances": 711,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "3808b1b21a349dd7f6a0bafb29eaa2a5e93a33cee1839bfa9a9088515214ab1e",
+    "byte_exact": true
+  },
+  {
+    "name": "Block",
+    "parts": 2504,
+    "instances": 22321,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "d331d3909632968fdcdcfce8cab55dc18dcd3cbec07e8bfabc8115e8c87a75dd",
+    "byte_exact": true
+  },
+  {
+    "name": "Bridge",
+    "parts": 55,
+    "instances": 911,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "991441af6309cbc09360fd5e51f72ded2ba3485a3015440f00c9aecb0f160700",
+    "byte_exact": true
+  },
+  {
+    "name": "Bridges",
+    "parts": 486,
+    "instances": 9931,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "d961ebd158bc3b8f9d32bdf81d93537680c268fd50a7f99216bf3058b9e3f118",
+    "byte_exact": true
+  },
+  {
+    "name": "Campus",
+    "parts": 2350,
+    "instances": 69271,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+    "byte_exact": true
+  },
+  {
+    "name": "Chengyun",
+    "parts": 394,
+    "instances": 7548,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "3b3096f4b58a14d4a4f6daf3c6b34bf29c7e8f2e3ca6e439cfaf958363abc85a",
+    "byte_exact": true
+  },
+  {
+    "name": "Circuit",
+    "parts": 380,
+    "instances": 2201,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "ec10e069157ec2e272ce1c7762fa19ed3ef6d42032a5003dc9f5d82417cdd2f7",
+    "byte_exact": true
+  },
+  {
+    "name": "Corridor",
+    "parts": 83,
+    "instances": 117,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "6bd769055a6f79748b15714c72ccf0454fd00fcaaff9fd2267f72e33cae9446d",
+    "byte_exact": true
+  },
+  {
+    "name": "Court",
+    "parts": 1006,
+    "instances": 462,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "2fc91b0a9987ecb1413bf3daf0650468c533a24e84c078733ea6d87532f221c5",
+    "byte_exact": true
+  },
+  {
+    "name": "Dining",
+    "parts": 443,
+    "instances": 5819,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "e61bb316733f31c30e9f8efeec6489db8449750d829422f97f261951c4fb1c3d",
+    "byte_exact": true
+  },
+  {
+    "name": "DiningCeiling14",
+    "parts": 104,
+    "instances": 1368,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "8c221e80d4c23c2f6326d6b0953ff13d17bed57f0814f1d763291af1bb7a27b6",
+    "byte_exact": true
+  },
+  {
+    "name": "DiningDetail",
+    "parts": 120,
+    "instances": 361,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "76211f1cfb39411c5fed25d8d1a91fab1cd6a22511e05d1f3131522247c70ff5",
+    "byte_exact": true
+  },
+  {
+    "name": "DiningOpen",
+    "parts": 263,
+    "instances": 4284,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "58996115ce4e8a4aa49a66f39e110f1059f51ffb29d4c5b325855797159a529b",
+    "byte_exact": true
+  },
+  {
+    "name": "Dorm",
+    "parts": 60,
+    "instances": 1236,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "d338c297cd47c55cd54e0ec50b9a2ea75b9024e90e304ebc6198a56e37d388fa",
+    "byte_exact": true
+  },
+  {
+    "name": "Emblem",
+    "parts": 82,
+    "instances": 0,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "f512d6c52f13079052aa12ff0fa7af22fc09cc0a4b86146dbf12579948d42fa8",
+    "byte_exact": true
+  },
+  {
+    "name": "Fold",
+    "parts": 90,
+    "instances": 37,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "02827d075ddda1bdc2cf3d155c670e640c1382b739fcd701d9334cc2103524b3",
+    "byte_exact": true
+  },
+  {
+    "name": "FourStairs",
+    "parts": 106,
+    "instances": 702,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "aefc316dbd3bf695d2b6a425e17c211208b5c53a950314dd61209fd6d3f52fa2",
+    "byte_exact": true
+  },
+  {
+    "name": "FrontLinks",
+    "parts": 80,
+    "instances": 678,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "60604947f443d3797dad1e2d8a03c126d4b3a696360812b51fb322dc5a061b04",
+    "byte_exact": true
+  },
+  {
+    "name": "FrontStairDetail",
+    "parts": 28,
+    "instances": 242,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "547a360c0bd48683118a8dc224b72341463c5cc0d9e5b0319553e3045480267a",
+    "byte_exact": true
+  },
+  {
+    "name": "Gallery",
+    "parts": 310,
+    "instances": 3612,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "b3eba8aee6e9b5c8fc9ecb9dcfa162d1c06d74434f793faa34c9892495f9bd2d",
+    "byte_exact": true
+  },
+  {
+    "name": "Gate",
+    "parts": 312,
+    "instances": 749,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "54378a3072179901499588fc8191c97ba458526f72f784c451430e2bec82329f",
+    "byte_exact": true
+  },
+  {
+    "name": "Gym",
+    "parts": 533,
+    "instances": 10138,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "7d0d0562217eb59d6f22040b74f5554afa4f5bad9ee9fcc26067d2f4dcefd4e7",
+    "byte_exact": true
+  },
+  {
+    "name": "GymOpen",
+    "parts": 373,
+    "instances": 3952,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "a00b4ef2e18a982ff2976bd6e06067a38790d5f6a3aec6571fc760f24944d701",
+    "byte_exact": true
+  },
+  {
+    "name": "GymRoof",
+    "parts": 14,
+    "instances": 1613,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "8f537c56beac01ccc90f71724fffbd942fb85c99506f56c1a3afda126499a565",
+    "byte_exact": true
+  },
+  {
+    "name": "JointTable",
+    "parts": 10,
+    "instances": 12,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "5e3723097790fe1da5b1c8c2fbd20b3074a0e5d4e07a54ca18c4ee06c9667f38",
+    "byte_exact": true
+  },
+  {
+    "name": "JointWindow",
+    "parts": 4,
+    "instances": 21,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "e00a25839e382ea3e09db6d4e8d7536dcf13a6e4f1a3fb9e8d93a7955775a015",
+    "byte_exact": true
+  },
+  {
+    "name": "Library",
+    "parts": 253,
+    "instances": 935,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "7944bfe9bb044786195d8016a88a5133adf1ec5c1cd0f42772f434d0a9989b96",
+    "byte_exact": true
+  },
+  {
+    "name": "Main",
+    "parts": 913,
+    "instances": 10775,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "cde107801f1a4236a1c2a55134c0e336660e72f2b0bebfafbfca00475b05d8d1",
+    "byte_exact": true
+  },
+  {
+    "name": "North",
+    "parts": 248,
+    "instances": 3585,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "dc8d244331ba62eaf75cc4e0d57502135f244612b253b44c5b1e95a91d97e45b",
+    "byte_exact": true
+  },
+  {
+    "name": "NorthCourt",
+    "parts": 45,
+    "instances": 1471,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "ee382986bb0e943bb72260f445327b15a0fb7c183be3f8d4baba3681d3fda173",
+    "byte_exact": true
+  },
+  {
+    "name": "Office",
+    "parts": 260,
+    "instances": 909,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "449f5470b61d684f4a68beef6227679fcfe2c7e48400c8cd5b4bfd259061eeca",
+    "byte_exact": true
+  },
+  {
+    "name": "Pavilion",
+    "parts": 270,
+    "instances": 278,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "9feaac0c07cc86983d879a4e104b013d01734b1320ea0fa91b96328a30fcf2a7",
+    "byte_exact": true
+  },
+  {
+    "name": "Poet",
+    "parts": 77,
+    "instances": 51,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "4f593367e54052828834e3b6b949e1c6ee88a8795562d5cd0076dbd1d1a96b7a",
+    "byte_exact": true
+  },
+  {
+    "name": "Pond",
+    "parts": 912,
+    "instances": 283,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "7d73ba698945541795cab12c456c1754419396a38bb4ab9a000b0cece416a7df",
+    "byte_exact": true
+  },
+  {
+    "name": "RearStairs",
+    "parts": 58,
+    "instances": 148,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "d3a4022622968b2ff2ffea0d7e180952b3586ed2aa198291c3b5b04df790f1c4",
+    "byte_exact": true
+  },
+  {
+    "name": "Route",
+    "parts": 394,
+    "instances": 2223,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "a62f48a72f12e37310339faf39892bc47dceff5d391f6b37c74f2f555f98642f",
+    "byte_exact": true
+  },
+  {
+    "name": "Shop",
+    "parts": 133,
+    "instances": 2556,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "4caf832bb4102dd1741d21c2cc1e4f4f53eb9c80f83febf70c6a1f94e6e93c9b",
+    "byte_exact": true
+  },
+  {
+    "name": "ShopOpen",
+    "parts": 54,
+    "instances": 2139,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "31acad713027b38d3870da46bdc7cd27284f82a7d0ea6d602bda01776c6de2c1",
+    "byte_exact": true
+  },
+  {
+    "name": "Soffit",
+    "parts": 53,
+    "instances": 163,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "9ca1810b67e19655ba61e30eb524eb83cad797195aa97012ad0a2306b219caa0",
+    "byte_exact": true
+  },
+  {
+    "name": "Stairs",
+    "parts": 30,
+    "instances": 162,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "8ee8d3516d455b52cd5b0a296b5471b4eddaae35ab9e942d99edd2405fe0a095",
+    "byte_exact": true
+  },
+  {
+    "name": "Stand",
+    "parts": 85,
+    "instances": 6036,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "4044298b145c90445db38f0faa24e75e1003ff2d745896ed1e743fb6b4096cc0",
+    "byte_exact": true
+  },
+  {
+    "name": "StandBase",
+    "parts": 85,
+    "instances": 6036,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "69fcbab78b0b5487a3cef78e0688eac968a4cbd23d2e035e1961ea0ece21ed4e",
+    "byte_exact": true
+  },
+  {
+    "name": "Study",
+    "parts": 175,
+    "instances": 1124,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "60c01df40f01cf89844bf6c88e6bf9457bc0ddf705c30a716af512bd0aeb8138",
+    "byte_exact": true
+  },
+  {
+    "name": "StudyOpen",
+    "parts": 87,
+    "instances": 952,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "901dfc4229d6e8687943701c2baf76fe2bd06d44cb00b59f09f0360968301d85",
+    "byte_exact": true
+  },
+  {
+    "name": "Tablet",
+    "parts": 23,
+    "instances": 0,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "3259b9fb690f84ed14ff19cd2ff913794e4f106989434ece63a01673904cbbed",
+    "byte_exact": true
+  },
+  {
+    "name": "Title",
+    "parts": 60,
+    "instances": 47,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "6b4e92bf7e2fd02c81466188b13f20485f86b04b137e3c2341efcba781b623a6",
+    "byte_exact": true
+  },
+  {
+    "name": "Track",
+    "parts": 692,
+    "instances": 17189,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "0da657cb784ab92c611e7632db13db13276279eb34376e89021d124318a9a880",
+    "byte_exact": true
+  },
+  {
+    "name": "Water",
+    "parts": 28,
+    "instances": 73,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "af1d65e2260c2078082dc19df874840e6ec45a926e9b74c7968a079bc483aaa1",
+    "byte_exact": true
+  },
+  {
+    "name": "West",
+    "parts": 50,
+    "instances": 2070,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "3f89c2d74f0869df096db4df68d8ab3797befcb9c8f0c89d8e5ddd13fae4813d",
+    "byte_exact": true
+  },
+  {
+    "name": "Yard",
+    "parts": 1354,
+    "instances": 8187,
+    "WT": "ok",
+    "NM": 0,
+    "B": 0,
+    "sha256": "28d0b6fdb2726c42270f989577d0de4aa348ca101823a669e033fee1f474f404",
+    "byte_exact": true
+  }
+]

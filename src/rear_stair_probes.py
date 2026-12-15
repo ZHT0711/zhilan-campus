@@ -10,10 +10,9 @@ STEPS_PER_FLIGHT = 12
 FLOOR_THICKNESS, STAIR_THICKNESS = .22, .20
 BYPASS_OFFSET, BYPASS_SOUTH, BYPASS_NORTH = 2.82, -4.30, -11.50
 _FLOOR = 'd7cebc'
-_STEP = '918980'
-_EDGE = '333234'
+_STEP = '978e87'
+_EDGE = '2f2b2b'
 _GUARD = 'e0e6e5'
-
 def rear_stair_probes(axes=REAR_STAIR_AXES, bridge_axes=REAR_BRIDGE_AXES,
                       levels=REAR_STAIR_LEVELS, *, mirror_east=False):
     """Return route_test records (tag, kind, x, z, y, width, depth)."""

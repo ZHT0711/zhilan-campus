@@ -4,3 +4,4 @@ __pycache__/
 *.tmp
 .rebuild-check/
 .rebuild-check.html
+.camera-capture/

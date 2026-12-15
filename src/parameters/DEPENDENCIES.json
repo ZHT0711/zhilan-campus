@@ -1,0 +1,19 @@
+{
+  "sculta_reexport": "complete from src/*.sculta; requires no fonts or photographs",
+  "python_regeneration": "not guaranteed for photo/font-dependent builders",
+  "external_builders": [
+    "culture.py",
+    "lettering.py",
+    "ortho.py",
+    "pipe_source.py",
+    "window12_check.py"
+  ],
+  "external_font_env": "ZHILAN_FONT_DIR",
+  "excluded": [
+    "original photographs",
+    "font binaries",
+    "memory",
+    "credentials"
+  ],
+  "vector_data": "Sculta extrude2d outlines and required parameter JSON retained"
+}

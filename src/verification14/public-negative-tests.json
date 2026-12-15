@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "name": "safe",
+      "passed": true,
+      "status": 0
+    },
+    {
+      "name": "nested-map",
+      "passed": true,
+      "status": 1
+    },
+    {
+      "name": "glb",
+      "passed": true,
+      "status": 1
+    },
+    {
+      "name": "png-text",
+      "passed": true,
+      "status": 1
+    },
+    {
+      "name": "png-compressed",
+      "passed": true,
+      "status": 1
+    },
+    {
+      "name": "png-international",
+      "passed": true,
+      "status": 1
+    },
+    {
+      "name": "legacy-inline",
+      "passed": true,
+      "status": 1
+    }
+  ]
+}

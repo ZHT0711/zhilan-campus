@@ -72,10 +72,16 @@ const views=[
  ['体育馆南面',[-180,20,147],[-126,13,108],46,'四面玻璃分格，南侧和西侧的尺寸与颜色为估配。','Gym'],
  ['餐厅侧门',[-32,4.8,9],[-12.9,3.4,-1.72],59,'南侧四组双扇门。两侧与后门数量、间距按开间估配。','Dining','Dining'],
  ['四角楼内梯',[0,108,23.51],[0,0,23.5],48,'上北下南。前左、前右、后左、后右各一处内部上行梯；本图剖去墙顶，保留一至二层楼梯与楼板。位置、尺寸及首跑朝向为估配。','FourStairs','FourStairs'],
- ['后部楼内梯',[-21.55,1.78,-4.3],[-21.55,2.1,-9.0],77,'西北角双跑内梯近看，可旋转查看另一处。四角分布依据现场说明，后两梯通向六层，前两梯通向七层；具体方向待更多图证。','RearStairs','RearStairs']
+ ['后部楼内梯',[-21.55,1.78,-4.3],[-21.55,2.1,-9.0],77,'西北角双跑内梯近看，可旋转查看另一处。四角分布依据现场说明，后两梯通向六层，前两梯通向七层；具体方向待更多图证。','RearStairs','RearStairs'],
+ ['体育馆开顶',[-102,43,128],[-131,8.4,91],55,'移去屋顶和外幕墙，查看木地板、篮架、三侧座席与舞台；内部尺寸和席数为照片估配。','GymOpen','GymOpen'],
+ ['体育馆屋架',[-100,34,124],[-131,21.3,91],53,'单独查看网架上下弦、斜腹杆、吊板和高棚灯。','GymRoof','GymRoof'],
+ ['9—11号取餐窗',[-3.7,2.2,-5.4],[-3.7,2.72,-9.03],48,'近看9至11号窗口和同框的7、8号菜谱屏，保留取餐通道。','DiningDetail','DiningDetail'],
+ ['食堂梁下设备',[5,2,-3],[-1,3.85,-5],60,'向上查看梁下风口、绿色管箍与白色圆盘附件；附件功能和完整布局待现场核实。','DiningCeiling14','DiningCeiling14'],
+ ['看台底层窗格',[-150,2.2,-32],[-164,3.2,-36],48,'底层密窗格、砖饰面、立柱、栏杆与排水管参考运动场近照。','StandBase','StandBase'],
+ ['楼内梯踏面',[-19.386,3.351,45.7],[-19.386,.65,50.7],68,'黑色踏边、花格和六瓣平台参考11号实拍。照片所在楼角以及四角装饰是否相同尚未确定。','FrontStairDetail','FrontStairDetail']
 ];
 const layerNames={entry:'南门、校徽及题字',angles:'办公楼与图书馆',east:'乘云楼',festival:'内院送考牌和红旗',school:'主楼及内院',bridge:'玻璃廊桥和回廊',type:'主楼学期条幅',field:'体育馆与运动区',trees:'树木与灌木',other:'其他建筑与设施',land:'道路与铺地'};
-let renderer,scene,cam,orbit,light,loaded=false,lite=false,current=0,focus='',seq=0,pending=false;
+let renderer,scene,cam,orbit,light,loaded=false,lite=false,current=0,focus='',seq=0,pending=false,activeAsset='';
 const disabled=new Set,cache=new Map,urls=new Map;
 const status=$('note'),objects=[];
 const sr=document.body.dataset;
@@ -106,7 +112,12 @@ async function read(name){
   const root=new T.Group;
   for(const {l,list} of groups.values()){
    const m=list[0],b=new T.InstancedMesh(m.geometry,m.material,list.length);
-   list.forEach((o,i)=>b.setMatrixAt(i,o.matrixWorld));b.userData.l=l;root.add(b)
+   list.forEach((o,i)=>b.setMatrixAt(i,o.matrixWorld));b.userData.l=l;
+   if(m.material.transparent&&list.length>1){
+    m.geometry.computeBoundingSphere();
+    b.userData.glass=list.map((o,i)=>({matrix:o.matrixWorld.clone(),center:m.geometry.boundingSphere.center.clone().applyMatrix4(o.matrixWorld),order:i,depth:0}));
+   }
+   root.add(b)
   }
   if(name==='Campus'||name==='Block'){
    sr.festival=String(root.children.filter(o=>o.userData.l==='festival').reduce((n,o)=>n+o.count,0))
@@ -123,9 +134,24 @@ function vis(){
  sr.showFestival=String(objects.some(([n,root])=>root.visible&&root.children.some(o=>o.visible&&o.userData.l==='festival')));$('layers').style.opacity=$('layers').disabled?'.4':'1';
  render()
 }
+const glassPoint=new T.Vector3;
+function sortGlass(){
+ cam.updateMatrixWorld();const stamp=cam.matrixWorldInverse.elements.join(',');let count=0;
+ for(const [name,root]of objects){if(!root.visible)continue;
+  for(const batch of root.children){const glass=batch.userData.glass;if(!glass||!batch.visible)continue;count+=glass.length;
+   if(batch.userData.cameraStamp===stamp)continue;
+   for(const pane of glass)pane.depth=glassPoint.copy(pane.center).applyMatrix4(cam.matrixWorldInverse).z;
+   glass.sort((a,b)=>a.depth-b.depth||a.order-b.order);
+   glass.forEach((pane,i)=>batch.setMatrixAt(i,pane.matrix));batch.instanceMatrix.needsUpdate=true;batch.userData.cameraStamp=stamp;
+  }
+ }
+ sr.sortedGlass=count;
+}
 function render(){if(!loaded||lite||pending)return;pending=true;requestAnimationFrame(()=>{
  pending=false;if(lite)return;
- try{renderer.render(scene,cam);sr.view=current;sr.calls=renderer.info.render.calls;sr.frame=(+sr.frame||0)+1;
+ try{sortGlass();renderer.render(scene,cam);sr.view=current;sr.calls=renderer.info.render.calls;sr.frame=(+sr.frame||0)+1;
+ sr.ready=String(activeAsset===asset());sr.renderedAsset=activeAsset;sr.cameraEye=JSON.stringify(cam.position.toArray());sr.cameraTarget=JSON.stringify(orbit.target.toArray());sr.cameraFov=cam.fov;sr.cameraAspect=cam.aspect;
+ sr.captureSequence=seq;sr.captureModel=activeAsset;sr.captureCamera=JSON.stringify([...cam.position.toArray(),...orbit.target.toArray(),cam.fov,cam.aspect]);
  $('north').firstElementChild.style.transform='rotate('+orbit.getAzimuthalAngle()+'rad)'}catch(e){fallback(e)}
 })}
 function resize(){if(!renderer)return;renderer.setPixelRatio(Math.min(devicePixelRatio,1.45));renderer.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();render()}
@@ -143,12 +169,11 @@ function zoom(f){
  cam.position.sub(orbit.target).multiplyScalar(f).add(orbit.target);orbit.update();render()
 }
 function setupCamera(){
- const v=info(),inside=[5,9,10,11,38,39,49,55,56].includes(current);
+ const v=info(),inside=[5,9,10,11,38,39,49,55,56,59,71,72,73,74].includes(current);
  cam.position.fromArray(v[1]);orbit.target.fromArray(v[2]);cam.fov=v[3];cam.near=inside?.028:.1;cam.far=2600;
- if(cam.aspect<1.34&&!inside){
-  if([0,1,2,6,7,14,15,16,17,20,22,34,36,37,40,45,46,47,48,50,54,57,58,59,60,61,62,63,64,65,66].includes(current))cam.position.sub(orbit.target).multiplyScalar(1.34/cam.aspect).add(orbit.target);
-  else cam.fov=Math.min(106,2*Math.atan(Math.tan(cam.fov*Math.PI/360)*1.34/cam.aspect)*180/Math.PI)
- }
+ // Keep the same physical eye on narrow screens. Dolly-based fitting moved
+ // courtyard and low exterior cameras through walls or below the ground.
+ if(cam.aspect<1.34&&!inside)cam.fov=Math.min(106,2*Math.atan(Math.tan(cam.fov*Math.PI/360)*1.34/cam.aspect)*180/Math.PI);
  cam.updateProjectionMatrix();orbit.minDistance=.1;orbit.maxDistance=2200;orbit.update()
 }
 function fallback(e){
@@ -158,7 +183,8 @@ function fallback(e){
 async function jump(i){
  stopTour();panel();current=(i+views.length)%views.length;
  const token=++seq,v=info(),name=asset();
- scale=1;dx=dy=0;photo();$('photo').src='data:image/png;base64,'+pics[v[5]];
+ sr.ready='false';
+ scale=1;dx=dy=0;photo();$('photo').src='data:image/png;base64,'+(viewpics[current]||pics[v[5]]);sr.viewImage=viewpics[current]?'matched':'preset';
  $('photo').alt=v[0]+' · '+v[5];$('photos').hidden=!showImage();$('scene').hidden=lite;
  $('mode').textContent=lite?'三维漫游':'轻量图集';$('garden').textContent=lite?'屈原像':'逛内院';$('go').textContent=lite?'楼道图':'▶ 走一圈';
  $('num').textContent=String(current+1).padStart(2,'0')+' / '+views.length;$('where').textContent=v[0];status.textContent=v[4];
@@ -171,7 +197,7 @@ async function jump(i){
   if(!renderer)init();
   if(!loaded)status.textContent='正在载入离线三维模型，可先看图集。';
   await read(name);if(token!==seq)return;
-  loaded=true;$('photos').hidden=true;status.textContent=v[4];setupCamera();vis()
+  loaded=true;activeAsset=name;$('photos').hidden=true;status.textContent=v[4];setupCamera();vis()
  }catch(e){if(token===seq)fallback(e)}
 }
 let glance=null;
@@ -272,11 +298,32 @@ addEventListener('resize',resize);addEventListener('keydown',e=>{
  if(e.key==='0')jump(0);if(e.key==='ArrowRight')jump(current+1);if(e.key==='ArrowLeft')jump(current-1);if(e.code==='KeyH')document.body.classList.toggle('quiet')
 });
 function openView(){
- const links={'#frontwest':45,'#fronteast':46,'#rear':47,'#links':48,'#inside':49,'#aerial':50,'#plaza':51,'#officeplan':52,'#libraryplan':53,'#culture':54,'#artwall':55,'#passage':56,'#corner':57,'#seats':58,'#cywing':59,'#canteen':60,'#dormroof':61,'#courtwing':62,'#smallwing':63,'#dorms':64,'#glass':65,'#doors':66,'#stairs':67,'#rearstairs':68};
+ const links={'#frontwest':45,'#fronteast':46,'#rear':47,'#links':48,'#inside':49,'#aerial':50,'#plaza':51,'#officeplan':52,'#libraryplan':53,'#culture':54,'#artwall':55,'#passage':56,'#corner':57,'#seats':58,'#cywing':59,'#canteen':60,'#dormroof':61,'#courtwing':62,'#smallwing':63,'#dorms':64,'#glass':65,'#doors':66,'#stairs':67,'#rearstairs':68,'#gymopen':69,'#gymroof':70,'#windows':71,'#vents':72,'#standbase':73,'#stairphoto':74};
  if(location.hash in links){jump(links[location.hash]);return}
  lite=location.hash==='#photos'||(!renderer&&sr.fallback==='true');
  if(location.hash==='#walk'||location.hash==='#garden')startTour(location.hash==='#garden');else jump(location.hash==='#route'?6:location.hash==='#poet'?12:({'#north':15,'#annex':37,'#title':34,'#tablet':40,'#fold':41,'#soffit':42,'#westgate':43,'#match':44,'#main':8,'#gate':22,'#emblem':36,'#office':27,'#library':28,'#gym':29,'#east':30}[location.hash]??0));
 
 }
 addEventListener('hashchange',openView);openView();
+// Read-only state for reproducible, actual-camera screenshots of Sculta GLBs.
+Object.defineProperty(window,'__cameraCapture',{configurable:false,get:()=>Object.freeze({
+ version:1,count:views.length,index:current,title:info()[0],model:asset(),
+ ready:!!(renderer&&loaded&&!lite&&!pending&&+sr.captureSequence===seq&&sr.captureModel===asset()
+  &&sr.captureCamera===JSON.stringify([...cam.position.toArray(),...orbit.target.toArray(),cam.fov,cam.aspect])
+  &&objects.some(([n,r])=>n===asset()&&r.visible)),
+ fallback:lite,frame:+sr.frame||0,calls:+sr.calls||0,selected:+sr.selected,
+ rendered:sr.view===undefined?null:+sr.view,sequence:seq,renderSequence:+sr.captureSequence,
+ renderModel:sr.captureModel,statistics:{...sr},
+ eye:cam?cam.position.toArray():null,target:orbit?orbit.target.toArray():null,
+ quaternion:cam?cam.quaternion.toArray():null,up:cam?cam.up.toArray():null,
+ fov:cam?.fov,aspect:cam?.aspect,near:cam?.near,far:cam?.far,
+ presetEye:info()[1].slice(),presetTarget:info()[2].slice(),presetFov:info()[3],
+ sourceInfo:async()=>{
+  const b=await attach(asset()).blob.arrayBuffer(),u=new Uint8Array(b),d=new DataView(b);
+  if(d.getUint32(0,true)!==0x46546c67)throw Error('Source is not GLB');
+  const j=JSON.parse(new TextDecoder().decode(u.slice(20,20+d.getUint32(12,true))));
+  const sha=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('');
+  return {sha256:sha,bytes:b.byteLength,generator:j.asset?.generator,asset:j.asset};
+ }
+})});
 
