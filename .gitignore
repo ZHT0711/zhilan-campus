@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+*.log
+*.tmp
+.rebuild-check/
+.rebuild-check.html

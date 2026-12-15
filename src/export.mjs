@@ -11,6 +11,6 @@ for(let i=0;i<src.length;i+=2450){
 process.stdout.write(obs.text.split('\n')[0]+'\n'+chunks.join('\n')+'\n');
 if(mode==='full')for(const {severity,code,part,message} of s.lint({includeRawBox:false}).findings)process.stdout.write('lint['+severity.toUpperCase()+'|'+code+']: '+part+': '+message+'\n');
 if(file!=='Prototypes'){
- if(mode==='full')writeFileSync(file+'.glb',s.exportSceneBytes('glb'));
- writeFileSync(preview+'.png',s.exportScenePngBytes(+size,view));
+ if(mode==='full'||mode==='model')writeFileSync(file+'.glb',s.exportSceneBytes('glb'));
+ if(mode==='full'||mode==='fast')writeFileSync(preview+'.png',s.exportScenePngBytes(+size,view));
 }
