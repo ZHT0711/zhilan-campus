@@ -62,7 +62,7 @@ const views=[
  ['长廊展墙',[-9.28,1.57,56.44],[-9.28,1.59,53.63],68,'一横三竖，保留可见墨迹。小字受原图分辨率限制。','Gallery'],
  ['长廊通道',[-5.54,1.59,55.26],[-5.54,1.6,45.2],75,'看向内院。梁架、方灯与右侧通道按照片估配。','Gallery'],
  ['体育馆包角',[-88.9,13,43.7],[-106,17,62.18],47,'从东北侧看连续圆角幕墙、斜边和挑檐下的三角桁架。','Gym'],
- ['看台座席',[-148.8,9.8,-25],[-166,5.6,-36],43,'分座、台阶和护栏按看台跨度估排，数量未实测。','Stand'],
+ ['看台座席',[-148.8,9.8,-25],[-166,5.6,-36],43,'蓝黄浅绿两翼座席、中央主席台及分段钢架棚参考开学典礼和军训照片；跨度、座数为估配。','Stand'],
  ['乘云楼北翼',[92.6,5.2,99.5],[105,10,75],56,'从院内看成对窗列、侧窗与空调支架。','Chengyun'],
  ['餐英厅门廊',[-5,2.21,-58],[7.31,5.44,-58],58,'看向金字、挑台腰线和门廊下的灯具、洗手台与门扇。','Dining'],
  ['阳台楼屋面',[86,42,8],[96,19,-14.9],49,'按正射影像分组布置屋面设备，保留中部空隙。','Dorm'],
@@ -70,7 +70,9 @@ const views=[
  ['北侧配楼',[12,25,-67],[29,6,-92],49,'从西南侧查看配楼的窗沿和屋面。体量及细部均有估配。','Auxiliary'],
  ['东区楼距',[101,210,-35.95],[101,0,-36],48,'上北下南。按正射屋面重新估配三栋阳台楼、北院和东侧小楼。','Plan'],
  ['体育馆南面',[-180,20,147],[-126,13,108],46,'四面玻璃分格，南侧和西侧的尺寸与颜色为估配。','Gym'],
- ['餐厅侧门',[-32,4.8,9],[-12.9,3.4,-1.72],59,'南侧四组双扇门。两侧与后门数量、间距按开间估配。','Dining','Dining']
+ ['餐厅侧门',[-32,4.8,9],[-12.9,3.4,-1.72],59,'南侧四组双扇门。两侧与后门数量、间距按开间估配。','Dining','Dining'],
+ ['四角楼内梯',[0,108,23.51],[0,0,23.5],48,'上北下南。前左、前右、后左、后右各一处内部上行梯；本图剖去墙顶，保留一至二层楼梯与楼板。位置、尺寸及首跑朝向为估配。','FourStairs','FourStairs'],
+ ['后部楼内梯',[-21.55,1.78,-4.3],[-21.55,2.1,-9.0],77,'西北角双跑内梯近看，可旋转查看另一处。四角分布依据现场说明，后两梯通向六层，前两梯通向七层；具体方向待更多图证。','RearStairs','RearStairs']
 ];
 const layerNames={entry:'南门、校徽及题字',angles:'办公楼与图书馆',east:'乘云楼',festival:'内院送考牌和红旗',school:'主楼及内院',bridge:'玻璃廊桥和回廊',type:'主楼学期条幅',field:'体育馆与运动区',trees:'树木与灌木',other:'其他建筑与设施',land:'道路与铺地'};
 let renderer,scene,cam,orbit,light,loaded=false,lite=false,current=0,focus='',seq=0,pending=false;
@@ -270,7 +272,7 @@ addEventListener('resize',resize);addEventListener('keydown',e=>{
  if(e.key==='0')jump(0);if(e.key==='ArrowRight')jump(current+1);if(e.key==='ArrowLeft')jump(current-1);if(e.code==='KeyH')document.body.classList.toggle('quiet')
 });
 function openView(){
- const links={'#frontwest':45,'#fronteast':46,'#rear':47,'#links':48,'#inside':49,'#aerial':50,'#plaza':51,'#officeplan':52,'#libraryplan':53,'#culture':54,'#artwall':55,'#passage':56,'#corner':57,'#seats':58,'#cywing':59,'#canteen':60,'#dormroof':61,'#courtwing':62,'#smallwing':63,'#dorms':64,'#glass':65,'#doors':66};
+ const links={'#frontwest':45,'#fronteast':46,'#rear':47,'#links':48,'#inside':49,'#aerial':50,'#plaza':51,'#officeplan':52,'#libraryplan':53,'#culture':54,'#artwall':55,'#passage':56,'#corner':57,'#seats':58,'#cywing':59,'#canteen':60,'#dormroof':61,'#courtwing':62,'#smallwing':63,'#dorms':64,'#glass':65,'#doors':66,'#stairs':67,'#rearstairs':68};
  if(location.hash in links){jump(links[location.hash]);return}
  lite=location.hash==='#photos'||(!renderer&&sr.fallback==='true');
  if(location.hash==='#walk'||location.hash==='#garden')startTour(location.hash==='#garden');else jump(location.hash==='#route'?6:location.hash==='#poet'?12:({'#north':15,'#annex':37,'#title':34,'#tablet':40,'#fold':41,'#soffit':42,'#westgate':43,'#match':44,'#main':8,'#gate':22,'#emblem':36,'#office':27,'#library':28,'#gym':29,'#east':30}[location.hash]??0));
