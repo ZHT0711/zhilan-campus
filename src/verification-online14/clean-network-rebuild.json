@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "tested_git_tree": "9b207a43505dbe0825d102bfb5c8ea0c631131cc",
+  "exported_files_unchanged": 561,
+  "clean_locked_npm_ci": true,
+  "network_outputs_byte_exact": true,
+  "public_scan": {
+    "passed": true,
+    "text_files": 324,
+    "glb_metadata": 54,
+    "png_files": 150,
+    "png_readable_chunks": 0,
+    "embedded_resources": 293,
+    "compressed_resources": 21,
+    "scope": "Public tree text plus readable PNG/GLB, decoded gzip GLBs and inline HTML resources",
+    "limitations": "Pattern-based inspection; not a guarantee against unknown encodings or sensitive information visible in pixels"
+  },
+  "scope": "Git-exported snapshot, before adding this record and shader proof; app sources, lock, original inputs and all online output bytes stayed unchanged",
+  "npm_install_note": "Npm emitted an unapproved esbuild postinstall warning; no script approval or policy bypass was performed; the locked optional native executable supported the successful rebuild"
+}

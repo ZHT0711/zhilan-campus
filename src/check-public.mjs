@@ -6,7 +6,7 @@ import {createHash} from 'node:crypto';
 import {gunzipSync,inflateSync} from 'node:zlib';
 const root=dirname(dirname(fileURLToPath(import.meta.url)));
 const privatePattern=/(\u0073kowosy|(?<![A-Za-z0-9])[A-Z]:[\\/]|file:\/\/\/|\/(?:Users|home)\/[^\s/]+\/|github\u005fpat_|gh[pousr]_[A-Za-z0-9]{30}|BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY|\u0041gentMemory|\u0041gent\u8bb0\u5fc6\u5e93|Cookie\s*[:=]|Bearer\s+[A-Za-z0-9._-]{20})/i;
-const seen=new Set,stats={text_files:0,glb_metadata:0,png_files:0,png_readable_chunks:0,embedded_resources:0};
+const seen=new Set,stats={text_files:0,glb_metadata:0,png_files:0,png_readable_chunks:0,embedded_resources:0,compressed_resources:0};
 const hash=b=>createHash('sha256').update(b).digest('hex');
 function inspectText(text,label){if(privatePattern.test(text))throw Error('Private content detected in '+label);}
 function glb(bytes,label){
@@ -73,14 +73,17 @@ function walk(dir){for(const entry of readdirSync(dir,{withFileTypes:true})){
  if(entry.isSymbolicLink())throw Error('Public tree contains a link: '+label);
  if(entry.isDirectory()){walk(path);continue;}
  const bytes=readFileSync(path);
- if(/\.(?:png|glb)$/i.test(entry.name))binary(bytes,label);
+ if(/\.glb\.gz$/i.test(entry.name)){
+  binary(gunzipSync(bytes,{maxOutputLength:268435456}),label+' decoded');stats.compressed_resources++;
+ }
+ else if(/\.(?:png|glb)$/i.test(entry.name))binary(bytes,label);
  else if(/\.(?:py|js|mjs|cjs|html|md|json|sculta|txt|yml|yaml)$/.test(entry.name)||['.gitignore','.gitattributes','.nojekyll'].includes(entry.name)){
   const text=bytes.toString('utf8');inspectText(text,label);stats.text_files++;
   if(entry.name.endsWith('.html'))html(text,label);
  }
 }}
 walk(root);
-const result={passed:true,...stats,scope:'Public tree text plus readable PNG/GLB and decoded inline HTML resources',
+const result={passed:true,...stats,scope:'Public tree text plus readable PNG/GLB, decoded gzip GLBs and inline HTML resources',
  limitations:'Pattern-based inspection; not a guarantee against unknown encodings or sensitive information visible in pixels'};
 mkdirSync(join(root,'.rebuild-check'),{recursive:true});
 writeFileSync(join(root,'.rebuild-check/public.json'),JSON.stringify(result,null,2)+'\n');

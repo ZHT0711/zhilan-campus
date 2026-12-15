@@ -109,3 +109,28 @@ V13 精确基线提交为 `0fb21b86fad1c1de88b50fba42a735c372084264`，HTML SHA2
 `check:maintenance -- --full` 在 .rebuild-check/routes-v14、routes-v12、routes-v13 内重跑，不改写历史源。手工单跑 route_test.py 会更新其目录 routes.json；可用 `node src/prepare-routes.mjs v13 --output .rebuild-check/routes-v13` 后运行该目录的脚本并设置 SCULTA_CLI，保留历史字节。
 
 原版34机位页面保留于 history/ChangdeZhilanSchoolViewer.html，SHA256 为 243aaaf9e53184f46b6bf28292e2ca4d07ff07aba38a32adb662816165baf706；与 V13 的69机位维护基线分开。
+
+## 轻量网络入口与独立证据范围
+
+`site.html` 为推荐网络入口，原 `index.html` 保留约 58.7 MB 离线单文件及其已验证字节。原入口部署虽成功且14项公开文件字节一致，但线上浏览器导航超过50秒，不能称线上交互通过。轻量入口不以放宽超时掩盖问题。
+
+```sh
+npm ci
+npm run build:online
+npm run check:online
+npm run check:public
+```
+
+`src/build-online.cjs` 从原 viewer/template、views、model-map、preview-map、camera-map 和 routes 生成21,349字节HTML、外部 `web-assets/viewer.js` 与21个按需gzip模型。依赖版本不变。原 `src/viewer.js`、GLB、相机数组、透明排序及截图均不修改；异步模型缓存保留原加载契约，无WebGL图集不下载模型，下载链接仍指向原GLB。写出前验证路径边界与已有祖先，不允许链接或同前缀兄弟目录逃逸。
+
+`web-assets/manifest.json` 包含入口、bundle、原离线HTML/core viewer、每个压缩模型与对应原GLB、75张原机位PNG的SHA。`check:online` 重建所有输出并逐字节比较；gzip解压也必须与原模型逐字节一致。`check:public` 增加gzip解压后GLB元数据检查，不能只检查压缩字节。
+
+75张图集PNG来自原已验证机位采集，不是网络bundle新采集的像素；核心相机与渲染逻辑未改不代表跨GPU像素一致。最终bundle本地完整回归通过：75三维、三类75图集的225次SHA、89次窄屏检查、下载、漫游、图层、锚点与历史入口均通过。耗时记录见local-browser，不作公网加载承诺。导航50秒、ready26秒及相机精度标准不放宽。实体手机、其他浏览器与公网冷启动须单独验证。
+
+网络变体等待新模型时显示对应图片，不把旧场景配上新标题；GLTF解析失败会清理失败缓存以允许重试；异步sourceInfo固定请求时的模型名。图片加载失败降级为明确标记的 `preset-fallback`，不计为当前机位证据；预设也失败则标记 `unavailable` 并保留GLB下载。生成器对全部输入同样验证路径与祖先链接，不能先读越界文件再比SHA。独立受控故障/路径/压缩元数据测试通过，不等同于穷举所有并发与未知编码风险。
+
+网络bundle使用同版esbuild将模板字面量编码为转义字符串，保持GLSL字符串值并通过全树Git行尾空白检查，不排除生成文件。独立对照141个Three ShaderChunk，字符串值逐字节相同；这不等于跨GPU像素验收。
+
+新增公开证据位于 `src/verification-online14`：local-browser、security、source-integrity分开记录范围，不复制私人原始浏览器/路径夹具输出。
+
+`src/verification14/tested-core.json` 等原519文件验证属于提交 `39683fb`；新增轻量入口以及改过的package.json、README、维护说明和扫描器不继承原快照哈希验收。新增入口的生成/回归/公开资源检查独立留证，部署仍沿用公开仓库legacy/main/根目录与 `.nojekyll`，不另建Pages工作流。

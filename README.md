@@ -4,9 +4,9 @@
 
 第十四版本地产物为 **63 份 Sculta 场景、51 个 GLB、48 张 Sculta 预设 PNG、75 张真实网页机位截图**。原 69 个机位编号 0–68 保留，追加 69–74：体育馆开顶、体育馆屋架、9—11号取餐窗、食堂梁下设备、看台底层窗格、楼内梯踏面。
 
-拖动旋转、滚轮缩放，按 H 收起控件，按 0 返回全景。index.html 为离线入口，三维不可用时切换图集。图集优先按实际机位索引匹配截图；75 张真实 WebGL 画布 PNG 为 1180×1180，存放于 `src/view-previews`，清洗后的映射在 `src/camera-map.json`。它们不是现场照片，与 48 张 Sculta 预设图分开计数。
+拖动旋转、滚轮缩放，按 H 收起控件，按 0 返回全景。推荐网络入口 `site.html`：HTML 为 21,349 字节，模型和图片按需加载；原 `index.html` 保留为约 58.7 MB 的离线单文件入口。三维不可用时切换图集。图集优先按实际机位索引匹配截图；75 张真实 WebGL 画布 PNG 为 1180×1180，存放于 `src/view-previews`，清洗后的映射在 `src/camera-map.json`。它们不是现场照片，与 48 张 Sculta 预设图分开计数。
 
-[打开漫游](https://zht0711.github.io/zhilan-campus/) · [维护与复建](MAINTENANCE.md) · [资料与校准](SOURCES.md) · [整校模型](models/Campus.glb) · [独立 Block 场景](src/Block.sculta) · [模型与源码索引](src/model-map.json) · [组白名单](src/source-groups.json) · [Sculta 预设映射](src/preview-map.json) · [真实机位截图映射](src/camera-map.json)
+[打开网络漫游](https://zht0711.github.io/zhilan-campus/site.html) · [离线单文件](index.html) · [维护与复建](MAINTENANCE.md) · [资料与校准](SOURCES.md) · [整校模型](models/Campus.glb) · [独立 Block 场景](src/Block.sculta) · [模型与源码索引](src/model-map.json) · [组白名单](src/source-groups.json) · [Sculta 预设映射](src/preview-map.json) · [真实机位截图映射](src/camera-map.json)
 
 当前 Campus 为 **71621 实体、5418 组原型**，Sculta 严格闭合 WT=ok、NM=0、B=0。V14 路线为 **500 段环线、1680 净空、7374 落地、10413 总查询、0 失败**。四角梯专项精查 0 相交；Campus 常规检查仍有 413 条相交提示且配对未穷举，不能宣称整校零碰撞。字体/题字、一比一和宿舍楼位未实测；食堂门组仍是估配。
 
@@ -15,6 +15,8 @@
 ```sh
 npm ci
 npm run build
+npm run build:online
+npm run check:online
 npm run check:maintenance -- --full
 ```
 
@@ -22,6 +24,8 @@ npm run check:maintenance -- --full
 
 **最新本地 full14 已退出 0**：51 模型、48 预设逐字节通过，75 截图关联/内嵌图/源模型/bootstrap 核验及 V12/V13/V14 路线重跑全部通过。最终网页回归也退出 0：桌面三维 75/75，桌面/模拟触屏/无 WebGL 图集各 75/75 matched；89 次窄屏相机检查最大误差约 1.4472e-9，改宽 eye 位移 0。实体手机及其他浏览器未测。
 
-当前文本采用 **LF canonical**：67 个当前文本规范为 LF，51 个 source hashes 已更新，历史文本保留原始字节；index 完全不变。LF 修正后的 **Git 快照干净复验已通过**，见 src/verification14；发布采用现有公开仓库与 Pages 配置。已有 Pages legacy/main/根目录 built 状态不能证明新 V14 已上线。
+当前文本采用 **LF canonical**：67 个当前文本规范为 LF，51 个 source hashes 已更新，历史文本保留原始字节；index 完全不变。LF 修正后的 **Git 快照干净复验已通过**，见 src/verification14；该证据对应 `39683fb` 的原离线入口，不自动覆盖后加的轻量入口、npm 命令、说明及压缩资源扫描。第十四版原入口已部署，14 项公开文件曾匿名 HTTP 200 且字节一致，但其大单文件线上浏览器导航超过 50 秒，未通过线上交互验收。
 
-公开候选包不含原照、本机私人路径、凭据、浏览器数据或记忆资料。完整候选树与嵌入资源已扫描，且通过7项正/负例测试；
+轻量入口仅改变模型/图片 I/O，不改变原 `src/viewer.js`、相机、几何与透明排序。21 个 gzip 模型解压后与原 GLB 逐字节相同，映射见 `web-assets/manifest.json`；图集沿用原已验证的实际机位 PNG，并非重新采集网络 bundle 像素。最终bundle本地完整回归通过：75三维、225次图集SHA、89次窄屏检查通过。证据与实际耗时见 [轻量入口本地验收](src/verification-online14/local-browser.json)、[独立安全检查](src/verification-online14/security.json)、[原源保护](src/verification-online14/source-integrity.json)。这是本机临时服务器结果，不是公网加载承诺。线上交互须另验，不能用部署成功或 HTTP 200 替代。
+
+公开包不包含原照、本机私人路径、凭据、浏览器数据或记忆资料。原完整候选树与嵌入资源扫描通过7项正/负例测试；当前扫描还解压检查新增 gzip GLB 的可读元数据。模式扫描不保证发现未知编码或画面中的全部敏感内容。

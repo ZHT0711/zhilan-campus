@@ -1,0 +1,30 @@
+{
+  "version": 14,
+  "passed": true,
+  "scope": "Actual final generator and transformed I/O, Windows junction and synthetic controlled fixtures; not a browser/pixel test",
+  "groups": {
+    "assets-result.json": {
+      "passed": true,
+      "tests": 0,
+      "failed": 0
+    },
+    "paths-result.json": {
+      "passed": true,
+      "tests": 12,
+      "failed": 0
+    },
+    "runtime-result.json": {
+      "passed": true,
+      "tests": 25,
+      "failed": 0
+    },
+    "public-gzip-result.json": {
+      "passed": true,
+      "tests": 4,
+      "failed": 0
+    }
+  },
+  "builder_sha256": "8ba9082dcb5a64dbea1695b378dc954a6ea20cf050e804aca2a450cf8316f8f1",
+  "checker_sha256": "4b1ccff03c678d581c2b52597b2bb653fea54d89fa6c5b9d1a5015e18b2de14f",
+  "limitations": "Fixture assertions do not prove arbitrary inputs safe, all concurrency eliminated, or sensitive pixels absent"
+}

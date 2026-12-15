@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "shader_chunks": 141,
+  "byte_exact_string_values": true,
+  "scope": "Same locked Three.js chunks compiled with default versus escaped template literals; no pixel/GPU equivalence claimed"
+}

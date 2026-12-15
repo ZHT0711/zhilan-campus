@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "baseline_commit": "39683fb71aa87445c597edcd4c567cd824a44fd7",
+  "baseline_core_files": 519,
+  "baseline_core_unchanged": 517,
+  "intentionally_changed_core": [
+    "package.json",
+    "src/check-public.mjs"
+  ],
+  "also_changed_outside_baseline_core": [
+    "README.md",
+    "MAINTENANCE.md"
+  ],
+  "offline_html_sha256": "6a14cb7e5e59062d147bf7e5f53639ddd5a64287dd7cb1f22d29fd34cc5d2259",
+  "core_viewer_sha256": "8115c037fbdc89c0d05d5826db7b7e54493d19fad495f2cadc8cb270e6374163",
+  "geometry_and_original_camera_pngs": "Unchanged; manifest/source-model checks and original reference hashes remain separate from new online proof"
+}
