@@ -24,6 +24,8 @@ const json=name=>JSON.parse(fs.readFileSync(inputPath('src/'+name),'utf8'));
 const views=json('views.json').views,models=json('model-map.json').models,previews=json('preview-map.json'),camera=json('camera-map.json');
 if(!camera.complete||camera.view_count!==views.length||camera.captures.length!==views.length)throw Error('Incomplete actual-camera mapping');
 const outputs=new Map,assetPaths={},picPaths={},viewPaths={},modelProof=[],pngProof=[];
+const legacy=require(inputPath('src/build-history-online.cjs'))({inputPath,hash});
+for(const [name,bytes]of legacy.outputs)outputs.set(name,bytes);
 for(const name of [...new Set(views.map(v=>v[6]||'Campus'))]){
  if(!/^[A-Za-z][A-Za-z0-9]*$/.test(name))throw Error('Unsafe model name');
  const row=models.find(m=>m.model==='models/'+name+'.glb');if(!row)throw Error('Missing Sculta model: '+name);
@@ -101,6 +103,9 @@ html=html.replace('const assets=__assets__,pics=__pics__,viewpics=__viewpics__,r
  .replace('src="data:image/png;base64,__crest__"','src="src/previews/Emblem.png"')
  .replace('src="data:image/png;base64,__cover__"','src="src/previews/Block.png"')
  .replace('离线页面内置 Sculta 导出的模型与图集。','网络入口按需加载 Sculta 模型与图集；离线单文件保留于 index.html。');
+const historyHref='href="history/ChangdeZhilanSchoolViewer.html"';
+if(html.split(historyHref).length!==2)throw Error('Historical link contract changed');
+html=html.replace(historyHref,'href="history/site.html"');
 if(/__(?:assets|pics|viewpics|routes|js|crest|cover)__/.test(html))throw Error('Unresolved network-entry placeholder');
 html=html.replace(/\r\n/g,'\n').split('\n').map(s=>s.replace(/[ \t]+$/,'')).join('\n');
 outputs.set('site.html',Buffer.from(html));
@@ -111,6 +116,7 @@ const manifest={version:14,entry:'site.html',view_count:views.length,model_count
  source_models:'unchanged Sculta GLBs; gzip payloads verified byte-for-byte',
  source_cameras:'unchanged core views initializer; only asset/image I/O differs',
  png_origin:'original verified actual-camera PNGs, not newly captured network-entry pixels',models:modelProof,pngs:pngProof};
+manifest.historical_companion={entry:legacy.manifest.entry,manifest:'history/web-assets/manifest.json',view_count:34,archive_sha256:legacy.manifest.archive_sha256};
 outputs.set('web-assets/manifest.json',Buffer.from(JSON.stringify(manifest,null,2)+'\n'));
 if(process.argv.includes('--check')){
  for(const [name,bytes]of outputs)if(!fs.readFileSync(destination(name)).equals(bytes))throw Error('Network entry does not rebuild byte-for-byte: '+name);

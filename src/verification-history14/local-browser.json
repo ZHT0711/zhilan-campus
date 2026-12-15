@@ -1,0 +1,151 @@
+{
+  "version": 14,
+  "passed": true,
+  "date": "2026-12-15T23:41:51.058727",
+  "reference_report": "webtest-online-20261215-234104.json",
+  "scope": "Actual final lightweight current entry and archived companion on temporary loopback HTTP; not public Pages",
+  "browser": "159.0.8154.59",
+  "limits": {
+    "navigation_s": 50,
+    "ready_s": 26,
+    "camera_error": 1e-07,
+    "entry_wait_s": 300,
+    "scenario_s": 300
+  },
+  "desktop_3d_views": 75,
+  "entry_wait_scope": "Local file-stability wait before starting the browser, not measured navigation or model readiness; unused for remote --url",
+  "matched_gallery_views_per_scenario": {
+    "desktop": 75,
+    "touch": 75,
+    "fallback": 75
+  },
+  "gallery_sha_checks": 225,
+  "narrow_camera_checks": 89,
+  "max_camera_eye_error": 1.4471481790678808e-09,
+  "max_camera_target_error": 2.0175535360778957e-14,
+  "download_byte_exact": true,
+  "fallback_download_byte_exact": true,
+  "history_checks": {
+    "load_limit_s": 26,
+    "ready_limit_s": 26,
+    "expected_path": "history/site.html",
+    "load_passed": true,
+    "load_s": 0.31022099999245256,
+    "ready_passed": true,
+    "ready_s": 2.570636899996316,
+    "dock_count": 34,
+    "capture": {
+      "ready": true,
+      "index": 0,
+      "view_count": 34,
+      "frame": 1,
+      "calls": 1457,
+      "eye": [
+        -122.9618181818182,
+        305.11545454545455,
+        398.68000000000006
+      ],
+      "target": [
+        -30,
+        4,
+        43
+      ],
+      "fov": 43,
+      "title": "本部全景",
+      "model": 0
+    }
+  },
+  "cold_start": [
+    {
+      "scenario": "desktop",
+      "navigation_limit_s": 50,
+      "ready_limit_s": 26,
+      "navigation_s": 0.7933108999859542,
+      "html_bytes": 21328,
+      "ready_s": 2.0601672000193503,
+      "total_s": 2.9092855000053532,
+      "navigation_browser": {
+        "domContentLoaded_ms": 783.2999999821186,
+        "responseEnd_ms": 119,
+        "transferSize": 21628,
+        "encodedBodySize": 21328,
+        "decodedBodySize": 21328
+      }
+    },
+    {
+      "scenario": "touch",
+      "navigation_limit_s": 50,
+      "ready_limit_s": 26,
+      "navigation_s": 0.7872448000125587,
+      "html_bytes": 21328,
+      "ready_s": 2.345015200000489,
+      "total_s": 3.178284800000256,
+      "navigation_browser": {
+        "domContentLoaded_ms": 780,
+        "responseEnd_ms": 4.5,
+        "transferSize": 21628,
+        "encodedBodySize": 21328,
+        "decodedBodySize": 21328
+      }
+    },
+    {
+      "scenario": "fallback",
+      "navigation_limit_s": 50,
+      "ready_limit_s": 26,
+      "navigation_s": 0.14471159997629002,
+      "html_bytes": 21328,
+      "ready_s": 0.0232759999926202,
+      "total_s": 0.2153478999971412,
+      "navigation_browser": {
+        "domContentLoaded_ms": 136.7000000178814,
+        "responseEnd_ms": 4.700000017881393,
+        "transferSize": 21628,
+        "encodedBodySize": 21328,
+        "decodedBodySize": 21328
+      }
+    }
+  ],
+  "scenario_seconds": {
+    "desktop": 21.504791799990926,
+    "touch": 13.04209809997701,
+    "fallback": 4.818637899996247
+  },
+  "protected_files_unchanged": 553,
+  "artifact_sha256": {
+    "site.html": "d244e92638f62242f0af0aa0a398ab5598f9a32c64e92a5d2a45af812bac6ff5",
+    "web-assets/Annex.glb.gz": "1a41d1bb29bf84567659836ea3b38d47341929c80830f303f6757447e5ea615a",
+    "web-assets/Block.glb.gz": "87d1adbfda5d62597d8bd1a85ef7a1357cdc428dcfce952a6595b7c8b61a654a",
+    "web-assets/Campus.glb.gz": "2416c38397778856c6df955dd07d804eb667d368054894b5ebfe0057460d8518",
+    "web-assets/Circuit.glb.gz": "710984faf04a0dac44e1f33c9dd8f03e61b3fe061a8d0a5a033fce3d60dec329",
+    "web-assets/Dining.glb.gz": "165f729eb7515c980cfc622076d8cefbfb3e5d13d289a4744ddd9d90297eab19",
+    "web-assets/DiningCeiling14.glb.gz": "8470a04e146a492c02a4066c91f80f3f9d80042be088493d58185bfa198d5e97",
+    "web-assets/DiningDetail.glb.gz": "60569f555f5cb4bda05ba610c3f6110cda95772b5583ec74ebc6b7cff88d293b",
+    "web-assets/DiningOpen.glb.gz": "f860d6e369eb4ae1cb5362e54774b1816682037f1412064e4693015bca9a825b",
+    "web-assets/FourStairs.glb.gz": "f26a24ec36c21536153cb7e3acdbfc3743b210e5753a79e012d961f217efea41",
+    "web-assets/FrontStairDetail.glb.gz": "30271e9825d38ece5da45eb73df03ccd7ccb645bc55991168b798a200c548c40",
+    "web-assets/Gallery.glb.gz": "9fbf75c1b22542e577c51e0f35cd309e895132934b3fc91e49cf170878d29435",
+    "web-assets/Gate.glb.gz": "555d37186404053424a7b02ab181c7f79e4a164e986efa9ba1407ed9e9676860",
+    "web-assets/GymOpen.glb.gz": "290f077c6cde0ee3e699df2f3ca67870461d574120e52c5c4fa698bc68b24170",
+    "web-assets/GymRoof.glb.gz": "003452246cde3e4c9dcdb6d93b7afb3092174b9030e8320ea24ac2072244f2cc",
+    "web-assets/manifest.json": "bc17d87b7c08e3f3c1541afe8486b65811803be4bddb0faf28aeb74217f4c84a",
+    "web-assets/North.glb.gz": "55c210c447dae062b3c446965cbf968e22b417858c109e62a50bebc74f19d99a",
+    "web-assets/RearStairs.glb.gz": "aef5c0e162b1becc4c5c713de15cdc7672b61ceb43420e3a020944db2a9f16b9",
+    "web-assets/Route.glb.gz": "e77b05b7e688c80196e8af89a9ab2692e053daf5de2f4d929c61d57f300a178c",
+    "web-assets/ShopOpen.glb.gz": "9902e6844a2396fdd70b671fa5f1268032b32c67ce8765e7988c8fdec7449210",
+    "web-assets/StandBase.glb.gz": "8b292e1cd0fa6a6f7135be287898382a0295af26dda6df19c778f320d40e5f5d",
+    "web-assets/StudyOpen.glb.gz": "7e941c139781c7050e29d25eb445f012b6dc033f171b7ec7406c86e4c82dd14e",
+    "web-assets/Tablet.glb.gz": "24ff1cbb48eff10c72237ef32d03f5150dbfe93d99ffd4e18d4e1de83fdee4a8",
+    "web-assets/viewer.js": "44bed59d717571883e88cce23cec2db3f38d2cc13072b724ea61bdf57dabf803"
+  },
+  "historical_artifact_sha256": {
+    "history/ChangdeZhilanSchoolViewer.html": "243aaaf9e53184f46b6bf28292e2ca4d07ff07aba38a32adb662816165baf706",
+    "history/site.html": "6096171da259da9448f82a19275615c04371b0636b0cfd9ce8931a8f40925995",
+    "src/build-history-online.cjs": "dd7452abbfaf977584db197a9ed9cb6ae9467a584ca9848993ca61eb8948da09",
+    "history/web-assets/viewer.js": "6db7ea99bec803bd2e78b673cec63b73f02e3170e8173a20b3eedd5405551215",
+    "history/web-assets/manifest.json": "9612df4ed67794d8d3e8806dda0b4e81ac9031c967a0092ebe4eb91f31776b1d",
+    "history/web-assets/LegacyCampus.glb.gz": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342",
+    "history/web-assets/LegacyStudy.glb.gz": "7526dc4815cd0a2c11a3eaff04107a1c38be150a1ba5236d8b021874fa07d2ff",
+    "history/web-assets/LegacyBanners.glb.gz": "2ce8c9dcd6306ea3e848ca2c163075fded2898c8df194913ebb3b12c246b867e"
+  },
+  "limitations": "Headless Chrome and emulated touch only; no physical phones, latency promise, cross-GPU pixel equivalence or measured school dimensions"
+}

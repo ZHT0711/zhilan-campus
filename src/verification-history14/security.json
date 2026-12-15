@@ -1,0 +1,27 @@
+{
+  "version": 14,
+  "passed": true,
+  "date": "2026-12-15T15:40:46.676Z",
+  "scope": "Actual final historical helper, main generator, archived runtime and public scanner under controlled fixtures",
+  "summary": {
+    "checks": 59,
+    "passed": 59,
+    "failed": 0
+  },
+  "code_sha256": {
+    "helper": "dd7452abbfaf977584db197a9ed9cb6ae9467a584ca9848993ca61eb8948da09",
+    "builder": "31b35df20060cf69544f272fe1b887eb266cb660abb266ae47c3d4e3fb5d28a6",
+    "scanner": "4b1ccff03c678d581c2b52597b2bb653fea54d89fa6c5b9d1a5015e18b2de14f"
+  },
+  "verified_boundaries": [
+    "Archive, 34 camera values, decoded GLBs and ordered gzip chunks retain original bytes",
+    "Only model I/O, read-only capture hook and historical labels/links change",
+    "Document data is parsed lexically, never evaluated by the build helper",
+    "Source helper and output paths reject actual Windows junctions, links and boundary escapes before use",
+    "Runtime rejects failed/missing/reordered/corrupt responses and valid substitute GLBs before creating model URLs",
+    "All 24 complete current/historical gzip resources pass decoded GLB metadata scanning"
+  ],
+  "findings": [],
+  "fixture_private_details": "Omitted; no original fixture paths or exception payloads published",
+  "limitations": "Controlled assertions do not prove arbitrary inputs safe, all filesystem races eliminated, sensitive pixels absent or browser/network performance"
+}

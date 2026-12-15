@@ -121,7 +121,7 @@ npm run check:online
 npm run check:public
 ```
 
-`src/build-online.cjs` 从原 viewer/template、views、model-map、preview-map、camera-map 和 routes 生成21,349字节HTML、外部 `web-assets/viewer.js` 与21个按需gzip模型。依赖版本不变。原 `src/viewer.js`、GLB、相机数组、透明排序及截图均不修改；异步模型缓存保留原加载契约，无WebGL图集不下载模型，下载链接仍指向原GLB。写出前验证路径边界与已有祖先，不允许链接或同前缀兄弟目录逃逸。
+`src/build-online.cjs` 从原 viewer/template、views、model-map、preview-map、camera-map 和 routes 生成21,328字节HTML、外部 `web-assets/viewer.js` 与21个按需gzip模型。依赖版本不变。原 `src/viewer.js`、GLB、相机数组、透明排序及截图均不修改；异步模型缓存保留原加载契约，无WebGL图集不下载模型，下载链接仍指向原GLB。写出前验证路径边界与已有祖先，不允许链接或同前缀兄弟目录逃逸。
 
 `web-assets/manifest.json` 包含入口、bundle、原离线HTML/core viewer、每个压缩模型与对应原GLB、75张原机位PNG的SHA。`check:online` 重建所有输出并逐字节比较；gzip解压也必须与原模型逐字节一致。`check:public` 增加gzip解压后GLB元数据检查，不能只检查压缩字节。
 
@@ -134,3 +134,15 @@ npm run check:public
 新增公开证据位于 `src/verification-online14`：local-browser、security、source-integrity分开记录范围，不复制私人原始浏览器/路径夹具输出。
 
 `src/verification14/tested-core.json` 等原519文件验证属于提交 `39683fb`；新增轻量入口以及改过的package.json、README、维护说明和扫描器不继承原快照哈希验收。新增入口的生成/回归/公开资源检查独立留证，部署仍沿用公开仓库legacy/main/根目录与 `.nojekyll`，不另建Pages工作流。
+
+### 历史页网络伴随入口
+
+首次轻量公网回归75三维/225图集SHA/89窄屏通过，但原17,502,987字节history HTML的load在26秒超时；独立probe观察到responseEnd=0，文档尚未传完。旧完整失败不改写成通过，也不延长其timeout。
+
+`src/build-history-online.cjs` 作为build:online的一部分，生成约11KB的 `history/site.html` 和外部旧viewer。先验证原文件SHA `243aaaf9e53184f46b6bf28292e2ca4d07ff07aba38a32adb662816165baf706`，仅解析base64模型表与纯数字/字符串相机数据，不执行文档指令；输出3个原gzip及34项原视角映射。旧Campus约12.4MB gzip切4个≤3.2MB块并行读取，按清单次序拼接后解压，生成时验证拼接逐字节等于原gzip。完整gzip仍保留且公开扫描解压检查相同元数据；分块不是新的几何或独立模型源。
+
+旧viewer只改模型I/O、只读 `__legacyCapture` 与历史标签/返回当前页/原版下载链接，保持旧相机表与原模型字节。历史原HTML自身完全不改，离线index仍指向原文件；网络site的classic指向新历史入口。旧3GLB是原档案legacy数据，不假称新Sculta源或当前51模型的一部分。所有输入/输出同样通过主生成器路径守卫。
+
+网络历史页面加载完成不代表12.4MB模型已初始化，应另核实 `__legacyCapture.ready && calls>0` 与实际34个控件；不以空标题页面冒充渲染成功。原历史gzip/相机索引与摘要在 `history/web-assets/manifest.json`，原始文件可由历史网络页下载。新完整本地/公网证据与旧失败分开记录。
+
+运行时先对解压后的每个GLB计算SHA256并与原版模型哈希比较，匹配后才创建对象URL并解析；有效GLB替换、块缺失/乱序、HTTP失败及路径链接越界均有负例。当前helper、主生成器和扫描器的59项检查全部通过，证据在 `src/verification-history14/security.json`；夹具原路径和原始异常不公开。该目录另存最新本地75机位完整回归、历史34机位实渲染及原源保护，不能用此前网络入口的旧source哈希冒充覆盖新helper。旧 `src/verification-online14` 和 `src/verification14` 保留原版本验收范围。

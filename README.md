@@ -4,7 +4,7 @@
 
 第十四版本地产物为 **63 份 Sculta 场景、51 个 GLB、48 张 Sculta 预设 PNG、75 张真实网页机位截图**。原 69 个机位编号 0–68 保留，追加 69–74：体育馆开顶、体育馆屋架、9—11号取餐窗、食堂梁下设备、看台底层窗格、楼内梯踏面。
 
-拖动旋转、滚轮缩放，按 H 收起控件，按 0 返回全景。推荐网络入口 `site.html`：HTML 为 21,349 字节，模型和图片按需加载；原 `index.html` 保留为约 58.7 MB 的离线单文件入口。三维不可用时切换图集。图集优先按实际机位索引匹配截图；75 张真实 WebGL 画布 PNG 为 1180×1180，存放于 `src/view-previews`，清洗后的映射在 `src/camera-map.json`。它们不是现场照片，与 48 张 Sculta 预设图分开计数。
+拖动旋转、滚轮缩放，按 H 收起控件，按 0 返回全景。推荐网络入口 `site.html`：HTML 为 21,328 字节，模型和图片按需加载；原 `index.html` 保留为约 58.7 MB 的离线单文件入口。三维不可用时切换图集。图集优先按实际机位索引匹配截图；75 张真实 WebGL 画布 PNG 为 1180×1180，存放于 `src/view-previews`，清洗后的映射在 `src/camera-map.json`。它们不是现场照片，与 48 张 Sculta 预设图分开计数。
 
 [打开网络漫游](https://zht0711.github.io/zhilan-campus/site.html) · [离线单文件](index.html) · [维护与复建](MAINTENANCE.md) · [资料与校准](SOURCES.md) · [整校模型](models/Campus.glb) · [独立 Block 场景](src/Block.sculta) · [模型与源码索引](src/model-map.json) · [组白名单](src/source-groups.json) · [Sculta 预设映射](src/preview-map.json) · [真实机位截图映射](src/camera-map.json)
 
@@ -29,3 +29,7 @@ npm run check:maintenance -- --full
 轻量入口仅改变模型/图片 I/O，不改变原 `src/viewer.js`、相机、几何与透明排序。21 个 gzip 模型解压后与原 GLB 逐字节相同，映射见 `web-assets/manifest.json`；图集沿用原已验证的实际机位 PNG，并非重新采集网络 bundle 像素。最终bundle本地完整回归通过：75三维、225次图集SHA、89次窄屏检查通过。证据与实际耗时见 [轻量入口本地验收](src/verification-online14/local-browser.json)、[独立安全检查](src/verification-online14/security.json)、[原源保护](src/verification-online14/source-integrity.json)。这是本机临时服务器结果，不是公网加载承诺。线上交互须另验，不能用部署成功或 HTTP 200 替代。
 
 公开包不包含原照、本机私人路径、凭据、浏览器数据或记忆资料。原完整候选树与嵌入资源扫描通过7项正/负例测试；当前扫描还解压检查新增 gzip GLB 的可读元数据。模式扫描不保证发现未知编码或画面中的全部敏感内容。
+
+首次轻量入口公网回归（`d0e9bb0`）的75三维、225次PNG SHA、89窄屏及交互通过，但原17.5MB历史页面load超过26秒，**完整回归未通过**。历史原始文件仍保留原字节；另加 [历史34机位网络入口](history/site.html)，由 `src/build-history-online.cjs` 抽取原3个gzip模型和原相机表，旧本部12.4MB gzip分4块并行加载后按原序拼接，不改变原GLB、相机或渲染操作。它属于历史旧模型，不计入当前51个Sculta GLB，也不是当前校准版。修复后的完整公网结果须另行验证。
+
+历史入口在解析模型前校验解压后GLB的原始SHA256，拒绝损坏或被替换的模型。本轮 [本地完整回归](src/verification-history14/local-browser.json)、[历史34机位实渲染](src/verification-history14/legacy-browser.json) 和 [59项安全检查](src/verification-history14/security.json) 独立留证，不覆盖上一版证据；本地通过不等于公网加载通过。

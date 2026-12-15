@@ -1,0 +1,47 @@
+{
+  "version": 14,
+  "passed": true,
+  "date": "2026-12-15T23:40:46.436132",
+  "reference_report": "local-20261215-234037.json",
+  "scope": "Actual archived 34-view network renderer on temporary loopback HTTP; historical meshes, not current Sculta geometry",
+  "browser": "159.0.8154.59",
+  "entry": "history/site.html",
+  "limits": {
+    "navigation_s": 26,
+    "actual_ready_s": 26,
+    "scenario_s": 300
+  },
+  "navigation_s": 0.8034490999998525,
+  "actual_ready_after_navigation_s": 3.2844541000085883,
+  "rendered_view_count": 34,
+  "minimum_render_calls": 19,
+  "original_archive_link": true,
+  "downloads": [
+    {
+      "view": 0,
+      "name": "ChangdeZhilanSchool.glb",
+      "bytes": 31869224,
+      "sha256": "7aa1007f8932ae01c7c8eb00fbc4594161dfae078062d9462f72ab548efbca70",
+      "byte_exact": true
+    },
+    {
+      "view": 33,
+      "name": "GuoxueRoom.glb",
+      "bytes": 564636,
+      "sha256": "f293ece231050ddd91caed3321d98559447abfe90b3e0a17fd513b8de8e1e1cf",
+      "byte_exact": true
+    }
+  ],
+  "artifact_sha256": {
+    "history/ChangdeZhilanSchoolViewer.html": "243aaaf9e53184f46b6bf28292e2ca4d07ff07aba38a32adb662816165baf706",
+    "history/site.html": "6096171da259da9448f82a19275615c04371b0636b0cfd9ce8931a8f40925995",
+    "src/build-history-online.cjs": "dd7452abbfaf977584db197a9ed9cb6ae9467a584ca9848993ca61eb8948da09",
+    "history/web-assets/viewer.js": "6db7ea99bec803bd2e78b673cec63b73f02e3170e8173a20b3eedd5405551215",
+    "history/web-assets/manifest.json": "9612df4ed67794d8d3e8806dda0b4e81ac9031c967a0092ebe4eb91f31776b1d",
+    "history/web-assets/LegacyCampus.glb.gz": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342",
+    "history/web-assets/LegacyStudy.glb.gz": "7526dc4815cd0a2c11a3eaff04107a1c38be150a1ba5236d8b021874fa07d2ff",
+    "history/web-assets/LegacyBanners.glb.gz": "2ce8c9dcd6306ea3e848ca2c163075fded2898c8df194913ebb3b12c246b867e"
+  },
+  "inputs_unchanged": true,
+  "limitations": "Does not verify public bandwidth, physical devices, real-world geometry or the accuracy of historic explanatory labels"
+}

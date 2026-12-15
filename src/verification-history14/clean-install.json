@@ -1,0 +1,37 @@
+{
+  "version": 14,
+  "passed": true,
+  "scope": "Fresh Git index export; exact locked npm ci followed by network rebuild and staged public-tree inspection",
+  "checked_staged_file_count": 578,
+  "staged_inventory_sha256": "4f3d7bb1575b52edd841c6621d9e80b0a45667a396318500a9ab2ae83631692b",
+  "all_exported_blobs_still_exact": true,
+  "dependencies": {
+    "three": "0.180.0",
+    "esbuild": "0.28.2",
+    "sculta-3d": "0.4.6"
+  },
+  "npm_ci_exit_code": 0,
+  "checks": [
+    {
+      "command": "node src/build-online.cjs --check",
+      "exit_code": 0
+    },
+    {
+      "command": "node src/check-public.mjs",
+      "exit_code": 0
+    }
+  ],
+  "public_scan": {
+    "passed": true,
+    "text_files": 334,
+    "glb_metadata": 54,
+    "png_files": 150,
+    "png_readable_chunks": 0,
+    "embedded_resources": 293,
+    "compressed_resources": 24,
+    "scope": "Public tree text plus readable PNG/GLB, decoded gzip GLBs and inline HTML resources",
+    "limitations": "Pattern-based inspection; not a guarantee against unknown encodings or sensitive information visible in pixels"
+  },
+  "install_script_policy": "npm reported esbuild postinstall as not yet approved; no approval command or install-script policy bypass was used; locked optional native package supported successful build checks",
+  "limitations": "Snapshot precedes this evidence file and later publication-only documentation; not a new modeling, full offline rebuild or public browser test"
+}

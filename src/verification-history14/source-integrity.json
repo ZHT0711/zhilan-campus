@@ -1,0 +1,37 @@
+{
+  "version": 14,
+  "passed": true,
+  "scope": "This companion-only patch does not alter current Sculta sources, GLBs, cameras, PNGs, offline index or original historical archive",
+  "protected_file_count": 553,
+  "original_archive_sha256": "243aaaf9e53184f46b6bf28292e2ca4d07ff07aba38a32adb662816165baf706",
+  "original_viewer_sha256": "6cc0a20beee3c9bbb515708e3bb14c0a80d43ace460c39cd11fb72d6f6f65698",
+  "original_34_view_source_sha256": "a82bcd0cc9d7318af5a614b0116322073016bbde9c0bc8936c0c7b340c5a8593",
+  "historical_models": [
+    {
+      "name": "LegacyCampus",
+      "gzip_sha256": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342",
+      "model_sha256": "7aa1007f8932ae01c7c8eb00fbc4594161dfae078062d9462f72ab548efbca70",
+      "model_bytes": 31869224
+    },
+    {
+      "name": "LegacyStudy",
+      "gzip_sha256": "7526dc4815cd0a2c11a3eaff04107a1c38be150a1ba5236d8b021874fa07d2ff",
+      "model_sha256": "f293ece231050ddd91caed3321d98559447abfe90b3e0a17fd513b8de8e1e1cf",
+      "model_bytes": 564636
+    },
+    {
+      "name": "LegacyBanners",
+      "gzip_sha256": "2ce8c9dcd6306ea3e848ca2c163075fded2898c8df194913ebb3b12c246b867e",
+      "model_sha256": "3ccdb9c76bbd6aad337ebcbd195744913cce37ca507f69f6e51c99edd5720f86",
+      "model_bytes": 173600
+    }
+  ],
+  "current_viewer_sha256": "44bed59d717571883e88cce23cec2db3f38d2cc13072b724ea61bdf57dabf803",
+  "offline_index_sha256": "6a14cb7e5e59062d147bf7e5f53639ddd5a64287dd7cb1f22d29fd34cc5d2259",
+  "code_sha256": {
+    "helper": "dd7452abbfaf977584db197a9ed9cb6ae9467a584ca9848993ca61eb8948da09",
+    "builder": "31b35df20060cf69544f272fe1b887eb266cb660abb266ae47c3d4e3fb5d28a6",
+    "scanner": "4b1ccff03c678d581c2b52597b2bb653fea54d89fa6c5b9d1a5015e18b2de14f"
+  },
+  "limitations": "Byte preservation and strict modeling checks are not a one-to-one survey or a full campus intersection proof"
+}

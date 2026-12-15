@@ -3,8 +3,8 @@
   "entry": "site.html",
   "view_count": 75,
   "model_count": 21,
-  "html_bytes": 21349,
-  "html_sha256": "d0aeb92aebad88474059c5ea5c936d829f203f632d6760e5efcae55171cfca4e",
+  "html_bytes": 21328,
+  "html_sha256": "d244e92638f62242f0af0aa0a398ab5598f9a32c64e92a5d2a45af812bac6ff5",
   "bundle_sha256": "44bed59d717571883e88cce23cec2db3f38d2cc13072b724ea61bdf57dabf803",
   "offline_html_sha256": "6a14cb7e5e59062d147bf7e5f53639ddd5a64287dd7cb1f22d29fd34cc5d2259",
   "core_viewer_sha256": "8115c037fbdc89c0d05d5826db7b7e54493d19fad495f2cadc8cb270e6374163",
@@ -611,5 +611,11 @@
       "sha256": "5f815eecea8803e2f2fc362a7efed82c75b8362177344531928c41e91a41b13d",
       "model_sha256": "547a360c0bd48683118a8dc224b72341463c5cc0d9e5b0319553e3045480267a"
     }
-  ]
+  ],
+  "historical_companion": {
+    "entry": "history/site.html",
+    "manifest": "history/web-assets/manifest.json",
+    "view_count": 34,
+    "archive_sha256": "243aaaf9e53184f46b6bf28292e2ca4d07ff07aba38a32adb662816165baf706"
+  }
 }
