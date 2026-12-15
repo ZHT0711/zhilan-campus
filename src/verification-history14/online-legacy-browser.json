@@ -1,0 +1,116 @@
+{
+  "version": 14,
+  "passed": true,
+  "tested_application_commit": "26c3f4e83b8734811f976ebd9a58fa9bcab788d3",
+  "url": "https://zht0711.github.io/zhilan-campus/history/site.html",
+  "date": "2026-12-16T00:11:39.729420",
+  "reference_report": "remote-20261216-001129.json",
+  "scope": "Independent cold anonymous public HTTPS archived renderer, all 34 original views; not current Sculta geometry",
+  "browser": "159.0.8154.59",
+  "limits": {
+    "navigation_s": 26,
+    "actual_ready_s": 26,
+    "scenario_s": 300
+  },
+  "navigation_s": 1.262692699994659,
+  "actual_ready_after_navigation_s": 4.338313399988692,
+  "rendered_view_count": 34,
+  "minimum_render_calls": 19,
+  "downloads": [
+    {
+      "view": 0,
+      "name": "ChangdeZhilanSchool.glb",
+      "bytes": 31869224,
+      "sha256": "7aa1007f8932ae01c7c8eb00fbc4594161dfae078062d9462f72ab548efbca70",
+      "byte_exact": true
+    },
+    {
+      "view": 33,
+      "name": "GuoxueRoom.glb",
+      "bytes": 564636,
+      "sha256": "f293ece231050ddd91caed3321d98559447abfe90b3e0a17fd513b8de8e1e1cf",
+      "byte_exact": true
+    }
+  ],
+  "original_archive_link": true,
+  "inputs_unchanged": true,
+  "browser_resource_byte_checks": [
+    {
+      "path": "history/site.html",
+      "status": 200,
+      "bytes": 11664,
+      "sha256": "6096171da259da9448f82a19275615c04371b0636b0cfd9ce8931a8f40925995",
+      "byte_exact": true,
+      "representation": "original-resource"
+    },
+    {
+      "path": "history/web-assets/viewer.js",
+      "status": 200,
+      "bytes": 609393,
+      "sha256": "6db7ea99bec803bd2e78b673cec63b73f02e3170e8173a20b3eedd5405551215",
+      "byte_exact": true,
+      "representation": "original-resource"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-01.bin",
+      "status": 200,
+      "bytes": 3200000,
+      "sha256": "179557d49376125a417e17e578df18adb69867ef1a114907aa1dfb927f2f6d90",
+      "byte_exact": true,
+      "representation": "original-resource"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-00.bin",
+      "status": 200,
+      "bytes": 3200000,
+      "sha256": "7785af793bd1807e01cc0930c92ad4bbd701b4eb3cbc09f568a703562900b4ea",
+      "byte_exact": true,
+      "representation": "original-resource"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-03.bin",
+      "status": 200,
+      "bytes": 2767724,
+      "sha256": "c226766229dfa1add61025ec037be9ff9397cca0b40d6b5949c16c87f7ba428c",
+      "byte_exact": true,
+      "representation": "original-resource"
+    },
+    {
+      "path": "history/web-assets/LegacyStudy.glb.gz",
+      "status": 200,
+      "bytes": 146441,
+      "sha256": "7526dc4815cd0a2c11a3eaff04107a1c38be150a1ba5236d8b021874fa07d2ff",
+      "byte_exact": true,
+      "representation": "original-resource"
+    },
+    {
+      "path": "history/web-assets/LegacyBanners.glb.gz",
+      "status": 200,
+      "bytes": 151739,
+      "sha256": "2ce8c9dcd6306ea3e848ca2c163075fded2898c8df194913ebb3b12c246b867e",
+      "byte_exact": true,
+      "representation": "original-resource"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-02.bin",
+      "status": 200,
+      "bytes": 3200000,
+      "sha256": "167dc7aac21bb6d47450a6b122c95f37345f99ea5ae67042b67fa2e5d1ee0ace",
+      "byte_exact": true,
+      "representation": "original-resource"
+    }
+  ],
+  "artifact_sha256": {
+    "history/ChangdeZhilanSchoolViewer.html": "243aaaf9e53184f46b6bf28292e2ca4d07ff07aba38a32adb662816165baf706",
+    "history/site.html": "6096171da259da9448f82a19275615c04371b0636b0cfd9ce8931a8f40925995",
+    "src/build-history-online.cjs": "dd7452abbfaf977584db197a9ed9cb6ae9467a584ca9848993ca61eb8948da09",
+    "history/web-assets/viewer.js": "6db7ea99bec803bd2e78b673cec63b73f02e3170e8173a20b3eedd5405551215",
+    "history/web-assets/manifest.json": "9612df4ed67794d8d3e8806dda0b4e81ac9031c967a0092ebe4eb91f31776b1d",
+    "history/web-assets/LegacyCampus.glb.gz": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342",
+    "history/web-assets/LegacyStudy.glb.gz": "7526dc4815cd0a2c11a3eaff04107a1c38be150a1ba5236d8b021874fa07d2ff",
+    "history/web-assets/LegacyBanners.glb.gz": "2ce8c9dcd6306ea3e848ca2c163075fded2898c8df194913ebb3b12c246b867e"
+  },
+  "anonymous": true,
+  "tls_verification": true,
+  "limitations": "Headless Chrome only; no physical devices, latency guarantee or surveyed geometry claimed"
+}

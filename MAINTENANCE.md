@@ -146,3 +146,13 @@ npm run check:public
 网络历史页面加载完成不代表12.4MB模型已初始化，应另核实 `__legacyCapture.ready && calls>0` 与实际34个控件；不以空标题页面冒充渲染成功。原历史gzip/相机索引与摘要在 `history/web-assets/manifest.json`，原始文件可由历史网络页下载。新完整本地/公网证据与旧失败分开记录。
 
 运行时先对解压后的每个GLB计算SHA256并与原版模型哈希比较，匹配后才创建对象URL并解析；有效GLB替换、块缺失/乱序、HTTP失败及路径链接越界均有负例。当前helper、主生成器和扫描器的59项检查全部通过，证据在 `src/verification-history14/security.json`；夹具原路径和原始异常不公开。该目录另存最新本地75机位完整回归、历史34机位实渲染及原源保护，不能用此前网络入口的旧source哈希冒充覆盖新helper。旧 `src/verification-online14` 和 `src/verification14` 保留原版本验收范围。
+
+### 修复后的真实公网验收
+
+应用提交 `26c3f4e83b8734811f976ebd9a58fa9bcab788d3`，Pages运行49583095117成功。新完整公网轮 `20261216-000548` 退出0：75三维、225次PNG SHA、89窄屏、原交互/锚点/下载通过；history load1.067秒、其后实际ready4.388秒，34项dock与真实calls>0均确认。此完整轮只核实历史初始机位，不冒称逐一渲染全部34个。
+
+独立历史冷启动轮 `remote-20261216-001129` 又逐一实际渲染34/34机位及下载2份原模型，load1.263秒、其后实际ready4.338秒；实际浏览器HTML、bundle、4块与2个小模型资源的8次响应字节核对通过。另有47项匿名、无版本参数HTTPS资源全部200且与本地相同。主导航50秒、ready及历史load/ready各26秒、每场景300秒、相机误差<1e-7不变；entry_wait_s=300仅为本地文件稳定等待，本轮HTTPS不使用。
+
+清洗后的JSON和范围索引在 `src/verification-history14`，应用commit写在每份公网证据中，源/模型不随文档发布变化。578文件的Git导出干净锁定安装、check:online/check:public及字节保护通过；该快照早于新增验收证据，不泛称覆盖之后的文档。未批准esbuild postinstall或绕过安装脚本策略。
+
+旧公网失败只另存摘要，原私有225428失败JSON和probe保持不改；不延长超时、不用本地或HTTP200代替真实初始化。Headless Chrome/模拟触屏不代表实体手机、其他浏览器、网速保证、跨GPU三维像素等同或校园实测一比一。Campus的相交提示和字体/四角首跑/宿舍楼距等未验项仍保留。

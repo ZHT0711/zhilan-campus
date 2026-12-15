@@ -1,0 +1,18 @@
+{
+  "version": 14,
+  "passed": false,
+  "exit_code": 1,
+  "tested_application_commit": "d0e9bb07227ec291120eea93ab4db4967a8a1343",
+  "date": "2026-12-15T23:01:17.518803",
+  "reference_report": "webtest-online-20261215-225428.json",
+  "scope": "Previous public main entry pointing to the unchanged original 17.5 MB historical HTML, before its network companion existed",
+  "desktop_3d_views": 75,
+  "gallery_sha_checks": 225,
+  "narrow_camera_checks": 89,
+  "failure": "Original historical document load exceeded the unchanged 26-second navigation limit; complete public regression failed",
+  "diagnosis": "Separate original-document probe observed responseEnd=0 at 26 seconds; document transfer had not completed",
+  "not_rewritten_as_passed": true,
+  "original_archive_retained": true,
+  "superseding_test": "online-browser.json",
+  "limitations": "Sanitized failure summary only; original private raw report and probes retained without publication"
+}

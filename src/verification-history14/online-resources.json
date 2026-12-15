@@ -1,0 +1,416 @@
+{
+  "commit": "26c3f4e83b8734811f976ebd9a58fa9bcab788d3",
+  "base": "https://zht0711.github.io/zhilan-campus/",
+  "anonymous": true,
+  "tls_verification": true,
+  "date": "2026-12-16T00:04:37.494527+08:00",
+  "files": [
+    {
+      "path": "site.html",
+      "status": 200,
+      "bytes": 21328,
+      "sha256": "d244e92638f62242f0af0aa0a398ab5598f9a32c64e92a5d2a45af812bac6ff5",
+      "byte_exact": true,
+      "seconds": 0.519
+    },
+    {
+      "path": "web-assets/viewer.js",
+      "status": 200,
+      "bytes": 630956,
+      "sha256": "44bed59d717571883e88cce23cec2db3f38d2cc13072b724ea61bdf57dabf803",
+      "byte_exact": true,
+      "seconds": 0.672
+    },
+    {
+      "path": "web-assets/manifest.json",
+      "status": 200,
+      "bytes": 26000,
+      "sha256": "bc17d87b7c08e3f3c1541afe8486b65811803be4bddb0faf28aeb74217f4c84a",
+      "byte_exact": true,
+      "seconds": 0.545
+    },
+    {
+      "path": "src/build-online.cjs",
+      "status": 200,
+      "bytes": 9749,
+      "sha256": "31b35df20060cf69544f272fe1b887eb266cb660abb266ae47c3d4e3fb5d28a6",
+      "byte_exact": true,
+      "seconds": 0.523
+    },
+    {
+      "path": "src/check-public.mjs",
+      "status": 200,
+      "bytes": 5905,
+      "sha256": "4b1ccff03c678d581c2b52597b2bb653fea54d89fa6c5b9d1a5015e18b2de14f",
+      "byte_exact": true,
+      "seconds": 0.805
+    },
+    {
+      "path": "package.json",
+      "status": 200,
+      "bytes": 988,
+      "sha256": "3dbd3a11527df816eaee86f9fbfbdff97d25631ca4d1b986a1b4f9f25804594a",
+      "byte_exact": true,
+      "seconds": 0.511
+    },
+    {
+      "path": "package-lock.json",
+      "status": 200,
+      "bytes": 14952,
+      "sha256": "943298cf5498f5cc7021df12889bafad707aa4bf63fd277b18222581926d2c4a",
+      "byte_exact": true,
+      "seconds": 0.612
+    },
+    {
+      "path": "README.md",
+      "status": 200,
+      "bytes": 5391,
+      "sha256": "e5d8703e6f4a2d0904dc05859faec973e820c722e65a5e4e1845f3309c042434",
+      "byte_exact": true,
+      "seconds": 0.715
+    },
+    {
+      "path": "MAINTENANCE.md",
+      "status": 200,
+      "bytes": 17491,
+      "sha256": "30fd63a9e30b4869e5ad3c35e33cfe3931d3054ed5bf79ef17da17a59e1390ea",
+      "byte_exact": true,
+      "seconds": 0.51
+    },
+    {
+      "path": "src/Block.sculta",
+      "status": 200,
+      "bytes": 1760104,
+      "sha256": "45739aae852071e3d679620f315c08eb510cdf6d01d1be33ca2a7ccfc9a56279",
+      "byte_exact": true,
+      "seconds": 1.06
+    },
+    {
+      "path": "src/route_test.py",
+      "status": 200,
+      "bytes": 8337,
+      "sha256": "aac4463ef29756faad53905676e59ae652615acf81fd7791ab7c987ab3099602",
+      "byte_exact": true,
+      "seconds": 0.571
+    },
+    {
+      "path": "src/preview-map.json",
+      "status": 200,
+      "bytes": 11902,
+      "sha256": "4e89097c4130fa192d0bb0e0533c8ecae5b97617b977f9da6b3c6f98cae37647",
+      "byte_exact": true,
+      "seconds": 0.511
+    },
+    {
+      "path": "src/camera-map.json",
+      "status": 200,
+      "bytes": 191544,
+      "sha256": "6c9aa5907f04a8ace189e49b2269f03fe65e5413475ce98d5832b658bb3d5195",
+      "byte_exact": true,
+      "seconds": 0.524
+    },
+    {
+      "path": "src/source-groups.json",
+      "status": 200,
+      "bytes": 723,
+      "sha256": "616795132f2468216aa9365085fcf4c5fbed43ae5cd23c4e016ef4ab0d4d7753",
+      "byte_exact": true,
+      "seconds": 0.56
+    },
+    {
+      "path": "src/build-history-online.cjs",
+      "status": 200,
+      "bytes": 7532,
+      "sha256": "dd7452abbfaf977584db197a9ed9cb6ae9467a584ca9848993ca61eb8948da09",
+      "byte_exact": true,
+      "seconds": 0.519
+    },
+    {
+      "path": "history/site.html",
+      "status": 200,
+      "bytes": 11664,
+      "sha256": "6096171da259da9448f82a19275615c04371b0636b0cfd9ce8931a8f40925995",
+      "byte_exact": true,
+      "seconds": 0.444
+    },
+    {
+      "path": "history/web-assets/viewer.js",
+      "status": 200,
+      "bytes": 609393,
+      "sha256": "6db7ea99bec803bd2e78b673cec63b73f02e3170e8173a20b3eedd5405551215",
+      "byte_exact": true,
+      "seconds": 0.625
+    },
+    {
+      "path": "history/web-assets/manifest.json",
+      "status": 200,
+      "bytes": 12724,
+      "sha256": "9612df4ed67794d8d3e8806dda0b4e81ac9031c967a0092ebe4eb91f31776b1d",
+      "byte_exact": true,
+      "seconds": 0.607
+    },
+    {
+      "path": "history/ChangdeZhilanSchoolViewer.html",
+      "status": 200,
+      "bytes": 17502987,
+      "sha256": "243aaaf9e53184f46b6bf28292e2ca4d07ff07aba38a32adb662816165baf706",
+      "byte_exact": true,
+      "seconds": 4.396
+    },
+    {
+      "path": "web-assets/Campus.glb.gz",
+      "status": 200,
+      "bytes": 3886701,
+      "sha256": "2416c38397778856c6df955dd07d804eb667d368054894b5ebfe0057460d8518",
+      "byte_exact": true,
+      "seconds": 1.128,
+      "uncompressed_model_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983"
+    },
+    {
+      "path": "web-assets/Block.glb.gz",
+      "status": 200,
+      "bytes": 1453984,
+      "sha256": "87d1adbfda5d62597d8bd1a85ef7a1357cdc428dcfce952a6595b7c8b61a654a",
+      "byte_exact": true,
+      "seconds": 1.02,
+      "uncompressed_model_sha256": "d331d3909632968fdcdcfce8cab55dc18dcd3cbec07e8bfabc8115e8c87a75dd"
+    },
+    {
+      "path": "web-assets/Route.glb.gz",
+      "status": 200,
+      "bytes": 64296,
+      "sha256": "e77b05b7e688c80196e8af89a9ab2692e053daf5de2f4d929c61d57f300a178c",
+      "byte_exact": true,
+      "seconds": 0.587,
+      "uncompressed_model_sha256": "a62f48a72f12e37310339faf39892bc47dceff5d391f6b37c74f2f555f98642f"
+    },
+    {
+      "path": "web-assets/Circuit.glb.gz",
+      "status": 200,
+      "bytes": 62259,
+      "sha256": "710984faf04a0dac44e1f33c9dd8f03e61b3fe061a8d0a5a033fce3d60dec329",
+      "byte_exact": true,
+      "seconds": 0.629,
+      "uncompressed_model_sha256": "ec10e069157ec2e272ce1c7762fa19ed3ef6d42032a5003dc9f5d82417cdd2f7"
+    },
+    {
+      "path": "web-assets/North.glb.gz",
+      "status": 200,
+      "bytes": 71289,
+      "sha256": "55c210c447dae062b3c446965cbf968e22b417858c109e62a50bebc74f19d99a",
+      "byte_exact": true,
+      "seconds": 0.588,
+      "uncompressed_model_sha256": "dc8d244331ba62eaf75cc4e0d57502135f244612b253b44c5b1e95a91d97e45b"
+    },
+    {
+      "path": "web-assets/StudyOpen.glb.gz",
+      "status": 200,
+      "bytes": 30746,
+      "sha256": "7e941c139781c7050e29d25eb445f012b6dc033f171b7ec7406c86e4c82dd14e",
+      "byte_exact": true,
+      "seconds": 0.605,
+      "uncompressed_model_sha256": "901dfc4229d6e8687943701c2baf76fe2bd06d44cb00b59f09f0360968301d85"
+    },
+    {
+      "path": "web-assets/DiningOpen.glb.gz",
+      "status": 200,
+      "bytes": 228936,
+      "sha256": "f860d6e369eb4ae1cb5362e54774b1816682037f1412064e4693015bca9a825b",
+      "byte_exact": true,
+      "seconds": 0.842,
+      "uncompressed_model_sha256": "58996115ce4e8a4aa49a66f39e110f1059f51ffb29d4c5b325855797159a529b"
+    },
+    {
+      "path": "web-assets/ShopOpen.glb.gz",
+      "status": 200,
+      "bytes": 51485,
+      "sha256": "9902e6844a2396fdd70b671fa5f1268032b32c67ce8765e7988c8fdec7449210",
+      "byte_exact": true,
+      "seconds": 0.54,
+      "uncompressed_model_sha256": "31acad713027b38d3870da46bdc7cd27284f82a7d0ea6d602bda01776c6de2c1"
+    },
+    {
+      "path": "web-assets/Gate.glb.gz",
+      "status": 200,
+      "bytes": 606726,
+      "sha256": "555d37186404053424a7b02ab181c7f79e4a164e986efa9ba1407ed9e9676860",
+      "byte_exact": true,
+      "seconds": 0.674,
+      "uncompressed_model_sha256": "54378a3072179901499588fc8191c97ba458526f72f784c451430e2bec82329f"
+    },
+    {
+      "path": "web-assets/Annex.glb.gz",
+      "status": 200,
+      "bytes": 89972,
+      "sha256": "1a41d1bb29bf84567659836ea3b38d47341929c80830f303f6757447e5ea615a",
+      "byte_exact": true,
+      "seconds": 0.472,
+      "uncompressed_model_sha256": "ffa93969f5d2575176e0ecabb545f8fa49222f3c98015fb5f30863fb39ab176d"
+    },
+    {
+      "path": "web-assets/Tablet.glb.gz",
+      "status": 200,
+      "bytes": 55637,
+      "sha256": "24ff1cbb48eff10c72237ef32d03f5150dbfe93d99ffd4e18d4e1de83fdee4a8",
+      "byte_exact": true,
+      "seconds": 0.72,
+      "uncompressed_model_sha256": "3259b9fb690f84ed14ff19cd2ff913794e4f106989434ece63a01673904cbbed"
+    },
+    {
+      "path": "web-assets/Gallery.glb.gz",
+      "status": 200,
+      "bytes": 242886,
+      "sha256": "9fbf75c1b22542e577c51e0f35cd309e895132934b3fc91e49cf170878d29435",
+      "byte_exact": true,
+      "seconds": 0.619,
+      "uncompressed_model_sha256": "b3eba8aee6e9b5c8fc9ecb9dcfa162d1c06d74434f793faa34c9892495f9bd2d"
+    },
+    {
+      "path": "web-assets/Dining.glb.gz",
+      "status": 200,
+      "bytes": 298429,
+      "sha256": "165f729eb7515c980cfc622076d8cefbfb3e5d13d289a4744ddd9d90297eab19",
+      "byte_exact": true,
+      "seconds": 0.805,
+      "uncompressed_model_sha256": "e61bb316733f31c30e9f8efeec6489db8449750d829422f97f261951c4fb1c3d"
+    },
+    {
+      "path": "web-assets/FourStairs.glb.gz",
+      "status": 200,
+      "bytes": 21168,
+      "sha256": "f26a24ec36c21536153cb7e3acdbfc3743b210e5753a79e012d961f217efea41",
+      "byte_exact": true,
+      "seconds": 0.584,
+      "uncompressed_model_sha256": "aefc316dbd3bf695d2b6a425e17c211208b5c53a950314dd61209fd6d3f52fa2"
+    },
+    {
+      "path": "web-assets/RearStairs.glb.gz",
+      "status": 200,
+      "bytes": 10814,
+      "sha256": "aef5c0e162b1becc4c5c713de15cdc7672b61ceb43420e3a020944db2a9f16b9",
+      "byte_exact": true,
+      "seconds": 0.425,
+      "uncompressed_model_sha256": "d3a4022622968b2ff2ffea0d7e180952b3586ed2aa198291c3b5b04df790f1c4"
+    },
+    {
+      "path": "web-assets/GymOpen.glb.gz",
+      "status": 200,
+      "bytes": 90789,
+      "sha256": "290f077c6cde0ee3e699df2f3ca67870461d574120e52c5c4fa698bc68b24170",
+      "byte_exact": true,
+      "seconds": 0.451,
+      "uncompressed_model_sha256": "a00b4ef2e18a982ff2976bd6e06067a38790d5f6a3aec6571fc760f24944d701"
+    },
+    {
+      "path": "web-assets/GymRoof.glb.gz",
+      "status": 200,
+      "bytes": 17586,
+      "sha256": "003452246cde3e4c9dcdb6d93b7afb3092174b9030e8320ea24ac2072244f2cc",
+      "byte_exact": true,
+      "seconds": 0.511,
+      "uncompressed_model_sha256": "8f537c56beac01ccc90f71724fffbd942fb85c99506f56c1a3afda126499a565"
+    },
+    {
+      "path": "web-assets/DiningDetail.glb.gz",
+      "status": 200,
+      "bytes": 87717,
+      "sha256": "60569f555f5cb4bda05ba610c3f6110cda95772b5583ec74ebc6b7cff88d293b",
+      "byte_exact": true,
+      "seconds": 0.65,
+      "uncompressed_model_sha256": "76211f1cfb39411c5fed25d8d1a91fab1cd6a22511e05d1f3131522247c70ff5"
+    },
+    {
+      "path": "web-assets/DiningCeiling14.glb.gz",
+      "status": 200,
+      "bytes": 134310,
+      "sha256": "8470a04e146a492c02a4066c91f80f3f9d80042be088493d58185bfa198d5e97",
+      "byte_exact": true,
+      "seconds": 0.538,
+      "uncompressed_model_sha256": "8c221e80d4c23c2f6326d6b0953ff13d17bed57f0814f1d763291af1bb7a27b6"
+    },
+    {
+      "path": "web-assets/StandBase.glb.gz",
+      "status": 200,
+      "bytes": 93147,
+      "sha256": "8b292e1cd0fa6a6f7135be287898382a0295af26dda6df19c778f320d40e5f5d",
+      "byte_exact": true,
+      "seconds": 0.608,
+      "uncompressed_model_sha256": "69fcbab78b0b5487a3cef78e0688eac968a4cbd23d2e035e1961ea0ece21ed4e"
+    },
+    {
+      "path": "web-assets/FrontStairDetail.glb.gz",
+      "status": 200,
+      "bytes": 11078,
+      "sha256": "30271e9825d38ece5da45eb73df03ccd7ccb645bc55991168b798a200c548c40",
+      "byte_exact": true,
+      "seconds": 0.592,
+      "uncompressed_model_sha256": "547a360c0bd48683118a8dc224b72341463c5cc0d9e5b0319553e3045480267a"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz",
+      "status": 200,
+      "bytes": 12367724,
+      "sha256": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342",
+      "byte_exact": true,
+      "seconds": 3.41,
+      "uncompressed_model_sha256": "7aa1007f8932ae01c7c8eb00fbc4594161dfae078062d9462f72ab548efbca70"
+    },
+    {
+      "path": "history/web-assets/LegacyStudy.glb.gz",
+      "status": 200,
+      "bytes": 146441,
+      "sha256": "7526dc4815cd0a2c11a3eaff04107a1c38be150a1ba5236d8b021874fa07d2ff",
+      "byte_exact": true,
+      "seconds": 0.63,
+      "uncompressed_model_sha256": "f293ece231050ddd91caed3321d98559447abfe90b3e0a17fd513b8de8e1e1cf"
+    },
+    {
+      "path": "history/web-assets/LegacyBanners.glb.gz",
+      "status": 200,
+      "bytes": 151739,
+      "sha256": "2ce8c9dcd6306ea3e848ca2c163075fded2898c8df194913ebb3b12c246b867e",
+      "byte_exact": true,
+      "seconds": 0.58,
+      "uncompressed_model_sha256": "3ccdb9c76bbd6aad337ebcbd195744913cce37ca507f69f6e51c99edd5720f86"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-00.bin",
+      "status": 200,
+      "bytes": 3200000,
+      "sha256": "7785af793bd1807e01cc0930c92ad4bbd701b4eb3cbc09f568a703562900b4ea",
+      "byte_exact": true,
+      "seconds": 1.15,
+      "source_gzip_sha256": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-01.bin",
+      "status": 200,
+      "bytes": 3200000,
+      "sha256": "179557d49376125a417e17e578df18adb69867ef1a114907aa1dfb927f2f6d90",
+      "byte_exact": true,
+      "seconds": 1.275,
+      "source_gzip_sha256": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-02.bin",
+      "status": 200,
+      "bytes": 3200000,
+      "sha256": "167dc7aac21bb6d47450a6b122c95f37345f99ea5ae67042b67fa2e5d1ee0ace",
+      "byte_exact": true,
+      "seconds": 1.241,
+      "source_gzip_sha256": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-03.bin",
+      "status": 200,
+      "bytes": 2767724,
+      "sha256": "c226766229dfa1add61025ec037be9ff9397cca0b40d6b5949c16c87f7ba428c",
+      "byte_exact": true,
+      "seconds": 1.036,
+      "source_gzip_sha256": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342"
+    }
+  ],
+  "passed": true,
+  "scope": "Current entry/maintenance sources, all 21 current gzip models, original archived HTML and new 34-view companion including 3 archived gzip models and 4 exact assembly chunks; browser regression separately verifies gallery PNGs",
+  "file_count": 47
+}

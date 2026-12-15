@@ -30,6 +30,8 @@ npm run check:maintenance -- --full
 
 公开包不包含原照、本机私人路径、凭据、浏览器数据或记忆资料。原完整候选树与嵌入资源扫描通过7项正/负例测试；当前扫描还解压检查新增 gzip GLB 的可读元数据。模式扫描不保证发现未知编码或画面中的全部敏感内容。
 
-首次轻量入口公网回归（`d0e9bb0`）的75三维、225次PNG SHA、89窄屏及交互通过，但原17.5MB历史页面load超过26秒，**完整回归未通过**。历史原始文件仍保留原字节；另加 [历史34机位网络入口](history/site.html)，由 `src/build-history-online.cjs` 抽取原3个gzip模型和原相机表，旧本部12.4MB gzip分4块并行加载后按原序拼接，不改变原GLB、相机或渲染操作。它属于历史旧模型，不计入当前51个Sculta GLB，也不是当前校准版。修复后的完整公网结果须另行验证。
+首次轻量入口公网回归（`d0e9bb0`）的75三维、225次PNG SHA、89窄屏及交互通过，但原17.5MB历史页面load超过26秒，**完整回归未通过**。历史原始文件仍保留原字节；另加 [历史34机位网络入口](history/site.html)，由 `src/build-history-online.cjs` 抽取原3个gzip模型和原相机表，旧本部12.4MB gzip分4块并行加载后按原序拼接，不改变原GLB、相机或渲染操作。它属于历史旧模型，不计入当前51个Sculta GLB，也不是当前校准版。旧失败与修复后的独立公网结果分开保留。
 
 历史入口在解析模型前校验解压后GLB的原始SHA256，拒绝损坏或被替换的模型。本轮 [本地完整回归](src/verification-history14/local-browser.json)、[历史34机位实渲染](src/verification-history14/legacy-browser.json) 和 [59项安全检查](src/verification-history14/security.json) 独立留证，不覆盖上一版证据；本地通过不等于公网加载通过。
+
+修复版应用提交 `26c3f4e` 的 [完整公网回归](src/verification-history14/online-browser.json) 已通过：75三维、225次PNG SHA、89窄屏及交互/下载。另做 [历史34机位冷启动实渲染](src/verification-history14/online-legacy-browser.json)，34/34及两份模型下载通过，实测load约1.26秒、其后实际ready约4.34秒；均保留26秒标准。47项匿名、无版本参数HTTPS资源200且字节一致，见 [资源验收](src/verification-history14/online-resources.json)。这些时间仅为本次Headless Chrome环境，不承诺其他设备/网络速度；未证明实测一比一或跨GPU像素相同。[原失败摘要](src/verification-history14/previous-public-failure.json) 和 [证据范围](src/verification-history14/README.md) 可独立核查。后续仅文档/证据发布不改变该已测试应用。
