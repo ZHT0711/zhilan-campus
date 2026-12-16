@@ -183,3 +183,21 @@ check:online:runtime包括15项加载故障契约、全部21份真实gzip/GLB及
 应用提交 `b5b51cfc15e6bf906617e63303be253a1f6c3b11`，既有Pages运行49717112256成功。匿名公网完整轮20261216-122032退出0：75三维、225次PNG SHA、89窄屏、交互及下载通过。桌面、模拟触屏与无WebGL图集三类新浏览器均核对实际HTML和实际内容寻址脚本响应，不拿单独资源GET冒充浏览器用到的字节。最大相机眼位误差约1.45e-9，仍按<1e-7验收。
 
 另一公网冷启动实际渲染历史34/34机位、下载2模型并核对8次浏览器响应字节。66项无版本参数HTTPS资源与应用参考字节相同，TLS校验正常。清洗结果在 `src/verification-online15`；其后只提交证据与文档，应用、几何、路线、相机和PNG不变。导航50秒、ready/历史load/历史ready26秒和场景300秒均未放宽；测得时间不作网速保证。实体手机、其他浏览器、字体/楼梯方向、食堂实际门数与宿舍楼距仍待现场校准，Campus413条相交提示未全量解决。
+
+## 具名几何告警审计 16
+
+模型仍为14，网络运行时仍为15；16是维护审计编号，不是新的校园几何。工具不移动楼栋、不修改任何Sculta、GLB、路线或PNG。
+
+```sh
+npm run check:geometry:audit
+npm run audit:geometry
+npm run audit:geometry -- Campus Block Gym Gallery Dining Dorm FourStairs Office Library
+```
+
+默认检查Campus；额外名称必须来自 `src/model-map.json`，禁止任意输入/输出路径。每份源独立严格求值，重新导出内存GLB，核对源SHA、已存GLB及清单SHA；同时要求全部部件 `WT=ok NM=0 B=0`、声明/实例数完整。输出仅写 `.rebuild-check/geometry-audit/<名称>.json`，不更新公开源或清单。所有审计输入在写报告前再次逐字节比较，发现并发修改即失败。
+
+报告保留原始lint与每条相交finding；将 `pN`、多实例 `iN_k` 和单实例 `iN` 绑定到具名group、源行号及声明里的摆放坐标。未知ID、越界实例、重复配对、重复声明、非字面量坐标和过期源/模型必须失败。`placement` / `explicit_move` 是源变换，不是构件质心、实测坐标或自动判断的碰撞点。当前解析器针对本仓库一行一声明的生成方言；新增多行声明或不同实例元数据时需显式扩展并加测试，不能跳过无法解析的对象。
+
+全部相交条目初始为 `unreviewed`，group分布仅供定位，不自动豁免树木、地基或同组构件。`CONTACT_CHECK_INCOMPLETE` 原样保留；lint未报相交不等于全校零穿墙。后续几何修改仍须Sculta精确clearance、相关路线/实走、独立GLB和对应相机PNG复验。Block等独立源不能由Campus的报告代替。
+
+本轮51/51独立模型严格复导字节一致；Campus413、Block420、Dining78条提示全部具名映射，数量不相加成全校实体碰撞数。Gym、Gallery、FourStairs本轮lint未报相交，但各自其他提示及接触图覆盖限制仍保留。完整各模型统计与重点模型逐条证据见 `src/verification-model16`。35项受控测试包括实际Sculta小场景、单实例ID、过期源/GLB/清单、重复配对及非法参数；不冒称穷举未知语法。

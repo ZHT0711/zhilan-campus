@@ -1,0 +1,2785 @@
+{
+  "schema": 1,
+  "name": "Dining",
+  "source": "src/Dining.sculta",
+  "model": "models/Dining.glb",
+  "source_sha256": "d4010a589c1db30dc1e385e9982867cbbe82c1e63e3bfa0eb99480ec8de9fb5e",
+  "model_sha256": "e61bb316733f31c30e9f8efeec6489db8449750d829422f97f261951c4fb1c3d",
+  "tool_sha256": {
+    "src/geometry-audit.mjs": "f4342e9c4b7751888a2695641eb61afc07bcbb80734862038fdca365a546b609",
+    "src/audit-geometry.mjs": "5311a9851bc09d76a2927301c8b4e9db20b2c88915e014f747c58df5dd9d9e16",
+    "src/check-geometry-audit.mjs": "f42565695ac2654a7c6c7a6a78acb7c204444bdf16b8ccd96ffb0c734523445d"
+  },
+  "warnings": {
+    "THIN_WALL": 52,
+    "EXTREME_ASPECT": 82,
+    "PART_INTERSECTION": 78,
+    "GRAZING_GAP": 575,
+    "CONTACT_CHECK_INCOMPLETE": 1
+  },
+  "mapped_intersections": 78,
+  "intersections": [
+    {
+      "finding_index": 134,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i114_0<->p83",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i114_0",
+          "declaration": "i114",
+          "group": "入口实墙、双扇门与洗手台",
+          "source_line": 276,
+          "instance_index": 0,
+          "placement": [
+            -3.515,
+            -16.06,
+            1.41
+          ]
+        },
+        {
+          "id": "p83",
+          "declaration": "p83",
+          "group": "首层/地坪",
+          "source_line": 215,
+          "explicit_move": [
+            0,
+            1.72,
+            0.122
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 135,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i114_0<->p84",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i114_0",
+          "declaration": "i114",
+          "group": "入口实墙、双扇门与洗手台",
+          "source_line": 276,
+          "instance_index": 0,
+          "placement": [
+            -3.515,
+            -16.06,
+            1.41
+          ]
+        },
+        {
+          "id": "p84",
+          "declaration": "p84",
+          "group": "首层/地坪",
+          "source_line": 216,
+          "explicit_move": [
+            0,
+            -18.565,
+            0.122
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 136,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i114_1<->p83",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i114_1",
+          "declaration": "i114",
+          "group": "入口实墙、双扇门与洗手台",
+          "source_line": 276,
+          "instance_index": 1,
+          "placement": [
+            -1.145,
+            -16.06,
+            1.41
+          ]
+        },
+        {
+          "id": "p83",
+          "declaration": "p83",
+          "group": "首层/地坪",
+          "source_line": 215,
+          "explicit_move": [
+            0,
+            1.72,
+            0.122
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 137,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i114_1<->p84",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i114_1",
+          "declaration": "i114",
+          "group": "入口实墙、双扇门与洗手台",
+          "source_line": 276,
+          "instance_index": 1,
+          "placement": [
+            -1.145,
+            -16.06,
+            1.41
+          ]
+        },
+        {
+          "id": "p84",
+          "declaration": "p84",
+          "group": "首层/地坪",
+          "source_line": 216,
+          "explicit_move": [
+            0,
+            -18.565,
+            0.122
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 138,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i114_2<->p83",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i114_2",
+          "declaration": "i114",
+          "group": "入口实墙、双扇门与洗手台",
+          "source_line": 276,
+          "instance_index": 2,
+          "placement": [
+            1.605,
+            -16.06,
+            1.41
+          ]
+        },
+        {
+          "id": "p83",
+          "declaration": "p83",
+          "group": "首层/地坪",
+          "source_line": 215,
+          "explicit_move": [
+            0,
+            1.72,
+            0.122
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 139,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i114_2<->p84",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i114_2",
+          "declaration": "i114",
+          "group": "入口实墙、双扇门与洗手台",
+          "source_line": 276,
+          "instance_index": 2,
+          "placement": [
+            1.605,
+            -16.06,
+            1.41
+          ]
+        },
+        {
+          "id": "p84",
+          "declaration": "p84",
+          "group": "首层/地坪",
+          "source_line": 216,
+          "explicit_move": [
+            0,
+            -18.565,
+            0.122
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 151,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i169<->p95",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i169",
+          "declaration": "i169",
+          "group": "首层/侧窗与后墙",
+          "source_line": 389,
+          "instance_index": 0,
+          "placement": [
+            -12.87,
+            -15.245,
+            2.5585
+          ]
+        },
+        {
+          "id": "p95",
+          "declaration": "p95",
+          "group": "入口实墙、双扇门与洗手台",
+          "source_line": 247,
+          "explicit_move": [
+            -12.39,
+            -15.98,
+            2.5585
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 153,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i178_0<->p189",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i178_0",
+          "declaration": "i178",
+          "group": "首层/侧窗与后墙",
+          "source_line": 416,
+          "instance_index": 0,
+          "placement": [
+            -12.87,
+            13.141,
+            2.021
+          ]
+        },
+        {
+          "id": "p189",
+          "declaration": "p189",
+          "group": "首层/侧窗与后墙",
+          "source_line": 448,
+          "explicit_move": [
+            -12.87,
+            13.115,
+            3.256
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 154,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i178_1<->i189_1",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i178_1",
+          "declaration": "i178",
+          "group": "首层/侧窗与后墙",
+          "source_line": 416,
+          "instance_index": 1,
+          "placement": [
+            -12.87,
+            11.049,
+            2.021
+          ]
+        },
+        {
+          "id": "i189_1",
+          "declaration": "i189",
+          "group": "首层/侧窗与后墙",
+          "source_line": 449,
+          "instance_index": 1,
+          "placement": [
+            -12.87,
+            11.075,
+            3.256
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 155,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i178_12<->i189_8",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i178_12",
+          "declaration": "i178",
+          "group": "首层/侧窗与后墙",
+          "source_line": 416,
+          "instance_index": 12,
+          "placement": [
+            -12.87,
+            -11.759,
+            2.021
+          ]
+        },
+        {
+          "id": "i189_8",
+          "declaration": "i189",
+          "group": "首层/侧窗与后墙",
+          "source_line": 449,
+          "instance_index": 8,
+          "placement": [
+            -12.87,
+            -11.785,
+            3.256
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 156,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i178_13<->i189_10",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i178_13",
+          "declaration": "i178",
+          "group": "首层/侧窗与后墙",
+          "source_line": 416,
+          "instance_index": 13,
+          "placement": [
+            -12.87,
+            -13.851,
+            2.021
+          ]
+        },
+        {
+          "id": "i189_10",
+          "declaration": "i189",
+          "group": "首层/侧窗与后墙",
+          "source_line": 449,
+          "instance_index": 10,
+          "placement": [
+            -12.87,
+            -13.825,
+            3.256
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 157,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i178_4<->i189_2",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i178_4",
+          "declaration": "i178",
+          "group": "首层/侧窗与后墙",
+          "source_line": 416,
+          "instance_index": 4,
+          "placement": [
+            -12.87,
+            4.841,
+            2.021
+          ]
+        },
+        {
+          "id": "i189_2",
+          "declaration": "i189",
+          "group": "首层/侧窗与后墙",
+          "source_line": 449,
+          "instance_index": 2,
+          "placement": [
+            -12.87,
+            4.815,
+            3.256
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 158,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i178_5<->i189_4",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i178_5",
+          "declaration": "i178",
+          "group": "首层/侧窗与后墙",
+          "source_line": 416,
+          "instance_index": 5,
+          "placement": [
+            -12.87,
+            2.749,
+            2.021
+          ]
+        },
+        {
+          "id": "i189_4",
+          "declaration": "i189",
+          "group": "首层/侧窗与后墙",
+          "source_line": 449,
+          "instance_index": 4,
+          "placement": [
+            -12.87,
+            2.775,
+            3.256
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 159,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i178_8<->i189_5",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i178_8",
+          "declaration": "i178",
+          "group": "首层/侧窗与后墙",
+          "source_line": 416,
+          "instance_index": 8,
+          "placement": [
+            -12.87,
+            -3.459,
+            2.021
+          ]
+        },
+        {
+          "id": "i189_5",
+          "declaration": "i189",
+          "group": "首层/侧窗与后墙",
+          "source_line": 449,
+          "instance_index": 5,
+          "placement": [
+            -12.87,
+            -3.485,
+            3.256
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 160,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i178_9<->i189_7",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i178_9",
+          "declaration": "i178",
+          "group": "首层/侧窗与后墙",
+          "source_line": 416,
+          "instance_index": 9,
+          "placement": [
+            -12.87,
+            -5.551,
+            2.021
+          ]
+        },
+        {
+          "id": "i189_7",
+          "declaration": "i189",
+          "group": "首层/侧窗与后墙",
+          "source_line": 449,
+          "instance_index": 7,
+          "placement": [
+            -12.87,
+            -5.525,
+            3.256
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 163,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i186_0<->i187_1",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i186_0",
+          "declaration": "i186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 440,
+          "instance_index": 0,
+          "placement": [
+            -12.99,
+            11.944,
+            1.281
+          ]
+        },
+        {
+          "id": "i187_1",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 1,
+          "placement": [
+            -12.936,
+            11.944,
+            0.98
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 164,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i186_0<->i187_2",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i186_0",
+          "declaration": "i186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 440,
+          "instance_index": 0,
+          "placement": [
+            -12.99,
+            11.944,
+            1.281
+          ]
+        },
+        {
+          "id": "i187_2",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 2,
+          "placement": [
+            -12.936,
+            11.944,
+            1.58
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 165,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i186_1<->i187_3",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i186_1",
+          "declaration": "i186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 440,
+          "instance_index": 1,
+          "placement": [
+            -12.99,
+            3.946,
+            1.281
+          ]
+        },
+        {
+          "id": "i187_3",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 3,
+          "placement": [
+            -12.936,
+            3.946,
+            0.98
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 166,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i186_1<->i187_4",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i186_1",
+          "declaration": "i186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 440,
+          "instance_index": 1,
+          "placement": [
+            -12.99,
+            3.946,
+            1.281
+          ]
+        },
+        {
+          "id": "i187_4",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 4,
+          "placement": [
+            -12.936,
+            3.946,
+            1.58
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 167,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i186_2<->i187_5",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i186_2",
+          "declaration": "i186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 440,
+          "instance_index": 2,
+          "placement": [
+            -12.99,
+            3.644,
+            1.281
+          ]
+        },
+        {
+          "id": "i187_5",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 5,
+          "placement": [
+            -12.936,
+            3.644,
+            0.98
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 168,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i186_2<->i187_6",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i186_2",
+          "declaration": "i186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 440,
+          "instance_index": 2,
+          "placement": [
+            -12.99,
+            3.644,
+            1.281
+          ]
+        },
+        {
+          "id": "i187_6",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 6,
+          "placement": [
+            -12.936,
+            3.644,
+            1.58
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 169,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i186_3<->i187_7",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i186_3",
+          "declaration": "i186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 440,
+          "instance_index": 3,
+          "placement": [
+            -12.99,
+            -4.354,
+            1.281
+          ]
+        },
+        {
+          "id": "i187_7",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 7,
+          "placement": [
+            -12.936,
+            -4.354,
+            0.98
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 170,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i186_3<->i187_8",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i186_3",
+          "declaration": "i186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 440,
+          "instance_index": 3,
+          "placement": [
+            -12.99,
+            -4.354,
+            1.281
+          ]
+        },
+        {
+          "id": "i187_8",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 8,
+          "placement": [
+            -12.936,
+            -4.354,
+            1.58
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 171,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i186_4<->i187_10",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i186_4",
+          "declaration": "i186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 440,
+          "instance_index": 4,
+          "placement": [
+            -12.99,
+            -4.656,
+            1.281
+          ]
+        },
+        {
+          "id": "i187_10",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 10,
+          "placement": [
+            -12.936,
+            -4.656,
+            1.58
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 172,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i186_4<->i187_9",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i186_4",
+          "declaration": "i186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 440,
+          "instance_index": 4,
+          "placement": [
+            -12.99,
+            -4.656,
+            1.281
+          ]
+        },
+        {
+          "id": "i187_9",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 9,
+          "placement": [
+            -12.936,
+            -4.656,
+            0.98
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 173,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i186_5<->i187_11",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i186_5",
+          "declaration": "i186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 440,
+          "instance_index": 5,
+          "placement": [
+            -12.99,
+            -12.654,
+            1.281
+          ]
+        },
+        {
+          "id": "i187_11",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 11,
+          "placement": [
+            -12.936,
+            -12.654,
+            0.98
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 174,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i186_5<->i187_12",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i186_5",
+          "declaration": "i186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 440,
+          "instance_index": 5,
+          "placement": [
+            -12.99,
+            -12.654,
+            1.281
+          ]
+        },
+        {
+          "id": "i187_12",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 12,
+          "placement": [
+            -12.936,
+            -12.654,
+            1.58
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 175,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i186_6<->i187_13",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i186_6",
+          "declaration": "i186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 440,
+          "instance_index": 6,
+          "placement": [
+            -12.99,
+            -12.956,
+            1.281
+          ]
+        },
+        {
+          "id": "i187_13",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 13,
+          "placement": [
+            -12.936,
+            -12.956,
+            0.98
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 176,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i186_6<->i187_14",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i186_6",
+          "declaration": "i186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 440,
+          "instance_index": 6,
+          "placement": [
+            -12.99,
+            -12.956,
+            1.281
+          ]
+        },
+        {
+          "id": "i187_14",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 14,
+          "placement": [
+            -12.936,
+            -12.956,
+            1.58
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 177,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i187_0<->p186",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i187_0",
+          "declaration": "i187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 443,
+          "instance_index": 0,
+          "placement": [
+            -12.936,
+            12.246,
+            1.58
+          ]
+        },
+        {
+          "id": "p186",
+          "declaration": "p186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 439,
+          "explicit_move": [
+            -12.99,
+            12.246,
+            1.281
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 181,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i326_0<->i333_0",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i326_0",
+          "declaration": "i326",
+          "group": "首层/梁架与管线",
+          "source_line": 842,
+          "instance_index": 0,
+          "placement": [
+            0,
+            4.665,
+            4.6865
+          ]
+        },
+        {
+          "id": "i333_0",
+          "declaration": "i333",
+          "group": "取餐窗 · 铝合金窗扇、台面和标牌",
+          "source_line": 861,
+          "instance_index": 0,
+          "placement": [
+            9.64,
+            4.665,
+            4.6865
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 182,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i326_1<->i333_1",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i326_1",
+          "declaration": "i326",
+          "group": "首层/梁架与管线",
+          "source_line": 842,
+          "instance_index": 1,
+          "placement": [
+            0,
+            -0.665,
+            4.6865
+          ]
+        },
+        {
+          "id": "i333_1",
+          "declaration": "i333",
+          "group": "取餐窗 · 铝合金窗扇、台面和标牌",
+          "source_line": 861,
+          "instance_index": 1,
+          "placement": [
+            9.64,
+            -0.665,
+            4.6865
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 183,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i326_2<->i333_2",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i326_2",
+          "declaration": "i326",
+          "group": "首层/梁架与管线",
+          "source_line": 842,
+          "instance_index": 2,
+          "placement": [
+            0,
+            -5.995,
+            4.6865
+          ]
+        },
+        {
+          "id": "i333_2",
+          "declaration": "i333",
+          "group": "取餐窗 · 铝合金窗扇、台面和标牌",
+          "source_line": 861,
+          "instance_index": 2,
+          "placement": [
+            9.64,
+            -5.995,
+            4.6865
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 184,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i326_3<->p335",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i326_3",
+          "declaration": "i326",
+          "group": "首层/梁架与管线",
+          "source_line": 842,
+          "instance_index": 3,
+          "placement": [
+            0,
+            -11.325,
+            4.6865
+          ]
+        },
+        {
+          "id": "p335",
+          "declaration": "p335",
+          "group": "取餐窗 · 铝合金窗扇、台面和标牌",
+          "source_line": 863,
+          "explicit_move": [
+            9.64,
+            -11.8275,
+            4.6865
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 186,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i327_1<->i330_14",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i327_1",
+          "declaration": "i327",
+          "group": "首层/梁架与管线",
+          "source_line": 845,
+          "instance_index": 1,
+          "placement": [
+            -1.74,
+            0.024,
+            4.145
+          ]
+        },
+        {
+          "id": "i330_14",
+          "declaration": "i330",
+          "group": "首层/梁架与管线",
+          "source_line": 854,
+          "instance_index": 14,
+          "placement": [
+            1.41,
+            0.065,
+            4.326
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 187,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i327_1<->i330_22",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i327_1",
+          "declaration": "i327",
+          "group": "首层/梁架与管线",
+          "source_line": 845,
+          "instance_index": 1,
+          "placement": [
+            -1.74,
+            0.024,
+            4.145
+          ]
+        },
+        {
+          "id": "i330_22",
+          "declaration": "i330",
+          "group": "首层/梁架与管线",
+          "source_line": 854,
+          "instance_index": 22,
+          "placement": [
+            6.96,
+            0.065,
+            4.326
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 188,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i327_1<->i330_4",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i327_1",
+          "declaration": "i327",
+          "group": "首层/梁架与管线",
+          "source_line": 845,
+          "instance_index": 1,
+          "placement": [
+            -1.74,
+            0.024,
+            4.145
+          ]
+        },
+        {
+          "id": "i330_4",
+          "declaration": "i330",
+          "group": "首层/梁架与管线",
+          "source_line": 854,
+          "instance_index": 4,
+          "placement": [
+            -5.37,
+            0.065,
+            4.326
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 189,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i327_1<->i435_0",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i327_1",
+          "declaration": "i327",
+          "group": "首层/梁架与管线",
+          "source_line": 845,
+          "instance_index": 1,
+          "placement": [
+            -1.74,
+            0.024,
+            4.145
+          ]
+        },
+        {
+          "id": "i435_0",
+          "declaration": "i435",
+          "group": "14实证/梁下黑色设备/绿色柔性接头与管箍",
+          "source_line": 1111,
+          "instance_index": 0,
+          "placement": [
+            8.96,
+            0.024,
+            4.145
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 190,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i327_1<->p434",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i327_1",
+          "declaration": "i327",
+          "group": "首层/梁架与管线",
+          "source_line": 845,
+          "instance_index": 1,
+          "placement": [
+            -1.74,
+            0.024,
+            4.145
+          ]
+        },
+        {
+          "id": "p434",
+          "declaration": "p434",
+          "group": "14实证/梁下黑色设备/绿色柔性接头与管箍",
+          "source_line": 1107,
+          "explicit_move": [
+            8.84,
+            0.024,
+            4.145
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 191,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i327_1<->p435",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i327_1",
+          "declaration": "i327",
+          "group": "首层/梁架与管线",
+          "source_line": 845,
+          "instance_index": 1,
+          "placement": [
+            -1.74,
+            0.024,
+            4.145
+          ]
+        },
+        {
+          "id": "p435",
+          "declaration": "p435",
+          "group": "14实证/梁下黑色设备/绿色柔性接头与管箍",
+          "source_line": 1110,
+          "explicit_move": [
+            8.72,
+            0.024,
+            4.145
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 192,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i327_2<->i434",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i327_2",
+          "declaration": "i327",
+          "group": "首层/梁架与管线",
+          "source_line": 845,
+          "instance_index": 2,
+          "placement": [
+            -1.74,
+            -5.306,
+            4.145
+          ]
+        },
+        {
+          "id": "i434",
+          "declaration": "i434",
+          "group": "14实证/梁下黑色设备/绿色柔性接头与管箍",
+          "source_line": 1108,
+          "instance_index": 0,
+          "placement": [
+            8.84,
+            -5.306,
+            4.145
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 193,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i327_2<->i435_1",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i327_2",
+          "declaration": "i327",
+          "group": "首层/梁架与管线",
+          "source_line": 845,
+          "instance_index": 2,
+          "placement": [
+            -1.74,
+            -5.306,
+            4.145
+          ]
+        },
+        {
+          "id": "i435_1",
+          "declaration": "i435",
+          "group": "14实证/梁下黑色设备/绿色柔性接头与管箍",
+          "source_line": 1111,
+          "instance_index": 1,
+          "placement": [
+            8.72,
+            -5.306,
+            4.145
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 194,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i327_2<->i435_2",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i327_2",
+          "declaration": "i327",
+          "group": "首层/梁架与管线",
+          "source_line": 845,
+          "instance_index": 2,
+          "placement": [
+            -1.74,
+            -5.306,
+            4.145
+          ]
+        },
+        {
+          "id": "i435_2",
+          "declaration": "i435",
+          "group": "14实证/梁下黑色设备/绿色柔性接头与管箍",
+          "source_line": 1111,
+          "instance_index": 2,
+          "placement": [
+            8.96,
+            -5.306,
+            4.145
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 195,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i330_1<->p327",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i330_1",
+          "declaration": "i330",
+          "group": "首层/梁架与管线",
+          "source_line": 854,
+          "instance_index": 1,
+          "placement": [
+            -5.37,
+            10.415,
+            4.326
+          ]
+        },
+        {
+          "id": "p327",
+          "declaration": "p327",
+          "group": "首层/梁架与管线",
+          "source_line": 844,
+          "explicit_move": [
+            -1.74,
+            10.684,
+            4.145
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 196,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i330_11<->p327",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i330_11",
+          "declaration": "i330",
+          "group": "首层/梁架与管线",
+          "source_line": 854,
+          "instance_index": 11,
+          "placement": [
+            1.41,
+            10.415,
+            4.326
+          ]
+        },
+        {
+          "id": "p327",
+          "declaration": "p327",
+          "group": "首层/梁架与管线",
+          "source_line": 844,
+          "explicit_move": [
+            -1.74,
+            10.684,
+            4.145
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 197,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i330_19<->p327",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i330_19",
+          "declaration": "i330",
+          "group": "首层/梁架与管线",
+          "source_line": 854,
+          "instance_index": 19,
+          "placement": [
+            6.96,
+            10.415,
+            4.326
+          ]
+        },
+        {
+          "id": "p327",
+          "declaration": "p327",
+          "group": "首层/梁架与管线",
+          "source_line": 844,
+          "explicit_move": [
+            -1.74,
+            10.684,
+            4.145
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 691,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i45_0<->p46",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i45_0",
+          "declaration": "i45",
+          "group": "楼上/前窗与挑台",
+          "source_line": 129,
+          "instance_index": 0,
+          "placement": [
+            -12.86,
+            -17.75,
+            7.57
+          ]
+        },
+        {
+          "id": "p46",
+          "declaration": "p46",
+          "group": "楼上/前窗与挑台",
+          "source_line": 131,
+          "explicit_move": [
+            -12.879,
+            -19.45,
+            7.57
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 692,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i45_0<->p47",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i45_0",
+          "declaration": "i45",
+          "group": "楼上/前窗与挑台",
+          "source_line": 129,
+          "instance_index": 0,
+          "placement": [
+            -12.86,
+            -17.75,
+            7.57
+          ]
+        },
+        {
+          "id": "p47",
+          "declaration": "p47",
+          "group": "楼上/前窗与挑台",
+          "source_line": 134,
+          "explicit_move": [
+            -12.018,
+            -19.45,
+            5.535
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 693,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i45_0<->p48",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i45_0",
+          "declaration": "i45",
+          "group": "楼上/前窗与挑台",
+          "source_line": 129,
+          "instance_index": 0,
+          "placement": [
+            -12.86,
+            -17.75,
+            7.57
+          ]
+        },
+        {
+          "id": "p48",
+          "declaration": "p48",
+          "group": "楼上/前窗与挑台",
+          "source_line": 137,
+          "explicit_move": [
+            -12.018,
+            -19.45,
+            9.44
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 694,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i45_0<->p50",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i45_0",
+          "declaration": "i45",
+          "group": "楼上/前窗与挑台",
+          "source_line": 129,
+          "instance_index": 0,
+          "placement": [
+            -12.86,
+            -17.75,
+            7.57
+          ]
+        },
+        {
+          "id": "p50",
+          "declaration": "p50",
+          "group": "楼上/前窗与挑台",
+          "source_line": 143,
+          "explicit_move": [
+            -12.018,
+            -19.45,
+            7.405
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 697,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i6_14<->p4",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i6_14",
+          "declaration": "i6",
+          "group": "首层/后部折梯",
+          "source_line": 14,
+          "instance_index": 14,
+          "placement": [
+            8.815,
+            13.97,
+            5.105
+          ]
+        },
+        {
+          "id": "p4",
+          "declaration": "p4",
+          "group": "楼上/女儿墙与屋面",
+          "source_line": 10,
+          "explicit_move": [
+            0,
+            1.72,
+            5.06
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 698,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i73_0<->i74_2",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i73_0",
+          "declaration": "i73",
+          "group": "楼上/压顶与排水",
+          "source_line": 189,
+          "instance_index": 0,
+          "placement": [
+            -13.139,
+            -1.78,
+            5.0745
+          ]
+        },
+        {
+          "id": "i74_2",
+          "declaration": "i74",
+          "group": "楼上/压顶与排水",
+          "source_line": 192,
+          "instance_index": 2,
+          "placement": [
+            -13.035,
+            -1.78,
+            1.39
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 699,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i73_0<->i74_3",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i73_0",
+          "declaration": "i73",
+          "group": "楼上/压顶与排水",
+          "source_line": 189,
+          "instance_index": 0,
+          "placement": [
+            -13.139,
+            -1.78,
+            5.0745
+          ]
+        },
+        {
+          "id": "i74_3",
+          "declaration": "i74",
+          "group": "楼上/压顶与排水",
+          "source_line": 192,
+          "instance_index": 3,
+          "placement": [
+            -13.035,
+            -1.78,
+            4.89
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 700,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i73_0<->i74_4",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i73_0",
+          "declaration": "i73",
+          "group": "楼上/压顶与排水",
+          "source_line": 189,
+          "instance_index": 0,
+          "placement": [
+            -13.139,
+            -1.78,
+            5.0745
+          ]
+        },
+        {
+          "id": "i74_4",
+          "declaration": "i74",
+          "group": "楼上/压顶与排水",
+          "source_line": 192,
+          "instance_index": 4,
+          "placement": [
+            -13.035,
+            -1.78,
+            8.99
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 701,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i73_0<->i75_3",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i73_0",
+          "declaration": "i73",
+          "group": "楼上/压顶与排水",
+          "source_line": 189,
+          "instance_index": 0,
+          "placement": [
+            -13.139,
+            -1.78,
+            5.0745
+          ]
+        },
+        {
+          "id": "i75_3",
+          "declaration": "i75",
+          "group": "楼上/压顶与排水",
+          "source_line": 195,
+          "instance_index": 3,
+          "placement": [
+            -13.084,
+            -0.355,
+            6.105
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 702,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i73_1<->i74_5",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i73_1",
+          "declaration": "i73",
+          "group": "楼上/压顶与排水",
+          "source_line": 189,
+          "instance_index": 1,
+          "placement": [
+            -13.139,
+            -14.84,
+            5.0745
+          ]
+        },
+        {
+          "id": "i74_5",
+          "declaration": "i74",
+          "group": "楼上/压顶与排水",
+          "source_line": 192,
+          "instance_index": 5,
+          "placement": [
+            -13.035,
+            -14.84,
+            1.39
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 703,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i73_1<->i74_6",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i73_1",
+          "declaration": "i73",
+          "group": "楼上/压顶与排水",
+          "source_line": 189,
+          "instance_index": 1,
+          "placement": [
+            -13.139,
+            -14.84,
+            5.0745
+          ]
+        },
+        {
+          "id": "i74_6",
+          "declaration": "i74",
+          "group": "楼上/压顶与排水",
+          "source_line": 192,
+          "instance_index": 6,
+          "placement": [
+            -13.035,
+            -14.84,
+            4.89
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 704,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i73_1<->i74_7",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i73_1",
+          "declaration": "i73",
+          "group": "楼上/压顶与排水",
+          "source_line": 189,
+          "instance_index": 1,
+          "placement": [
+            -13.139,
+            -14.84,
+            5.0745
+          ]
+        },
+        {
+          "id": "i74_7",
+          "declaration": "i74",
+          "group": "楼上/压顶与排水",
+          "source_line": 192,
+          "instance_index": 7,
+          "placement": [
+            -13.035,
+            -14.84,
+            8.99
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 706,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i74_0<->p4",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i74_0",
+          "declaration": "i74",
+          "group": "楼上/压顶与排水",
+          "source_line": 192,
+          "instance_index": 0,
+          "placement": [
+            -13.035,
+            16.24,
+            4.89
+          ]
+        },
+        {
+          "id": "p4",
+          "declaration": "p4",
+          "group": "楼上/女儿墙与屋面",
+          "source_line": 10,
+          "explicit_move": [
+            0,
+            1.72,
+            5.06
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 707,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i74_0<->p73",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i74_0",
+          "declaration": "i74",
+          "group": "楼上/压顶与排水",
+          "source_line": 192,
+          "instance_index": 0,
+          "placement": [
+            -13.035,
+            16.24,
+            4.89
+          ]
+        },
+        {
+          "id": "p73",
+          "declaration": "p73",
+          "group": "楼上/压顶与排水",
+          "source_line": 188,
+          "explicit_move": [
+            -13.139,
+            16.24,
+            5.0745
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 708,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i74_1<->p73",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i74_1",
+          "declaration": "i74",
+          "group": "楼上/压顶与排水",
+          "source_line": 192,
+          "instance_index": 1,
+          "placement": [
+            -13.035,
+            16.24,
+            8.99
+          ]
+        },
+        {
+          "id": "p73",
+          "declaration": "p73",
+          "group": "楼上/压顶与排水",
+          "source_line": 188,
+          "explicit_move": [
+            -13.139,
+            16.24,
+            5.0745
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 709,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i74_12<->p4",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i74_12",
+          "declaration": "i74",
+          "group": "楼上/压顶与排水",
+          "source_line": 192,
+          "instance_index": 12,
+          "placement": [
+            13.035,
+            -1.78,
+            4.89
+          ]
+        },
+        {
+          "id": "p4",
+          "declaration": "p4",
+          "group": "楼上/女儿墙与屋面",
+          "source_line": 10,
+          "explicit_move": [
+            0,
+            1.72,
+            5.06
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 710,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i74_15<->p4",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i74_15",
+          "declaration": "i74",
+          "group": "楼上/压顶与排水",
+          "source_line": 192,
+          "instance_index": 15,
+          "placement": [
+            13.035,
+            -14.84,
+            4.89
+          ]
+        },
+        {
+          "id": "p4",
+          "declaration": "p4",
+          "group": "楼上/女儿墙与屋面",
+          "source_line": 10,
+          "explicit_move": [
+            0,
+            1.72,
+            5.06
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 711,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i74_3<->p4",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i74_3",
+          "declaration": "i74",
+          "group": "楼上/压顶与排水",
+          "source_line": 192,
+          "instance_index": 3,
+          "placement": [
+            -13.035,
+            -1.78,
+            4.89
+          ]
+        },
+        {
+          "id": "p4",
+          "declaration": "p4",
+          "group": "楼上/女儿墙与屋面",
+          "source_line": 10,
+          "explicit_move": [
+            0,
+            1.72,
+            5.06
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 712,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i74_6<->p4",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i74_6",
+          "declaration": "i74",
+          "group": "楼上/压顶与排水",
+          "source_line": 192,
+          "instance_index": 6,
+          "placement": [
+            -13.035,
+            -14.84,
+            4.89
+          ]
+        },
+        {
+          "id": "p4",
+          "declaration": "p4",
+          "group": "楼上/女儿墙与屋面",
+          "source_line": 10,
+          "explicit_move": [
+            0,
+            1.72,
+            5.06
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 713,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i74_9<->p4",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i74_9",
+          "declaration": "i74",
+          "group": "楼上/压顶与排水",
+          "source_line": 192,
+          "instance_index": 9,
+          "placement": [
+            13.035,
+            16.24,
+            4.89
+          ]
+        },
+        {
+          "id": "p4",
+          "declaration": "p4",
+          "group": "楼上/女儿墙与屋面",
+          "source_line": 10,
+          "explicit_move": [
+            0,
+            1.72,
+            5.06
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 714,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "i7_14<->p4",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "i7_14",
+          "declaration": "i7",
+          "group": "首层/后部折梯",
+          "source_line": 17,
+          "instance_index": 14,
+          "placement": [
+            8.815,
+            13.845,
+            5.192
+          ]
+        },
+        {
+          "id": "p4",
+          "declaration": "p4",
+          "group": "楼上/女儿墙与屋面",
+          "source_line": 10,
+          "explicit_move": [
+            0,
+            1.72,
+            5.06
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 765,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "p114<->p83",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "p114",
+          "declaration": "p114",
+          "group": "入口实墙、双扇门与洗手台",
+          "source_line": 275,
+          "explicit_move": [
+            -6.225,
+            -16.06,
+            1.41
+          ]
+        },
+        {
+          "id": "p83",
+          "declaration": "p83",
+          "group": "首层/地坪",
+          "source_line": 215,
+          "explicit_move": [
+            0,
+            1.72,
+            0.122
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 766,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "p114<->p84",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "p114",
+          "declaration": "p114",
+          "group": "入口实墙、双扇门与洗手台",
+          "source_line": 275,
+          "explicit_move": [
+            -6.225,
+            -16.06,
+            1.41
+          ]
+        },
+        {
+          "id": "p84",
+          "declaration": "p84",
+          "group": "首层/地坪",
+          "source_line": 216,
+          "explicit_move": [
+            0,
+            -18.565,
+            0.122
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 770,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "p169<->p213",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "p169",
+          "declaration": "p169",
+          "group": "首层/侧窗与后墙",
+          "source_line": 388,
+          "explicit_move": [
+            -12.87,
+            18.685,
+            2.5585
+          ]
+        },
+        {
+          "id": "p213",
+          "declaration": "p213",
+          "group": "首层/侧窗与后墙",
+          "source_line": 519,
+          "explicit_move": [
+            -12.04,
+            19.405,
+            2.5585
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 771,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "p186<->p187",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "p186",
+          "declaration": "p186",
+          "group": "首层/侧窗与后墙",
+          "source_line": 439,
+          "explicit_move": [
+            -12.99,
+            12.246,
+            1.281
+          ]
+        },
+        {
+          "id": "p187",
+          "declaration": "p187",
+          "group": "首层/侧窗与后墙",
+          "source_line": 442,
+          "explicit_move": [
+            -12.936,
+            12.246,
+            0.98
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 773,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "p326<->p333",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "p326",
+          "declaration": "p326",
+          "group": "首层/梁架与管线",
+          "source_line": 841,
+          "explicit_move": [
+            0,
+            9.995,
+            4.6865
+          ]
+        },
+        {
+          "id": "p333",
+          "declaration": "p333",
+          "group": "取餐窗 · 铝合金窗扇、台面和标牌",
+          "source_line": 860,
+          "explicit_move": [
+            9.64,
+            9.995,
+            4.6865
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 778,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "p44<->p60",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "p44",
+          "declaration": "p44",
+          "group": "楼上/前窗与挑台",
+          "source_line": 125,
+          "explicit_move": [
+            -11.09,
+            -17.83,
+            5.06
+          ]
+        },
+        {
+          "id": "p60",
+          "declaration": "p60",
+          "group": "楼上/前窗与挑台",
+          "source_line": 165,
+          "explicit_move": [
+            -9.29,
+            -19.94,
+            5.72
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 779,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "p44<->p90",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "p44",
+          "declaration": "p44",
+          "group": "楼上/前窗与挑台",
+          "source_line": 125,
+          "explicit_move": [
+            -11.09,
+            -17.83,
+            5.06
+          ]
+        },
+        {
+          "id": "p90",
+          "declaration": "p90",
+          "group": "首层/门廊",
+          "source_line": 233,
+          "explicit_move": [
+            -11.76,
+            -19.38,
+            4.9085
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 782,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "p6<->p83",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "p6",
+          "declaration": "p6",
+          "group": "首层/后部折梯",
+          "source_line": 13,
+          "explicit_move": [
+            7.115,
+            13.97,
+            0.2697333
+          ]
+        },
+        {
+          "id": "p83",
+          "declaration": "p83",
+          "group": "首层/地坪",
+          "source_line": 215,
+          "explicit_move": [
+            0,
+            1.72,
+            0.122
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 783,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "p73<->p74",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "p73",
+          "declaration": "p73",
+          "group": "楼上/压顶与排水",
+          "source_line": 188,
+          "explicit_move": [
+            -13.139,
+            16.24,
+            5.0745
+          ]
+        },
+        {
+          "id": "p74",
+          "declaration": "p74",
+          "group": "楼上/压顶与排水",
+          "source_line": 191,
+          "explicit_move": [
+            -13.035,
+            16.24,
+            1.39
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 784,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "p73<->p75",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "p73",
+          "declaration": "p73",
+          "group": "楼上/压顶与排水",
+          "source_line": 188,
+          "explicit_move": [
+            -13.139,
+            16.24,
+            5.0745
+          ]
+        },
+        {
+          "id": "p75",
+          "declaration": "p75",
+          "group": "楼上/压顶与排水",
+          "source_line": 194,
+          "explicit_move": [
+            -13.084,
+            16.245,
+            6.105
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    },
+    {
+      "finding_index": 786,
+      "finding": {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "p87<->p91",
+        "severity": "warn"
+      },
+      "objects": [
+        {
+          "id": "p87",
+          "declaration": "p87",
+          "group": "首层/门廊",
+          "source_line": 224,
+          "explicit_move": [
+            -11.76,
+            -19.38,
+            2.552
+          ]
+        },
+        {
+          "id": "p91",
+          "declaration": "p91",
+          "group": "首层/门廊",
+          "source_line": 236,
+          "explicit_move": [
+            -11.76,
+            -17.6525,
+            4.76
+          ]
+        }
+      ],
+      "disposition": "unreviewed"
+    }
+  ],
+  "limits": [
+    "All mapped intersections remain unreviewed; mapping is not clearance certification.",
+    "CONTACT_CHECK_INCOMPLETE and all other original lint findings remain in this report.",
+    "Placements and explicit_move are source transforms, not surveyed positions or object centroids."
+  ]
+}

@@ -19,6 +19,8 @@
     "check:rebuild": "node src/verify-rebuild.mjs",
     "check:previews": "node src/verify-previews.mjs",
     "check:maintenance": "node src/check14.mjs",
+    "audit:geometry": "node src/audit-geometry.mjs",
+    "check:geometry:audit": "node src/check-geometry-audit.mjs",
     "prepare:capture": "node src/camera14/prepare-capture.mjs",
     "capture": "python src/camera14/capture.py --viewer .rebuild-check/bootstrap.html --output .camera-capture",
     "check:cameras": "node src/camera14/verify-cameras.mjs",

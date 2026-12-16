@@ -1,0 +1,2743 @@
+{
+  "schema": 1,
+  "date": "2026-12-16",
+  "geometry_version": 14,
+  "runtime_revision": 15,
+  "audit_revision": 16,
+  "tool_sha256": {
+    "src/geometry-audit.mjs": "f4342e9c4b7751888a2695641eb61afc07bcbb80734862038fdca365a546b609",
+    "src/audit-geometry.mjs": "5311a9851bc09d76a2927301c8b4e9db20b2c88915e014f747c58df5dd9d9e16",
+    "src/check-geometry-audit.mjs": "f42565695ac2654a7c6c7a6a78acb7c204444bdf16b8ccd96ffb0c734523445d"
+  },
+  "model_count": 51,
+  "models": [
+    {
+      "name": "Annex",
+      "source": "src/Annex.sculta",
+      "model": "models/Annex.glb",
+      "source_sha256": "1afc28867f369f97a022e6e9c627081168d3319102e83b3ab914c030d9402ff9",
+      "model_sha256": "ffa93969f5d2575176e0ecabb545f8fa49222f3c98015fb5f30863fb39ab176d",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 347,
+      "instances": 4738,
+      "warnings": {
+        "THIN_WALL": 75,
+        "EXTREME_ASPECT": 105,
+        "PART_INTERSECTION": 160,
+        "GRAZING_GAP": 6,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 160,
+      "group_pairs": [
+        {
+          "groups": [
+            "09 西配楼/教室与外廊",
+            "09 西配楼/教室与外廊"
+          ],
+          "count": 120
+        },
+        {
+          "groups": [
+            "北座/横廊",
+            "北座/横廊"
+          ],
+          "count": 30
+        },
+        {
+          "groups": [
+            "09 西配楼/侧接短廊",
+            "09 西配楼/侧接短廊"
+          ],
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "Auxiliary",
+      "source": "src/Auxiliary.sculta",
+      "model": "models/Auxiliary.glb",
+      "source_sha256": "038a81f0add691a4a3256cf2dea5030e774c652b14035ccd34b8dc63885c2f03",
+      "model_sha256": "3808b1b21a349dd7f6a0bafb29eaa2a5e93a33cee1839bfa9a9088515214ab1e",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 80,
+      "instances": 711,
+      "warnings": {
+        "THIN_WALL": 20,
+        "EXTREME_ASPECT": 26,
+        "PART_INTERSECTION": 804,
+        "GRAZING_GAP": 52
+      },
+      "mapped_intersections": 804,
+      "group_pairs": [
+        {
+          "groups": [
+            "18.3 配楼 · 影像补形",
+            "18.3 配楼 · 影像补形"
+          ],
+          "count": 412
+        },
+        {
+          "groups": [
+            "18.4 配楼 · 影像补形",
+            "18.4 配楼 · 影像补形"
+          ],
+          "count": 188
+        },
+        {
+          "groups": [
+            "18.2 配楼 · 影像补形",
+            "18.2 配楼 · 影像补形"
+          ],
+          "count": 100
+        },
+        {
+          "groups": [
+            "18.5 配楼 · 影像补形",
+            "18.5 配楼 · 影像补形"
+          ],
+          "count": 60
+        },
+        {
+          "groups": [
+            "18.6 配楼 · 影像补形",
+            "18.6 配楼 · 影像补形"
+          ],
+          "count": 44
+        }
+      ]
+    },
+    {
+      "name": "Block",
+      "source": "src/Block.sculta",
+      "model": "models/Block.glb",
+      "source_sha256": "45739aae852071e3d679620f315c08eb510cdf6d01d1be33ca2a7ccfc9a56279",
+      "model_sha256": "d331d3909632968fdcdcfce8cab55dc18dcd3cbec07e8bfabc8115e8c87a75dd",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 2504,
+      "instances": 22321,
+      "warnings": {
+        "EXTREME_ASPECT": 407,
+        "THIN_WALL": 312,
+        "PART_INTERSECTION": 420,
+        "GRAZING_GAP": 15,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 420,
+      "group_pairs": [
+        {
+          "groups": [
+            "转角楼/门厅",
+            "转角楼/门厅"
+          ],
+          "count": 240
+        },
+        {
+          "groups": [
+            "09 西配楼/教室与外廊",
+            "09 西配楼/教室与外廊"
+          ],
+          "count": 120
+        },
+        {
+          "groups": [
+            "本部/01 主楼/立面与屋顶",
+            "本部/01 主楼/立面与屋顶"
+          ],
+          "count": 58
+        },
+        {
+          "groups": [
+            "本部/01 主楼/教学层",
+            "本部/南楼/通行地面"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "本部/01 主楼/立面与屋顶",
+            "本部/南楼/通行地面"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Bridge",
+      "source": "src/Bridge.sculta",
+      "model": "models/Bridge.glb",
+      "source_sha256": "fa843be77026db8503cb47150f57668210d134fe8a3cf6c3707ac1ca0f7ee45f",
+      "model_sha256": "991441af6309cbc09360fd5e51f72ded2ba3485a3015440f00c9aecb0f160700",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 55,
+      "instances": 911,
+      "warnings": {
+        "THIN_WALL": 7,
+        "EXTREME_ASPECT": 9,
+        "PART_INTERSECTION": 2440,
+        "GRAZING_GAP": 114
+      },
+      "mapped_intersections": 2440,
+      "group_pairs": [
+        {
+          "groups": [
+            "24 柳叶大道天桥/弧顶",
+            "24 柳叶大道天桥/弧顶"
+          ],
+          "count": 1340
+        },
+        {
+          "groups": [
+            "24 柳叶大道天桥/梯道",
+            "24 柳叶大道天桥/梯道"
+          ],
+          "count": 732
+        },
+        {
+          "groups": [
+            "24 柳叶大道天桥/钢梁",
+            "24 柳叶大道天桥/钢梁"
+          ],
+          "count": 212
+        },
+        {
+          "groups": [
+            "24 柳叶大道天桥/弧顶",
+            "24 柳叶大道天桥/钢梁"
+          ],
+          "count": 124
+        },
+        {
+          "groups": [
+            "24 柳叶大道天桥/梯道",
+            "24 柳叶大道天桥/钢梁"
+          ],
+          "count": 32
+        }
+      ]
+    },
+    {
+      "name": "Bridges",
+      "source": "src/Bridges.sculta",
+      "model": "models/Bridges.glb",
+      "source_sha256": "7098f2fa25a682d139295036ac1e70f8a8833b5b0c47860ee5055469c989c05a",
+      "model_sha256": "d961ebd158bc3b8f9d32bdf81d93537680c268fd50a7f99216bf3058b9e3f118",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 486,
+      "instances": 9931,
+      "warnings": {
+        "THIN_WALL": 123,
+        "EXTREME_ASPECT": 171,
+        "PART_INTERSECTION": 254,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 254,
+      "group_pairs": [
+        {
+          "groups": [
+            "转角楼/门厅",
+            "转角楼/门厅"
+          ],
+          "count": 254
+        }
+      ]
+    },
+    {
+      "name": "Campus",
+      "source": "src/Campus.sculta",
+      "model": "models/Campus.glb",
+      "source_sha256": "658ae657c8635b29584bd8d5bdfe26f788414ca63be8959b97836e8a9361c5ba",
+      "model_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 2350,
+      "instances": 69271,
+      "warnings": {
+        "THIN_WALL": 679,
+        "EXTREME_ASPECT": 695,
+        "GRAZING_GAP": 2628,
+        "PART_INTERSECTION": 413,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 413,
+      "group_pairs": [
+        {
+          "groups": [
+            "32 场地/行道树",
+            "32 场地/行道树"
+          ],
+          "count": 257
+        },
+        {
+          "groups": [
+            "18.5 配楼 · 影像补形",
+            "18.5 配楼 · 影像补形"
+          ],
+          "count": 60
+        },
+        {
+          "groups": [
+            "18.6 配楼 · 影像补形",
+            "18.6 配楼 · 影像补形"
+          ],
+          "count": 42
+        },
+        {
+          "groups": [
+            "29 主楼内院/叠石和树丛",
+            "31 场地/边界"
+          ],
+          "count": 13
+        },
+        {
+          "groups": [
+            "31 场地/边界",
+            "市政/24 柳叶大道天桥/梯道"
+          ],
+          "count": 12
+        },
+        {
+          "groups": [
+            "31 场地/道路与铺装",
+            "31 场地/道路与铺装"
+          ],
+          "count": 5
+        },
+        {
+          "groups": [
+            "31 场地/边界",
+            "本部/01 主楼/立面与屋顶"
+          ],
+          "count": 4
+        },
+        {
+          "groups": [
+            "31 场地/边界",
+            "31 场地/边界"
+          ],
+          "count": 3
+        },
+        {
+          "groups": [
+            "09 西配楼/通行地面",
+            "31 场地/边界"
+          ],
+          "count": 2
+        },
+        {
+          "groups": [
+            "10 东配楼/通行地面",
+            "31 场地/边界"
+          ],
+          "count": 2
+        },
+        {
+          "groups": [
+            "31 场地/边界",
+            "转角楼/门厅"
+          ],
+          "count": 2
+        },
+        {
+          "groups": [
+            "26 躬行桥",
+            "31 场地/边界"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "27 日晷与奋进石",
+            "31 场地/边界"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "31 场地/边界",
+            "31 场地/道路与铺装"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "31 场地/边界",
+            "东回廊/外侧矩形间"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "31 场地/边界",
+            "东回廊/通行地面"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "31 场地/边界",
+            "东玻璃廊桥/通行地面"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "31 场地/边界",
+            "北座/横廊"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "31 场地/边界",
+            "本部/南楼/通行地面"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "31 场地/边界",
+            "西回廊/外侧矩形间"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "31 场地/边界",
+            "西回廊/通行地面"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "31 场地/边界",
+            "西玻璃廊桥/通行地面"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Chengyun",
+      "source": "src/Chengyun.sculta",
+      "model": "models/Chengyun.glb",
+      "source_sha256": "bc0c27c166fb8d6bf8c5838d36b807a2fef9920b21c7860da36c982e7ac789ba",
+      "model_sha256": "3b3096f4b58a14d4a4f6daf3c6b34bf29c7e8f2e3ca6e439cfaf958363abc85a",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 394,
+      "instances": 7548,
+      "warnings": {
+        "THIN_WALL": 42,
+        "EXTREME_ASPECT": 71,
+        "PART_INTERSECTION": 2469,
+        "GRAZING_GAP": 321,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 2469,
+      "group_pairs": [
+        {
+          "groups": [
+            "04 乘云楼/南翼/敞廊",
+            "04 乘云楼/南翼/敞廊"
+          ],
+          "count": 1094
+        },
+        {
+          "groups": [
+            "04 乘云楼/北翼/窗格与竖肋",
+            "04 乘云楼/北翼/窗格与竖肋"
+          ],
+          "count": 341
+        },
+        {
+          "groups": [
+            "04 乘云楼/北翼",
+            "04 乘云楼/北翼/窗格与竖肋"
+          ],
+          "count": 180
+        },
+        {
+          "groups": [
+            "04 乘云楼/南西塔",
+            "04 乘云楼/南西塔"
+          ],
+          "count": 152
+        },
+        {
+          "groups": [
+            "04 乘云楼/北西塔",
+            "04 乘云楼/北西塔"
+          ],
+          "count": 151
+        },
+        {
+          "groups": [
+            "04 乘云楼/南翼",
+            "04 乘云楼/南翼/敞廊"
+          ],
+          "count": 144
+        },
+        {
+          "groups": [
+            "04 乘云楼/南西塔/院侧窗",
+            "04 乘云楼/南西塔/院侧窗"
+          ],
+          "count": 127
+        },
+        {
+          "groups": [
+            "04 乘云楼/北西塔/院侧窗",
+            "04 乘云楼/北西塔/院侧窗"
+          ],
+          "count": 108
+        },
+        {
+          "groups": [
+            "04 乘云楼/北翼/屋顶开口",
+            "04 乘云楼/北翼/屋顶开口"
+          ],
+          "count": 80
+        },
+        {
+          "groups": [
+            "04 乘云楼/南翼/屋顶开口",
+            "04 乘云楼/南翼/屋顶开口"
+          ],
+          "count": 78
+        },
+        {
+          "groups": [
+            "04 乘云楼/南西塔",
+            "04 乘云楼/南西塔/院侧窗"
+          ],
+          "count": 7
+        },
+        {
+          "groups": [
+            "04 乘云楼/北西塔",
+            "04 乘云楼/北西塔/院侧窗"
+          ],
+          "count": 6
+        },
+        {
+          "groups": [
+            "04 乘云楼/庭院/圆池",
+            "04 乘云楼/庭院/铺地和柱列"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Circuit",
+      "source": "src/Circuit.sculta",
+      "model": "models/Circuit.glb",
+      "source_sha256": "d4b42adc1bed911bcb91c201742890672fc56e13b83188f92858a8c157ddacc5",
+      "model_sha256": "ec10e069157ec2e272ce1c7762fa19ed3ef6d42032a5003dc9f5d82417cdd2f7",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 380,
+      "instances": 2201,
+      "warnings": {
+        "THIN_WALL": 102,
+        "EXTREME_ASPECT": 157,
+        "GRAZING_GAP": 243,
+        "PART_INTERSECTION": 249,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 249,
+      "group_pairs": [
+        {
+          "groups": [
+            "西玻璃廊桥/银框玻璃",
+            "西玻璃廊桥/银框玻璃"
+          ],
+          "count": 56
+        },
+        {
+          "groups": [
+            "西玻璃廊桥/白砖框架",
+            "西玻璃廊桥/白砖框架"
+          ],
+          "count": 50
+        },
+        {
+          "groups": [
+            "北座/横廊",
+            "北座/横廊"
+          ],
+          "count": 48
+        },
+        {
+          "groups": [
+            "转角楼/门厅",
+            "转角楼/门厅"
+          ],
+          "count": 41
+        },
+        {
+          "groups": [
+            "本部/01 主楼/教学层",
+            "本部/01 主楼/教学层"
+          ],
+          "count": 31
+        },
+        {
+          "groups": [
+            "本部/01 主楼/立面与屋顶",
+            "本部/南楼/通行地面"
+          ],
+          "count": 7
+        },
+        {
+          "groups": [
+            "本部/南楼/教室和门洞",
+            "本部/南楼/教室和门洞"
+          ],
+          "count": 6
+        },
+        {
+          "groups": [
+            "本部/南楼/两侧通道",
+            "本部/南楼/两侧通道"
+          ],
+          "count": 5
+        },
+        {
+          "groups": [
+            "本部/01 主楼/教学层",
+            "本部/南楼/通行地面"
+          ],
+          "count": 4
+        },
+        {
+          "groups": [
+            "本部/01 主楼/立面与屋顶",
+            "本部/南楼/两侧通道"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Corridor",
+      "source": "src/Corridor.sculta",
+      "model": "models/Corridor.glb",
+      "source_sha256": "37b3c8452057a5ee611bdbf330e4857bfe11e30b8b24c0e406cca543fb8e534d",
+      "model_sha256": "6bd769055a6f79748b15714c72ccf0454fd00fcaaff9fd2267f72e33cae9446d",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 83,
+      "instances": 117,
+      "warnings": {
+        "THIN_WALL": 12,
+        "EXTREME_ASPECT": 6,
+        "PART_INTERSECTION": 227,
+        "GRAZING_GAP": 30
+      },
+      "mapped_intersections": 227,
+      "group_pairs": [
+        {
+          "groups": [
+            "教室/走廊侧",
+            "教室/走廊侧"
+          ],
+          "count": 197
+        },
+        {
+          "groups": [
+            "教室/地面",
+            "教室/地面"
+          ],
+          "count": 26
+        },
+        {
+          "groups": [
+            "教室/顶面",
+            "教室/顶面"
+          ],
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "Court",
+      "source": "src/Court.sculta",
+      "model": "models/Court.glb",
+      "source_sha256": "ab6214ca1414e8b03c1e3955bb3527963b4a96aba616591efc15fbfd191fa2d3",
+      "model_sha256": "2fc91b0a9987ecb1413bf3daf0650468c533a24e84c078733ea6d87532f221c5",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 1006,
+      "instances": 462,
+      "warnings": {
+        "THIN_WALL": 91,
+        "EXTREME_ASPECT": 106,
+        "PART_INTERSECTION": 771,
+        "GRAZING_GAP": 1,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 771,
+      "group_pairs": [
+        {
+          "groups": [
+            "29 主楼内院/花岗岩栏板",
+            "29 主楼内院/花岗岩栏板"
+          ],
+          "count": 243
+        },
+        {
+          "groups": [
+            "29 主楼内院/树池与绿篱",
+            "29 主楼内院/树池与绿篱"
+          ],
+          "count": 141
+        },
+        {
+          "groups": [
+            "29 主楼内院/栈桥/交叉护栏",
+            "29 主楼内院/栈桥/交叉护栏"
+          ],
+          "count": 103
+        },
+        {
+          "groups": [
+            "29 主楼内院/叠石和树丛",
+            "29 主楼内院/叠石和树丛"
+          ],
+          "count": 52
+        },
+        {
+          "groups": [
+            "29 主楼内院/题刻与基座",
+            "29 主楼内院/题刻与基座"
+          ],
+          "count": 41
+        },
+        {
+          "groups": [
+            "29 主楼内院/叠石和树丛",
+            "29 主楼内院/圆池"
+          ],
+          "count": 39
+        },
+        {
+          "groups": [
+            "29 主楼内院/圆池",
+            "29 主楼内院/送考布置"
+          ],
+          "count": 24
+        },
+        {
+          "groups": [
+            "29 主楼内院/圆池",
+            "29 主楼内院/栈桥/交叉护栏"
+          ],
+          "count": 20
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/石衣",
+            "29 主楼内院/屈原石像/面容与冠髻"
+          ],
+          "count": 20
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/石衣",
+            "29 主楼内院/屈原石像/衣襟与广袖"
+          ],
+          "count": 15
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/面容与冠髻",
+            "29 主楼内院/屈原石像/面容与冠髻"
+          ],
+          "count": 12
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/衣襟与广袖",
+            "29 主楼内院/屈原石像/衣襟与广袖"
+          ],
+          "count": 11
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/左手书卷与右手",
+            "29 主楼内院/屈原石像/石衣"
+          ],
+          "count": 10
+        },
+        {
+          "groups": [
+            "29 主楼内院/送考布置",
+            "29 主楼内院/送考布置"
+          ],
+          "count": 8
+        },
+        {
+          "groups": [
+            "29 主楼内院/圆池",
+            "29 主楼内院/栈桥/通行地面"
+          ],
+          "count": 7
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/左手书卷与右手",
+            "29 主楼内院/屈原石像/左手书卷与右手"
+          ],
+          "count": 7
+        },
+        {
+          "groups": [
+            "29 主楼内院/栈桥/交叉护栏",
+            "29 主楼内院/花岗岩栏板"
+          ],
+          "count": 4
+        },
+        {
+          "groups": [
+            "29 主楼内院/栈桥/通行地面",
+            "29 主楼内院/花岗岩栏板"
+          ],
+          "count": 4
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/左手书卷与右手",
+            "29 主楼内院/屈原石像/衣襟与广袖"
+          ],
+          "count": 2
+        },
+        {
+          "groups": [
+            "29 主楼内院/栈桥/交叉护栏",
+            "29 主楼内院/栈桥/通行地面"
+          ],
+          "count": 2
+        },
+        {
+          "groups": [
+            "29 主楼内院/栈桥/交叉护栏",
+            "29 主楼内院/题刻与基座"
+          ],
+          "count": 2
+        },
+        {
+          "groups": [
+            "29 主楼内院/送考布置",
+            "29 主楼内院/题刻与基座"
+          ],
+          "count": 2
+        },
+        {
+          "groups": [
+            "29 主楼内院/圆池",
+            "29 主楼内院/题刻与基座"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "29 主楼内院/栈桥/通行地面",
+            "29 主楼内院/通行地面"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Dining",
+      "source": "src/Dining.sculta",
+      "model": "models/Dining.glb",
+      "source_sha256": "d4010a589c1db30dc1e385e9982867cbbe82c1e63e3bfa0eb99480ec8de9fb5e",
+      "model_sha256": "e61bb316733f31c30e9f8efeec6489db8449750d829422f97f261951c4fb1c3d",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 443,
+      "instances": 5819,
+      "warnings": {
+        "THIN_WALL": 52,
+        "EXTREME_ASPECT": 82,
+        "PART_INTERSECTION": 78,
+        "GRAZING_GAP": 575,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 78,
+      "group_pairs": [
+        {
+          "groups": [
+            "首层/侧窗与后墙",
+            "首层/侧窗与后墙"
+          ],
+          "count": 25
+        },
+        {
+          "groups": [
+            "楼上/压顶与排水",
+            "楼上/压顶与排水"
+          ],
+          "count": 11
+        },
+        {
+          "groups": [
+            "入口实墙、双扇门与洗手台",
+            "首层/地坪"
+          ],
+          "count": 8
+        },
+        {
+          "groups": [
+            "14实证/梁下黑色设备/绿色柔性接头与管箍",
+            "首层/梁架与管线"
+          ],
+          "count": 6
+        },
+        {
+          "groups": [
+            "楼上/压顶与排水",
+            "楼上/女儿墙与屋面"
+          ],
+          "count": 6
+        },
+        {
+          "groups": [
+            "首层/梁架与管线",
+            "首层/梁架与管线"
+          ],
+          "count": 6
+        },
+        {
+          "groups": [
+            "取餐窗 · 铝合金窗扇、台面和标牌",
+            "首层/梁架与管线"
+          ],
+          "count": 5
+        },
+        {
+          "groups": [
+            "楼上/前窗与挑台",
+            "楼上/前窗与挑台"
+          ],
+          "count": 5
+        },
+        {
+          "groups": [
+            "楼上/女儿墙与屋面",
+            "首层/后部折梯"
+          ],
+          "count": 2
+        },
+        {
+          "groups": [
+            "入口实墙、双扇门与洗手台",
+            "首层/侧窗与后墙"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "楼上/前窗与挑台",
+            "首层/门廊"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "首层/后部折梯",
+            "首层/地坪"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "首层/门廊",
+            "首层/门廊"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "DiningCeiling14",
+      "source": "src/DiningCeiling14.sculta",
+      "model": "models/DiningCeiling14.glb",
+      "source_sha256": "7817e085255894f49385e646b340e7a98eb15345964c6c4e8adbaa2ceacd0f83",
+      "model_sha256": "8c221e80d4c23c2f6326d6b0953ff13d17bed57f0814f1d763291af1bb7a27b6",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 104,
+      "instances": 1368,
+      "warnings": {
+        "EXTREME_ASPECT": 8,
+        "THIN_WALL": 4,
+        "PART_INTERSECTION": 123
+      },
+      "mapped_intersections": 123,
+      "group_pairs": [
+        {
+          "groups": [
+            "首层/梁架与管线",
+            "首层/梁架与管线"
+          ],
+          "count": 57
+        },
+        {
+          "groups": [
+            "首层/柱网与文明标牌",
+            "首层/柱网与文明标牌"
+          ],
+          "count": 54
+        },
+        {
+          "groups": [
+            "14实证/梁下黑色设备/绿色柔性接头与管箍",
+            "首层/梁架与管线"
+          ],
+          "count": 12
+        }
+      ]
+    },
+    {
+      "name": "DiningDetail",
+      "source": "src/DiningDetail.sculta",
+      "model": "models/DiningDetail.glb",
+      "source_sha256": "61f5e832c3ac592223938ac266efeb79a0ba76a4fe448a0ae923d5d608c13b64",
+      "model_sha256": "76211f1cfb39411c5fed25d8d1a91fab1cd6a22511e05d1f3131522247c70ff5",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 120,
+      "instances": 361,
+      "warnings": {
+        "THIN_WALL": 19,
+        "EXTREME_ASPECT": 19,
+        "GRAZING_GAP": 56,
+        "PART_INTERSECTION": 32
+      },
+      "mapped_intersections": 32,
+      "group_pairs": [
+        {
+          "groups": [
+            "取餐窗 · 铝合金窗扇、台面和标牌",
+            "取餐窗 · 铝合金窗扇、台面和标牌"
+          ],
+          "count": 24
+        },
+        {
+          "groups": [
+            "首层/柱网与文明标牌",
+            "首层/柱网与文明标牌"
+          ],
+          "count": 6
+        },
+        {
+          "groups": [
+            "取餐窗 · 铝合金窗扇、台面和标牌",
+            "窗后"
+          ],
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "DiningOpen",
+      "source": "src/DiningOpen.sculta",
+      "model": "models/DiningOpen.glb",
+      "source_sha256": "b2e4ab0992d0a96d94e5e3a4b0d984295ee76a709ae7dc23ba65920cd815de3a",
+      "model_sha256": "58996115ce4e8a4aa49a66f39e110f1059f51ffb29d4c5b325855797159a529b",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 263,
+      "instances": 4284,
+      "warnings": {
+        "THIN_WALL": 32,
+        "EXTREME_ASPECT": 44,
+        "GRAZING_GAP": 527,
+        "PART_INTERSECTION": 311,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 311,
+      "group_pairs": [
+        {
+          "groups": [
+            "首层/后部折梯",
+            "首层/后部折梯"
+          ],
+          "count": 92
+        },
+        {
+          "groups": [
+            "首层/梁架与管线",
+            "首层/梁架与管线"
+          ],
+          "count": 79
+        },
+        {
+          "groups": [
+            "取餐窗 · 铝合金窗扇、台面和标牌",
+            "取餐窗 · 铝合金窗扇、台面和标牌"
+          ],
+          "count": 67
+        },
+        {
+          "groups": [
+            "首层/柱网与文明标牌",
+            "首层/柱网与文明标牌"
+          ],
+          "count": 36
+        },
+        {
+          "groups": [
+            "取餐窗 · 铝合金窗扇、台面和标牌",
+            "首层/梁架与管线"
+          ],
+          "count": 17
+        },
+        {
+          "groups": [
+            "首层/侧窗与后墙",
+            "首层/侧窗与后墙"
+          ],
+          "count": 13
+        },
+        {
+          "groups": [
+            "14实证/梁下黑色设备/绿色柔性接头与管箍",
+            "首层/梁架与管线"
+          ],
+          "count": 4
+        },
+        {
+          "groups": [
+            "不锈钢餐桌",
+            "首层/后部折梯"
+          ],
+          "count": 2
+        },
+        {
+          "groups": [
+            "首层/后部折梯",
+            "首层/地坪"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Dorm",
+      "source": "src/Dorm.sculta",
+      "model": "models/Dorm.glb",
+      "source_sha256": "c1aa45b3ccd6e901da2b05977a098311be4ac732b77d4d43d1f028d6fe45660e",
+      "model_sha256": "d338c297cd47c55cd54e0ec50b9a2ea75b9024e90e304ebc6198a56e37d388fa",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 60,
+      "instances": 1236,
+      "warnings": {
+        "EXTREME_ASPECT": 18,
+        "THIN_WALL": 12
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "Emblem",
+      "source": "src/Emblem.sculta",
+      "model": "models/Emblem.glb",
+      "source_sha256": "8bea7a98f266d0c8b1cd07ce399843f56af8fd3d5c45972adb60d9eb5f488b53",
+      "model_sha256": "f512d6c52f13079052aa12ff0fa7af22fc09cc0a4b86146dbf12579948d42fa8",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 82,
+      "instances": 0,
+      "warnings": {},
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "Fold",
+      "source": "src/Fold.sculta",
+      "model": "models/Fold.glb",
+      "source_sha256": "8d5f22c00925badad775634cf96722532a2e90e2cae9f5ba8cef5de33117779e",
+      "model_sha256": "02827d075ddda1bdc2cf3d155c670e640c1382b739fcd701d9334cc2103524b3",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 90,
+      "instances": 37,
+      "warnings": {
+        "THIN_WALL": 8,
+        "EXTREME_ASPECT": 9,
+        "GRAZING_GAP": 1
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "FourStairs",
+      "source": "src/FourStairs.sculta",
+      "model": "models/FourStairs.glb",
+      "source_sha256": "d38a554b1a89c2d0ca37364301bfa5f84ecba46cec41eed521320c0c99f95802",
+      "model_sha256": "aefc316dbd3bf695d2b6a425e17c211208b5c53a950314dd61209fd6d3f52fa2",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 106,
+      "instances": 702,
+      "warnings": {
+        "THIN_WALL": 79,
+        "EXTREME_ASPECT": 67,
+        "GRAZING_GAP": 144
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "FrontLinks",
+      "source": "src/FrontLinks.sculta",
+      "model": "models/FrontLinks.glb",
+      "source_sha256": "d4afa27ca96fce991af763f8dbce44cf4d2177a4a2f86bcd3a0206ddf4345b01",
+      "model_sha256": "60604947f443d3797dad1e2d8a03c126d4b3a696360812b51fb322dc5a061b04",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 80,
+      "instances": 678,
+      "warnings": {
+        "THIN_WALL": 8,
+        "EXTREME_ASPECT": 8
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "FrontStairDetail",
+      "source": "src/FrontStairDetail.sculta",
+      "model": "models/FrontStairDetail.glb",
+      "source_sha256": "9c84dfce3ac0a961c4913a7f7a458664ce3bcb8c9a97336e60858284e427c89d",
+      "model_sha256": "547a360c0bd48683118a8dc224b72341463c5cc0d9e5b0319553e3045480267a",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 28,
+      "instances": 242,
+      "warnings": {
+        "THIN_WALL": 15,
+        "EXTREME_ASPECT": 11,
+        "GRAZING_GAP": 56
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "Gallery",
+      "source": "src/Gallery.sculta",
+      "model": "models/Gallery.glb",
+      "source_sha256": "5915351085a414aaece28d6b31b8c3d3f5fdeae0783f4949ddd0d9bf81bdc15f",
+      "model_sha256": "b3eba8aee6e9b5c8fc9ecb9dcfa162d1c06d74434f793faa34c9892495f9bd2d",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 310,
+      "instances": 3612,
+      "warnings": {
+        "THIN_WALL": 18,
+        "EXTREME_ASPECT": 23,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "Gate",
+      "source": "src/Gate.sculta",
+      "model": "models/Gate.glb",
+      "source_sha256": "969ef167020f9d74321be08842328296aab94df2da79ab7d18dd92b2b5dbf1a1",
+      "model_sha256": "54378a3072179901499588fc8191c97ba458526f72f784c451430e2bec82329f",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 312,
+      "instances": 749,
+      "warnings": {
+        "THIN_WALL": 164,
+        "EXTREME_ASPECT": 97,
+        "PART_INTERSECTION": 699,
+        "GRAZING_GAP": 82
+      },
+      "mapped_intersections": 699,
+      "group_pairs": [
+        {
+          "groups": [
+            "23 南门/圆柱分格与侧窗",
+            "23 南门/圆柱分格与侧窗"
+          ],
+          "count": 207
+        },
+        {
+          "groups": [
+            "23 南门/Z形通长门楣",
+            "23 南门/雨棚板缝与灯具"
+          ],
+          "count": 134
+        },
+        {
+          "groups": [
+            "23 南门/蓝色球冠",
+            "23 南门/蓝色球冠"
+          ],
+          "count": 113
+        },
+        {
+          "groups": [
+            "23 南门/西翼弧窗",
+            "23 南门/西翼弧窗"
+          ],
+          "count": 70
+        },
+        {
+          "groups": [
+            "23 南门/东翼通高弧窗",
+            "23 南门/东翼通高弧窗"
+          ],
+          "count": 60
+        },
+        {
+          "groups": [
+            "23 南门/平台栏杆",
+            "23 南门/平台栏杆"
+          ],
+          "count": 54
+        },
+        {
+          "groups": [
+            "23 南门/Z形通长门楣",
+            "23 南门/圆柱分格与侧窗"
+          ],
+          "count": 11
+        },
+        {
+          "groups": [
+            "23 南门/圆柱分格与侧窗",
+            "23 南门/蓝色球冠"
+          ],
+          "count": 11
+        },
+        {
+          "groups": [
+            "23 南门/Z形通长门楣",
+            "23 南门/西翼弧窗"
+          ],
+          "count": 10
+        },
+        {
+          "groups": [
+            "23 南门/圆柱分格与侧窗",
+            "23 南门/深色格栅门"
+          ],
+          "count": 10
+        },
+        {
+          "groups": [
+            "23 南门/Z形通长门楣",
+            "23 南门/金字/背架"
+          ],
+          "count": 3
+        },
+        {
+          "groups": [
+            "23 南门/屋面压边",
+            "23 南门/金字/背架"
+          ],
+          "count": 3
+        },
+        {
+          "groups": [
+            "23 南门/屋面压边",
+            "23 南门/题签残存笔画"
+          ],
+          "count": 3
+        },
+        {
+          "groups": [
+            "23 南门/Z形通长门楣",
+            "23 南门/东翼通高弧窗"
+          ],
+          "count": 2
+        },
+        {
+          "groups": [
+            "23 南门/Z形通长门楣",
+            "23 南门/折角包边"
+          ],
+          "count": 2
+        },
+        {
+          "groups": [
+            "23 南门/Z形通长门楣",
+            "23 南门/金字/常"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "23 南门/东翼通高弧窗",
+            "23 南门/深色格栅门"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "23 南门/圆柱分格与侧窗",
+            "23 南门/屋面压边"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "23 南门/圆柱分格与侧窗",
+            "23 南门/雨棚板缝与灯具"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "23 南门/屋面压边",
+            "23 南门/金字/常"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "23 南门/深色格栅门",
+            "23 南门/西翼弧窗"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "source": "src/Gym.sculta",
+      "model": "models/Gym.glb",
+      "source_sha256": "7c3f776f3423bad35ce06f955eba1054e36672cbb5bc3e69728e85478b5079fc",
+      "model_sha256": "7d0d0562217eb59d6f22040b74f5554afa4f5bad9ee9fcc26067d2f4dcefd4e7",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 533,
+      "instances": 10138,
+      "warnings": {
+        "THIN_WALL": 132,
+        "EXTREME_ASPECT": 169,
+        "GRAZING_GAP": 102,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "GymOpen",
+      "source": "src/GymOpen.sculta",
+      "model": "models/GymOpen.glb",
+      "source_sha256": "8298768efa3b89ed8cd5cf061c6735706a9cd3ed2713ee13fab177a4ae36887e",
+      "model_sha256": "a00b4ef2e18a982ff2976bd6e06067a38790d5f6a3aec6571fc760f24944d701",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 373,
+      "instances": 3952,
+      "warnings": {
+        "THIN_WALL": 63,
+        "EXTREME_ASPECT": 98,
+        "GRAZING_GAP": 130,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "GymRoof",
+      "source": "src/GymRoof.sculta",
+      "model": "models/GymRoof.glb",
+      "source_sha256": "6d50585c408e9bf4f0cc1f54b88e80c58bae9fba60e9aaeb2071fe0066e56685",
+      "model_sha256": "8f537c56beac01ccc90f71724fffbd942fb85c99506f56c1a3afda126499a565",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 14,
+      "instances": 1613,
+      "warnings": {
+        "THIN_WALL": 2,
+        "EXTREME_ASPECT": 2
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "JointTable",
+      "source": "src/JointTable.sculta",
+      "model": "models/JointTable.glb",
+      "source_sha256": "f60d50dad983904679b649e2d5234596a79fed4087c8b84fd4e4210036a26b5d",
+      "model_sha256": "5e3723097790fe1da5b1c8c2fbd20b3074a0e5d4e07a54ca18c4ee06c9667f38",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 10,
+      "instances": 12,
+      "warnings": {},
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "JointWindow",
+      "source": "src/JointWindow.sculta",
+      "model": "models/JointWindow.glb",
+      "source_sha256": "3ba498ad00b4f7777094f93630fbcf11f5da3ace4e0bc4a85af8ec132b94f9a5",
+      "model_sha256": "e00a25839e382ea3e09db6d4e8d7536dcf13a6e4f1a3fb9e8d93a7955775a015",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 4,
+      "instances": 21,
+      "warnings": {},
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "Library",
+      "source": "src/Library.sculta",
+      "model": "models/Library.glb",
+      "source_sha256": "8e4003f56ce63317f338f182d740817b7f9b625272fe5e2ed6975361c0e039d2",
+      "model_sha256": "7944bfe9bb044786195d8016a88a5133adf1ec5c1cd0f42772f434d0a9989b96",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 253,
+      "instances": 935,
+      "warnings": {
+        "THIN_WALL": 15,
+        "EXTREME_ASPECT": 9,
+        "GRAZING_GAP": 1111
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "Main",
+      "source": "src/Main.sculta",
+      "model": "models/Main.glb",
+      "source_sha256": "2d5030b07b99223799be016a92944ab2dd46b13bc82d225356bca0dc0a8b22e5",
+      "model_sha256": "cde107801f1a4236a1c2a55134c0e336660e72f2b0bebfafbfca00475b05d8d1",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 913,
+      "instances": 10775,
+      "warnings": {
+        "EXTREME_ASPECT": 113,
+        "THIN_WALL": 88,
+        "PART_INTERSECTION": 224,
+        "GRAZING_GAP": 909,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 224,
+      "group_pairs": [
+        {
+          "groups": [
+            "01 主楼/立面与屋顶",
+            "南楼/通行地面"
+          ],
+          "count": 85
+        },
+        {
+          "groups": [
+            "01 主楼/立面与屋顶",
+            "01 主楼/立面与屋顶"
+          ],
+          "count": 59
+        },
+        {
+          "groups": [
+            "01 主楼/教学层",
+            "南楼/通行地面"
+          ],
+          "count": 28
+        },
+        {
+          "groups": [
+            "01 主楼/底层",
+            "南楼/通行地面"
+          ],
+          "count": 24
+        },
+        {
+          "groups": [
+            "南楼/两侧通道",
+            "南楼/通行地面"
+          ],
+          "count": 23
+        },
+        {
+          "groups": [
+            "01 主楼/立面与屋顶",
+            "南楼/两侧通道"
+          ],
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "North",
+      "source": "src/North.sculta",
+      "model": "models/North.glb",
+      "source_sha256": "5b5195cdba6d028c21745308b03c1e9ba745d35e482380e0e7beec6860691b83",
+      "model_sha256": "dc8d244331ba62eaf75cc4e0d57502135f244612b253b44c5b1e95a91d97e45b",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 248,
+      "instances": 3585,
+      "warnings": {
+        "THIN_WALL": 65,
+        "EXTREME_ASPECT": 87,
+        "PART_INTERSECTION": 54,
+        "GRAZING_GAP": 101,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 54,
+      "group_pairs": [
+        {
+          "groups": [
+            "北座/横廊",
+            "北座/横廊"
+          ],
+          "count": 54
+        }
+      ]
+    },
+    {
+      "name": "NorthCourt",
+      "source": "src/NorthCourt.sculta",
+      "model": "models/NorthCourt.glb",
+      "source_sha256": "dc6f08b185a8cfc28d89380ebe1a807afa98f53b5d9044e7719a45c4d12aa70a",
+      "model_sha256": "ee382986bb0e943bb72260f445327b15a0fb7c183be3f8d4baba3681d3fda173",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 45,
+      "instances": 1471,
+      "warnings": {
+        "THIN_WALL": 12,
+        "EXTREME_ASPECT": 20
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "Office",
+      "source": "src/Office.sculta",
+      "model": "models/Office.glb",
+      "source_sha256": "d4de3ebe002a93aff732f26def52f7615711ae7906a843a83578cd4e5770933a",
+      "model_sha256": "449f5470b61d684f4a68beef6227679fcfe2c7e48400c8cd5b4bfd259061eeca",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 260,
+      "instances": 909,
+      "warnings": {
+        "THIN_WALL": 20,
+        "EXTREME_ASPECT": 16,
+        "GRAZING_GAP": 1141
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "Pavilion",
+      "source": "src/Pavilion.sculta",
+      "model": "models/Pavilion.glb",
+      "source_sha256": "1eedbc095c8ddb75ba8704353f8fa565d04f702cb9d1d31bb743b0d1b07e7107",
+      "model_sha256": "9feaac0c07cc86983d879a4e104b013d01734b1320ea0fa91b96328a30fcf2a7",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 270,
+      "instances": 278,
+      "warnings": {
+        "EXTREME_ASPECT": 3,
+        "GRAZING_GAP": 119,
+        "PART_INTERSECTION": 2725,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 2725,
+      "group_pairs": [
+        {
+          "groups": [
+            "25 亭榭",
+            "25 亭榭"
+          ],
+          "count": 2725
+        }
+      ]
+    },
+    {
+      "name": "Poet",
+      "source": "src/Poet.sculta",
+      "model": "models/Poet.glb",
+      "source_sha256": "b8a5a898843e5f45d952fbae4a93cb883800a230af69fa455dc9f79f418174df",
+      "model_sha256": "4f593367e54052828834e3b6b949e1c6ee88a8795562d5cd0076dbd1d1a96b7a",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 77,
+      "instances": 51,
+      "warnings": {
+        "PART_INTERSECTION": 146
+      },
+      "mapped_intersections": 146,
+      "group_pairs": [
+        {
+          "groups": [
+            "29 主楼内院/题刻与基座",
+            "29 主楼内院/题刻与基座"
+          ],
+          "count": 41
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/左手书卷与右手",
+            "29 主楼内院/屈原石像/左手书卷与右手"
+          ],
+          "count": 30
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/石衣",
+            "29 主楼内院/屈原石像/面容与冠髻"
+          ],
+          "count": 20
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/石衣",
+            "29 主楼内院/屈原石像/衣襟与广袖"
+          ],
+          "count": 15
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/面容与冠髻",
+            "29 主楼内院/屈原石像/面容与冠髻"
+          ],
+          "count": 13
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/衣襟与广袖",
+            "29 主楼内院/屈原石像/衣襟与广袖"
+          ],
+          "count": 12
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/左手书卷与右手",
+            "29 主楼内院/屈原石像/石衣"
+          ],
+          "count": 10
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/左手书卷与右手",
+            "29 主楼内院/屈原石像/衣襟与广袖"
+          ],
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "Pond",
+      "source": "src/Pond.sculta",
+      "model": "models/Pond.glb",
+      "source_sha256": "91b71f630cb1e55cdb7d7bdc84af5f80469a76030db06ca4d7d94e67484b1006",
+      "model_sha256": "7d73ba698945541795cab12c456c1754419396a38bb4ab9a000b0cece416a7df",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 912,
+      "instances": 283,
+      "warnings": {
+        "THIN_WALL": 6,
+        "EXTREME_ASPECT": 21,
+        "PART_INTERSECTION": 1054
+      },
+      "mapped_intersections": 1054,
+      "group_pairs": [
+        {
+          "groups": [
+            "29 主楼内院/花岗岩栏板",
+            "29 主楼内院/花岗岩栏板"
+          ],
+          "count": 480
+        },
+        {
+          "groups": [
+            "29 主楼内院/栈桥/交叉护栏",
+            "29 主楼内院/栈桥/交叉护栏"
+          ],
+          "count": 206
+        },
+        {
+          "groups": [
+            "29 主楼内院/叠石和树丛",
+            "29 主楼内院/叠石和树丛"
+          ],
+          "count": 97
+        },
+        {
+          "groups": [
+            "29 主楼内院/题刻与基座",
+            "29 主楼内院/题刻与基座"
+          ],
+          "count": 41
+        },
+        {
+          "groups": [
+            "29 主楼内院/叠石和树丛",
+            "29 主楼内院/圆池"
+          ],
+          "count": 39
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/左手书卷与右手",
+            "29 主楼内院/屈原石像/左手书卷与右手"
+          ],
+          "count": 30
+        },
+        {
+          "groups": [
+            "29 主楼内院/圆池",
+            "29 主楼内院/送考布置"
+          ],
+          "count": 24
+        },
+        {
+          "groups": [
+            "29 主楼内院/圆池",
+            "29 主楼内院/栈桥/交叉护栏"
+          ],
+          "count": 20
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/石衣",
+            "29 主楼内院/屈原石像/面容与冠髻"
+          ],
+          "count": 20
+        },
+        {
+          "groups": [
+            "29 主楼内院/送考布置",
+            "29 主楼内院/送考布置"
+          ],
+          "count": 16
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/石衣",
+            "29 主楼内院/屈原石像/衣襟与广袖"
+          ],
+          "count": 15
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/面容与冠髻",
+            "29 主楼内院/屈原石像/面容与冠髻"
+          ],
+          "count": 13
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/衣襟与广袖",
+            "29 主楼内院/屈原石像/衣襟与广袖"
+          ],
+          "count": 12
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/左手书卷与右手",
+            "29 主楼内院/屈原石像/石衣"
+          ],
+          "count": 10
+        },
+        {
+          "groups": [
+            "29 主楼内院/栈桥/交叉护栏",
+            "29 主楼内院/花岗岩栏板"
+          ],
+          "count": 8
+        },
+        {
+          "groups": [
+            "29 主楼内院/圆池",
+            "29 主楼内院/栈桥/通行地面"
+          ],
+          "count": 7
+        },
+        {
+          "groups": [
+            "29 主楼内院/屈原石像/左手书卷与右手",
+            "29 主楼内院/屈原石像/衣襟与广袖"
+          ],
+          "count": 5
+        },
+        {
+          "groups": [
+            "29 主楼内院/栈桥/通行地面",
+            "29 主楼内院/花岗岩栏板"
+          ],
+          "count": 4
+        },
+        {
+          "groups": [
+            "29 主楼内院/栈桥/交叉护栏",
+            "29 主楼内院/栈桥/通行地面"
+          ],
+          "count": 2
+        },
+        {
+          "groups": [
+            "29 主楼内院/栈桥/交叉护栏",
+            "29 主楼内院/题刻与基座"
+          ],
+          "count": 2
+        },
+        {
+          "groups": [
+            "29 主楼内院/送考布置",
+            "29 主楼内院/题刻与基座"
+          ],
+          "count": 2
+        },
+        {
+          "groups": [
+            "29 主楼内院/圆池",
+            "29 主楼内院/题刻与基座"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "RearStairs",
+      "source": "src/RearStairs.sculta",
+      "model": "models/RearStairs.glb",
+      "source_sha256": "04f5b565ef2bb38e1bdbeb7626e17bf237353ac33a5caf2044c128bed00b8d53",
+      "model_sha256": "d3a4022622968b2ff2ffea0d7e180952b3586ed2aa198291c3b5b04df790f1c4",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 58,
+      "instances": 148,
+      "warnings": {
+        "THIN_WALL": 40,
+        "EXTREME_ASPECT": 32,
+        "GRAZING_GAP": 32
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "Route",
+      "source": "src/Route.sculta",
+      "model": "models/Route.glb",
+      "source_sha256": "ac3c67fe1ddf514e560159a4efac169a454207bf370df60477698f972d4cbc62",
+      "model_sha256": "a62f48a72f12e37310339faf39892bc47dceff5d391f6b37c74f2f555f98642f",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 394,
+      "instances": 2223,
+      "warnings": {
+        "THIN_WALL": 111,
+        "EXTREME_ASPECT": 165,
+        "GRAZING_GAP": 266,
+        "PART_INTERSECTION": 231,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 231,
+      "group_pairs": [
+        {
+          "groups": [
+            "西玻璃廊桥/银框玻璃",
+            "西玻璃廊桥/银框玻璃"
+          ],
+          "count": 56
+        },
+        {
+          "groups": [
+            "西玻璃廊桥/白砖框架",
+            "西玻璃廊桥/白砖框架"
+          ],
+          "count": 50
+        },
+        {
+          "groups": [
+            "转角楼/门厅",
+            "转角楼/门厅"
+          ],
+          "count": 41
+        },
+        {
+          "groups": [
+            "北座/横廊",
+            "北座/横廊"
+          ],
+          "count": 32
+        },
+        {
+          "groups": [
+            "本部/01 主楼/教学层",
+            "本部/01 主楼/教学层"
+          ],
+          "count": 31
+        },
+        {
+          "groups": [
+            "示意线/三层步行净空轴线",
+            "示意线/三层步行净空轴线"
+          ],
+          "count": 6
+        },
+        {
+          "groups": [
+            "本部/01 主楼/立面与屋顶",
+            "本部/南楼/通行地面"
+          ],
+          "count": 5
+        },
+        {
+          "groups": [
+            "本部/南楼/两侧通道",
+            "本部/南楼/两侧通道"
+          ],
+          "count": 5
+        },
+        {
+          "groups": [
+            "本部/01 主楼/教学层",
+            "本部/南楼/通行地面"
+          ],
+          "count": 4
+        },
+        {
+          "groups": [
+            "本部/01 主楼/立面与屋顶",
+            "本部/南楼/两侧通道"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Shop",
+      "source": "src/Shop.sculta",
+      "model": "models/Shop.glb",
+      "source_sha256": "129425d7fc436ecbc77628b533f1f93e4474734aca8f4ac9e07e7de57b179911",
+      "model_sha256": "4caf832bb4102dd1741d21c2cc1e4f4f53eb9c80f83febf70c6a1f94e6e93c9b",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 133,
+      "instances": 2556,
+      "warnings": {
+        "THIN_WALL": 6,
+        "EXTREME_ASPECT": 18,
+        "PART_INTERSECTION": 1224,
+        "GRAZING_GAP": 46
+      },
+      "mapped_intersections": 1224,
+      "group_pairs": [
+        {
+          "groups": [
+            "商店/货架",
+            "商店/货架"
+          ],
+          "count": 881
+        },
+        {
+          "groups": [
+            "商店/入口",
+            "商店/入口"
+          ],
+          "count": 128
+        },
+        {
+          "groups": [
+            "商店/地面与室内",
+            "商店/货架"
+          ],
+          "count": 55
+        },
+        {
+          "groups": [
+            "商店/收银区",
+            "商店/收银区"
+          ],
+          "count": 55
+        },
+        {
+          "groups": [
+            "商店/顶面",
+            "商店/顶面"
+          ],
+          "count": 42
+        },
+        {
+          "groups": [
+            "商店/地面与室内",
+            "商店/地面与室内"
+          ],
+          "count": 40
+        },
+        {
+          "groups": [
+            "商店/入口",
+            "商店/地面与室内"
+          ],
+          "count": 19
+        },
+        {
+          "groups": [
+            "商店/地面与室内",
+            "商店/顶面"
+          ],
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "ShopOpen",
+      "source": "src/ShopOpen.sculta",
+      "model": "models/ShopOpen.glb",
+      "source_sha256": "40bd8208bc18062ddf26984c44592dfafa534fa6c2951ce867fb83b4da328179",
+      "model_sha256": "31acad713027b38d3870da46bdc7cd27284f82a7d0ea6d602bda01776c6de2c1",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 54,
+      "instances": 2139,
+      "warnings": {
+        "THIN_WALL": 4,
+        "EXTREME_ASPECT": 4,
+        "PART_INTERSECTION": 420,
+        "GRAZING_GAP": 211,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 420,
+      "group_pairs": [
+        {
+          "groups": [
+            "商店/货架",
+            "商店/货架"
+          ],
+          "count": 336
+        },
+        {
+          "groups": [
+            "商店/地面与室内",
+            "商店/货架"
+          ],
+          "count": 49
+        },
+        {
+          "groups": [
+            "商店/地面与室内",
+            "商店/地面与室内"
+          ],
+          "count": 32
+        },
+        {
+          "groups": [
+            "商店/收银区",
+            "商店/收银区"
+          ],
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "Soffit",
+      "source": "src/Soffit.sculta",
+      "model": "models/Soffit.glb",
+      "source_sha256": "92fe9e301d60b230cb2d6c0dc0a6d12c1cd02c0d5532f70abd32dd49f614f9b7",
+      "model_sha256": "9ca1810b67e19655ba61e30eb524eb83cad797195aa97012ad0a2306b219caa0",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 53,
+      "instances": 163,
+      "warnings": {
+        "EXTREME_ASPECT": 6,
+        "THIN_WALL": 44
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "Stairs",
+      "source": "src/Stairs.sculta",
+      "model": "models/Stairs.glb",
+      "source_sha256": "11a2889c0828a4a9a4db01cba8258149c22fd872980ec6d41f29cce14a76a66f",
+      "model_sha256": "8ee8d3516d455b52cd5b0a296b5471b4eddaae35ab9e942d99edd2405fe0a095",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 30,
+      "instances": 162,
+      "warnings": {
+        "THIN_WALL": 16,
+        "EXTREME_ASPECT": 10,
+        "PART_INTERSECTION": 247,
+        "GRAZING_GAP": 89
+      },
+      "mapped_intersections": 247,
+      "group_pairs": [
+        {
+          "groups": [
+            "楼梯/中缝花格",
+            "楼梯/中缝花格"
+          ],
+          "count": 174
+        },
+        {
+          "groups": [
+            "楼梯/两跑与不锈钢扶手",
+            "楼梯/两跑与不锈钢扶手"
+          ],
+          "count": 56
+        },
+        {
+          "groups": [
+            "楼梯/平台",
+            "楼梯/平台"
+          ],
+          "count": 10
+        },
+        {
+          "groups": [
+            "楼梯/两跑与不锈钢扶手",
+            "楼梯/平台"
+          ],
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "Stand",
+      "source": "src/Stand.sculta",
+      "model": "models/Stand.glb",
+      "source_sha256": "f6ee77e1d37d430169f14aa17d1313e3d2049ab385e2d588744529a3f67acea5",
+      "model_sha256": "4044298b145c90445db38f0faa24e75e1003ff2d745896ed1e743fb6b4096cc0",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 85,
+      "instances": 6036,
+      "warnings": {
+        "THIN_WALL": 28,
+        "EXTREME_ASPECT": 36,
+        "GRAZING_GAP": 248,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "StandBase",
+      "source": "src/StandBase.sculta",
+      "model": "models/StandBase.glb",
+      "source_sha256": "f39fe2bce02517bf4c5e40375fb90c5544369488db47fac3adb5895ab7e213d3",
+      "model_sha256": "69fcbab78b0b5487a3cef78e0688eac968a4cbd23d2e035e1961ea0ece21ed4e",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 85,
+      "instances": 6036,
+      "warnings": {
+        "THIN_WALL": 28,
+        "EXTREME_ASPECT": 36,
+        "GRAZING_GAP": 59,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "Study",
+      "source": "src/Study.sculta",
+      "model": "models/Study.glb",
+      "source_sha256": "69806548c12806273e8f927e08ff1d68a47724914f3cc01728c72c7343c980d8",
+      "model_sha256": "60c01df40f01cf89844bf6c88e6bf9457bc0ddf705c30a716af512bd0aeb8138",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 175,
+      "instances": 1124,
+      "warnings": {
+        "EXTREME_ASPECT": 27,
+        "THIN_WALL": 31,
+        "PART_INTERSECTION": 1391,
+        "GRAZING_GAP": 133
+      },
+      "mapped_intersections": 1391,
+      "group_pairs": [
+        {
+          "groups": [
+            "教室/桌椅",
+            "教室/桌椅"
+          ],
+          "count": 480
+        },
+        {
+          "groups": [
+            "教室/后墙",
+            "教室/后墙"
+          ],
+          "count": 358
+        },
+        {
+          "groups": [
+            "教室/走廊侧",
+            "教室/走廊侧"
+          ],
+          "count": 197
+        },
+        {
+          "groups": [
+            "楼梯/中缝花格",
+            "楼梯/中缝花格"
+          ],
+          "count": 174
+        },
+        {
+          "groups": [
+            "楼梯/两跑与不锈钢扶手",
+            "楼梯/两跑与不锈钢扶手"
+          ],
+          "count": 56
+        },
+        {
+          "groups": [
+            "教室/外栏",
+            "教室/外栏"
+          ],
+          "count": 39
+        },
+        {
+          "groups": [
+            "教室/顶面",
+            "教室/顶面"
+          ],
+          "count": 34
+        },
+        {
+          "groups": [
+            "教室/地面",
+            "教室/地面"
+          ],
+          "count": 26
+        },
+        {
+          "groups": [
+            "楼梯/两跑与不锈钢扶手",
+            "楼梯/平台"
+          ],
+          "count": 11
+        },
+        {
+          "groups": [
+            "楼梯/平台",
+            "楼梯/平台"
+          ],
+          "count": 10
+        },
+        {
+          "groups": [
+            "教室/走廊侧",
+            "楼梯/平台"
+          ],
+          "count": 4
+        },
+        {
+          "groups": [
+            "教室/后墙",
+            "教室/走廊侧"
+          ],
+          "count": 1
+        },
+        {
+          "groups": [
+            "教室/地面",
+            "教室/外栏"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "StudyOpen",
+      "source": "src/StudyOpen.sculta",
+      "model": "models/StudyOpen.glb",
+      "source_sha256": "3b71bb52c0cb22426a250c141a1586511251138abc0083ad4d308dc20452b2ab",
+      "model_sha256": "901dfc4229d6e8687943701c2baf76fe2bd06d44cb00b59f09f0360968301d85",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 87,
+      "instances": 952,
+      "warnings": {
+        "EXTREME_ASPECT": 19,
+        "THIN_WALL": 21,
+        "PART_INTERSECTION": 1115,
+        "GRAZING_GAP": 97
+      },
+      "mapped_intersections": 1115,
+      "group_pairs": [
+        {
+          "groups": [
+            "教室/桌椅",
+            "教室/桌椅"
+          ],
+          "count": 480
+        },
+        {
+          "groups": [
+            "教室/后墙",
+            "教室/后墙"
+          ],
+          "count": 358
+        },
+        {
+          "groups": [
+            "楼梯/中缝花格",
+            "楼梯/中缝花格"
+          ],
+          "count": 174
+        },
+        {
+          "groups": [
+            "楼梯/两跑与不锈钢扶手",
+            "楼梯/两跑与不锈钢扶手"
+          ],
+          "count": 56
+        },
+        {
+          "groups": [
+            "教室/地面",
+            "教室/地面"
+          ],
+          "count": 26
+        },
+        {
+          "groups": [
+            "楼梯/两跑与不锈钢扶手",
+            "楼梯/平台"
+          ],
+          "count": 11
+        },
+        {
+          "groups": [
+            "楼梯/平台",
+            "楼梯/平台"
+          ],
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "Tablet",
+      "source": "src/Tablet.sculta",
+      "model": "models/Tablet.glb",
+      "source_sha256": "e94c4915dbb952fca9af70abf8503417db6caf57f6d2ab86f30b8b198bbacb5e",
+      "model_sha256": "3259b9fb690f84ed14ff19cd2ff913794e4f106989434ece63a01673904cbbed",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 23,
+      "instances": 0,
+      "warnings": {},
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "Title",
+      "source": "src/Title.sculta",
+      "model": "models/Title.glb",
+      "source_sha256": "e83c13cd6b86d3a227a6a360ef7f5b5caa5cc4d02f28007c65ad5f16449f7ffe",
+      "model_sha256": "6b4e92bf7e2fd02c81466188b13f20485f86b04b137e3c2341efcba781b623a6",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 60,
+      "instances": 47,
+      "warnings": {
+        "THIN_WALL": 32,
+        "EXTREME_ASPECT": 16
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "Track",
+      "source": "src/Track.sculta",
+      "model": "models/Track.glb",
+      "source_sha256": "50868177f04b9b09afee0b86bd3602324b1d05a389993daecccd48b0d868417c",
+      "model_sha256": "0da657cb784ab92c611e7632db13db13276279eb34376e89021d124318a9a880",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 692,
+      "instances": 17189,
+      "warnings": {
+        "THIN_WALL": 229,
+        "EXTREME_ASPECT": 270,
+        "GRAZING_GAP": 59,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 0,
+      "group_pairs": []
+    },
+    {
+      "name": "Water",
+      "source": "src/Water.sculta",
+      "model": "models/Water.glb",
+      "source_sha256": "41b5f0c57f69b8c7bd2625851821ff2625586cbef04794e299fb4d8a3f52b359",
+      "model_sha256": "af1d65e2260c2078082dc19df874840e6ec45a926e9b74c7968a079bc483aaa1",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 28,
+      "instances": 73,
+      "warnings": {
+        "THIN_WALL": 4,
+        "EXTREME_ASPECT": 6,
+        "PART_INTERSECTION": 72,
+        "GRAZING_GAP": 29
+      },
+      "mapped_intersections": 72,
+      "group_pairs": [
+        {
+          "groups": [
+            "26 躬行桥",
+            "26 躬行桥"
+          ],
+          "count": 72
+        }
+      ]
+    },
+    {
+      "name": "West",
+      "source": "src/West.sculta",
+      "model": "models/West.glb",
+      "source_sha256": "188229d445fb32b60cf13060e44e267237be48ad00c7c664f6e47d26c7aecbd3",
+      "model_sha256": "3f89c2d74f0869df096db4df68d8ab3797befcb9c8f0c89d8e5ddd13fae4813d",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 50,
+      "instances": 2070,
+      "warnings": {
+        "THIN_WALL": 22,
+        "EXTREME_ASPECT": 30,
+        "PART_INTERSECTION": 584,
+        "GRAZING_GAP": 142,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 584,
+      "group_pairs": [
+        {
+          "groups": [
+            "西玻璃廊桥/银框玻璃",
+            "西玻璃廊桥/银框玻璃"
+          ],
+          "count": 332
+        },
+        {
+          "groups": [
+            "西玻璃廊桥/白砖框架",
+            "西玻璃廊桥/白砖框架"
+          ],
+          "count": 252
+        }
+      ]
+    },
+    {
+      "name": "Yard",
+      "source": "src/Yard.sculta",
+      "model": "models/Yard.glb",
+      "source_sha256": "1afe3dc3555dbf2b59733fa5b1001df0345e17c59f130bea3baa9ded0ef79f12",
+      "model_sha256": "28d0b6fdb2726c42270f989577d0de4aa348ca101823a669e033fee1f474f404",
+      "strict": true,
+      "WT": "ok",
+      "NM": 0,
+      "B": 0,
+      "byte_exact": true,
+      "parts": 1354,
+      "instances": 8187,
+      "warnings": {
+        "THIN_WALL": 200,
+        "EXTREME_ASPECT": 253,
+        "PART_INTERSECTION": 138,
+        "GRAZING_GAP": 77,
+        "CONTACT_CHECK_INCOMPLETE": 1
+      },
+      "mapped_intersections": 138,
+      "group_pairs": [
+        {
+          "groups": [
+            "西玻璃廊桥/白砖框架",
+            "西玻璃廊桥/白砖框架"
+          ],
+          "count": 126
+        },
+        {
+          "groups": [
+            "北座/横廊",
+            "北座/横廊"
+          ],
+          "count": 12
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Per-model lint reports cannot be added into a whole-campus collision count.",
+    "All findings remain unreviewed; incomplete contact checks remain warnings."
+  ]
+}

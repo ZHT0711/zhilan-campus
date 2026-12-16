@@ -53,3 +53,11 @@ npm run check:online
 第十四版原验收仍对应各自提交；本次网络修订的独立证据见 [验收范围](src/verification-online15/README.md)。实体手机、字体、四角梯首跑方向和宿舍楼距仍待现场校准。
 
 本次应用提交 `b5b51cfc15e6bf906617e63303be253a1f6c3b11` 的Pages已成功部署。真实公网75个三维机位、225次图集SHA、89次窄屏检查及交互/下载通过；三个浏览器场景实际收到的HTML和哈希脚本字节均一致。独立历史34机位与2模型下载、66项匿名HTTPS资源也通过。后续验收记录提交仅改变文档/证据，不改变已测试的应用。
+
+## 具名几何审计 16（2026-12-16）
+
+新增 `npm run audit:geometry -- Campus Block Dining`，默认仅Campus。工具从各自权威Sculta严格复导并核对GLB字节，将相交提示映射到group、源行号和实例摆放坐标，输出到 `.rebuild-check/geometry-audit`；不修改模型。未知对象、重复配对、过期源或GLB会失败。`npm run check:geometry:audit` 可重跑受控正反例。
+
+本轮 **51/51独立模型严格复导且GLB逐字节一致**。Campus413、Block420、Dining78条相交提示分别完整映射；不同场景的提示不能相加成全校碰撞数。Gym、Gallery、FourStairs本次lint未报相交，但接触图覆盖限制和其他告警仍保留。全部提示默认未审定，不用删地基、抬楼或隐藏告警换取通过。统计、重点模型逐条记录与限制见 [本轮证据](src/verification-model16/README.md)。
+
+本轮保持原网页、模型、路线和图片字节不变；没有新增现场尺寸或字体证据，也不宣称修好了所有穿插或实现实测一比一。

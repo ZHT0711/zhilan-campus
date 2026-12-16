@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "passed": true,
+  "checks": [
+    {
+      "name": "balanced quoted delimiters",
+      "passed": true
+    },
+    {
+      "name": "index counts and exact placement",
+      "passed": true
+    },
+    {
+      "name": "raw finding preserved and unreviewed",
+      "passed": true
+    },
+    {
+      "name": "unknown id",
+      "passed": true
+    },
+    {
+      "name": "missing declaration",
+      "passed": true
+    },
+    {
+      "name": "missing instance",
+      "passed": true
+    },
+    {
+      "name": "out of range",
+      "passed": true
+    },
+    {
+      "name": "self pair",
+      "passed": true
+    },
+    {
+      "name": "malformed pair",
+      "passed": true
+    },
+    {
+      "name": "duplicate reversed finding",
+      "passed": true
+    },
+    {
+      "name": "missing lint fails",
+      "passed": true
+    },
+    {
+      "name": "unsuffixed multi-instance is ambiguous",
+      "passed": true
+    },
+    {
+      "name": "singleton instance id maps exactly",
+      "passed": true
+    },
+    {
+      "name": "duplicate source id",
+      "passed": true
+    },
+    {
+      "name": "missing group",
+      "passed": true
+    },
+    {
+      "name": "duplicate group",
+      "passed": true
+    },
+    {
+      "name": "coordinate expression",
+      "passed": true
+    },
+    {
+      "name": "nonfinite coordinate",
+      "passed": true
+    },
+    {
+      "name": "wrong tuple length",
+      "passed": true
+    },
+    {
+      "name": "unbalanced metadata",
+      "passed": true
+    },
+    {
+      "name": "duplicate metadata",
+      "passed": true
+    },
+    {
+      "name": "unsupported metadata",
+      "passed": true
+    },
+    {
+      "name": "empty placement",
+      "passed": true
+    },
+    {
+      "name": "unknown instance name",
+      "passed": true
+    },
+    {
+      "name": "unquoted group",
+      "passed": true
+    },
+    {
+      "name": "real strict Sculta intersection mapped",
+      "passed": true
+    },
+    {
+      "name": "all real raw warnings retained",
+      "passed": true
+    },
+    {
+      "name": "stale source rejected",
+      "passed": true
+    },
+    {
+      "name": "stale manifest rejected",
+      "passed": true
+    },
+    {
+      "name": "changed stored GLB rejected",
+      "passed": true
+    },
+    {
+      "name": "incomplete contact graph retained",
+      "passed": true
+    },
+    {
+      "name": "CLI rejects ../Campus",
+      "passed": true
+    },
+    {
+      "name": "CLI rejects Campus Campus",
+      "passed": true
+    },
+    {
+      "name": "CLI rejects --output",
+      "passed": true
+    },
+    {
+      "name": "CLI rejects NoSuchModel",
+      "passed": true
+    }
+  ],
+  "tool_sha256": {
+    "src/geometry-audit.mjs": "f4342e9c4b7751888a2695641eb61afc07bcbb80734862038fdca365a546b609",
+    "src/audit-geometry.mjs": "5311a9851bc09d76a2927301c8b4e9db20b2c88915e014f747c58df5dd9d9e16",
+    "src/check-geometry-audit.mjs": "f42565695ac2654a7c6c7a6a78acb7c204444bdf16b8ccd96ffb0c734523445d"
+  }
+}

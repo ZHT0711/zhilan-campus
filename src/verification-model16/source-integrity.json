@@ -1,0 +1,2428 @@
+{
+  "schema": 1,
+  "original_tracked_count": 603,
+  "unchanged_count": 600,
+  "changed_original_paths": [
+    "package.json",
+    "README.md",
+    "MAINTENANCE.md"
+  ],
+  "tool_sha256": {
+    "src/geometry-audit.mjs": "f4342e9c4b7751888a2695641eb61afc07bcbb80734862038fdca365a546b609",
+    "src/audit-geometry.mjs": "5311a9851bc09d76a2927301c8b4e9db20b2c88915e014f747c58df5dd9d9e16",
+    "src/check-geometry-audit.mjs": "f42565695ac2654a7c6c7a6a78acb7c204444bdf16b8ccd96ffb0c734523445d"
+  },
+  "protected_source_count": 119,
+  "protected_glb_count": 51,
+  "protected_inputs": [
+    {
+      "path": ".gitattributes",
+      "sha256": "810376809cb4eb39c799fbe2080987ddf5354c68d964a048297eda698e83443a"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "85c8f8f79e411a8a82cd3973ba15954535b6588912d0cb282f55d86c7b97f989"
+    },
+    {
+      "path": ".nojekyll",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "SOURCES.md",
+      "sha256": "ad231b90a775f30dd8a63ff6f30bb4b987f5d065dd3832516418247a563fdda2"
+    },
+    {
+      "path": "history/ChangdeZhilanSchoolViewer.html",
+      "sha256": "243aaaf9e53184f46b6bf28292e2ca4d07ff07aba38a32adb662816165baf706"
+    },
+    {
+      "path": "history/site.html",
+      "sha256": "6096171da259da9448f82a19275615c04371b0636b0cfd9ce8931a8f40925995"
+    },
+    {
+      "path": "history/web-assets/LegacyBanners.glb.gz",
+      "sha256": "2ce8c9dcd6306ea3e848ca2c163075fded2898c8df194913ebb3b12c246b867e"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz",
+      "sha256": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-00.bin",
+      "sha256": "7785af793bd1807e01cc0930c92ad4bbd701b4eb3cbc09f568a703562900b4ea"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-01.bin",
+      "sha256": "179557d49376125a417e17e578df18adb69867ef1a114907aa1dfb927f2f6d90"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-02.bin",
+      "sha256": "167dc7aac21bb6d47450a6b122c95f37345f99ea5ae67042b67fa2e5d1ee0ace"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-03.bin",
+      "sha256": "c226766229dfa1add61025ec037be9ff9397cca0b40d6b5949c16c87f7ba428c"
+    },
+    {
+      "path": "history/web-assets/LegacyStudy.glb.gz",
+      "sha256": "7526dc4815cd0a2c11a3eaff04107a1c38be150a1ba5236d8b021874fa07d2ff"
+    },
+    {
+      "path": "history/web-assets/manifest.json",
+      "sha256": "9612df4ed67794d8d3e8806dda0b4e81ac9031c967a0092ebe4eb91f31776b1d"
+    },
+    {
+      "path": "history/web-assets/viewer.js",
+      "sha256": "6db7ea99bec803bd2e78b673cec63b73f02e3170e8173a20b3eedd5405551215"
+    },
+    {
+      "path": "index.html",
+      "sha256": "6a14cb7e5e59062d147bf7e5f53639ddd5a64287dd7cb1f22d29fd34cc5d2259"
+    },
+    {
+      "path": "models/Annex.glb",
+      "sha256": "ffa93969f5d2575176e0ecabb545f8fa49222f3c98015fb5f30863fb39ab176d"
+    },
+    {
+      "path": "models/Auxiliary.glb",
+      "sha256": "3808b1b21a349dd7f6a0bafb29eaa2a5e93a33cee1839bfa9a9088515214ab1e"
+    },
+    {
+      "path": "models/Block.glb",
+      "sha256": "d331d3909632968fdcdcfce8cab55dc18dcd3cbec07e8bfabc8115e8c87a75dd"
+    },
+    {
+      "path": "models/Bridge.glb",
+      "sha256": "991441af6309cbc09360fd5e51f72ded2ba3485a3015440f00c9aecb0f160700"
+    },
+    {
+      "path": "models/Bridges.glb",
+      "sha256": "d961ebd158bc3b8f9d32bdf81d93537680c268fd50a7f99216bf3058b9e3f118"
+    },
+    {
+      "path": "models/Campus.glb",
+      "sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983"
+    },
+    {
+      "path": "models/Chengyun.glb",
+      "sha256": "3b3096f4b58a14d4a4f6daf3c6b34bf29c7e8f2e3ca6e439cfaf958363abc85a"
+    },
+    {
+      "path": "models/Circuit.glb",
+      "sha256": "ec10e069157ec2e272ce1c7762fa19ed3ef6d42032a5003dc9f5d82417cdd2f7"
+    },
+    {
+      "path": "models/Corridor.glb",
+      "sha256": "6bd769055a6f79748b15714c72ccf0454fd00fcaaff9fd2267f72e33cae9446d"
+    },
+    {
+      "path": "models/Court.glb",
+      "sha256": "2fc91b0a9987ecb1413bf3daf0650468c533a24e84c078733ea6d87532f221c5"
+    },
+    {
+      "path": "models/Dining.glb",
+      "sha256": "e61bb316733f31c30e9f8efeec6489db8449750d829422f97f261951c4fb1c3d"
+    },
+    {
+      "path": "models/DiningCeiling14.glb",
+      "sha256": "8c221e80d4c23c2f6326d6b0953ff13d17bed57f0814f1d763291af1bb7a27b6"
+    },
+    {
+      "path": "models/DiningDetail.glb",
+      "sha256": "76211f1cfb39411c5fed25d8d1a91fab1cd6a22511e05d1f3131522247c70ff5"
+    },
+    {
+      "path": "models/DiningOpen.glb",
+      "sha256": "58996115ce4e8a4aa49a66f39e110f1059f51ffb29d4c5b325855797159a529b"
+    },
+    {
+      "path": "models/Dorm.glb",
+      "sha256": "d338c297cd47c55cd54e0ec50b9a2ea75b9024e90e304ebc6198a56e37d388fa"
+    },
+    {
+      "path": "models/Emblem.glb",
+      "sha256": "f512d6c52f13079052aa12ff0fa7af22fc09cc0a4b86146dbf12579948d42fa8"
+    },
+    {
+      "path": "models/Fold.glb",
+      "sha256": "02827d075ddda1bdc2cf3d155c670e640c1382b739fcd701d9334cc2103524b3"
+    },
+    {
+      "path": "models/FourStairs.glb",
+      "sha256": "aefc316dbd3bf695d2b6a425e17c211208b5c53a950314dd61209fd6d3f52fa2"
+    },
+    {
+      "path": "models/FrontLinks.glb",
+      "sha256": "60604947f443d3797dad1e2d8a03c126d4b3a696360812b51fb322dc5a061b04"
+    },
+    {
+      "path": "models/FrontStairDetail.glb",
+      "sha256": "547a360c0bd48683118a8dc224b72341463c5cc0d9e5b0319553e3045480267a"
+    },
+    {
+      "path": "models/Gallery.glb",
+      "sha256": "b3eba8aee6e9b5c8fc9ecb9dcfa162d1c06d74434f793faa34c9892495f9bd2d"
+    },
+    {
+      "path": "models/Gate.glb",
+      "sha256": "54378a3072179901499588fc8191c97ba458526f72f784c451430e2bec82329f"
+    },
+    {
+      "path": "models/Gym.glb",
+      "sha256": "7d0d0562217eb59d6f22040b74f5554afa4f5bad9ee9fcc26067d2f4dcefd4e7"
+    },
+    {
+      "path": "models/GymOpen.glb",
+      "sha256": "a00b4ef2e18a982ff2976bd6e06067a38790d5f6a3aec6571fc760f24944d701"
+    },
+    {
+      "path": "models/GymRoof.glb",
+      "sha256": "8f537c56beac01ccc90f71724fffbd942fb85c99506f56c1a3afda126499a565"
+    },
+    {
+      "path": "models/JointTable.glb",
+      "sha256": "5e3723097790fe1da5b1c8c2fbd20b3074a0e5d4e07a54ca18c4ee06c9667f38"
+    },
+    {
+      "path": "models/JointWindow.glb",
+      "sha256": "e00a25839e382ea3e09db6d4e8d7536dcf13a6e4f1a3fb9e8d93a7955775a015"
+    },
+    {
+      "path": "models/Library.glb",
+      "sha256": "7944bfe9bb044786195d8016a88a5133adf1ec5c1cd0f42772f434d0a9989b96"
+    },
+    {
+      "path": "models/Main.glb",
+      "sha256": "cde107801f1a4236a1c2a55134c0e336660e72f2b0bebfafbfca00475b05d8d1"
+    },
+    {
+      "path": "models/North.glb",
+      "sha256": "dc8d244331ba62eaf75cc4e0d57502135f244612b253b44c5b1e95a91d97e45b"
+    },
+    {
+      "path": "models/NorthCourt.glb",
+      "sha256": "ee382986bb0e943bb72260f445327b15a0fb7c183be3f8d4baba3681d3fda173"
+    },
+    {
+      "path": "models/Office.glb",
+      "sha256": "449f5470b61d684f4a68beef6227679fcfe2c7e48400c8cd5b4bfd259061eeca"
+    },
+    {
+      "path": "models/Pavilion.glb",
+      "sha256": "9feaac0c07cc86983d879a4e104b013d01734b1320ea0fa91b96328a30fcf2a7"
+    },
+    {
+      "path": "models/Poet.glb",
+      "sha256": "4f593367e54052828834e3b6b949e1c6ee88a8795562d5cd0076dbd1d1a96b7a"
+    },
+    {
+      "path": "models/Pond.glb",
+      "sha256": "7d73ba698945541795cab12c456c1754419396a38bb4ab9a000b0cece416a7df"
+    },
+    {
+      "path": "models/RearStairs.glb",
+      "sha256": "d3a4022622968b2ff2ffea0d7e180952b3586ed2aa198291c3b5b04df790f1c4"
+    },
+    {
+      "path": "models/Route.glb",
+      "sha256": "a62f48a72f12e37310339faf39892bc47dceff5d391f6b37c74f2f555f98642f"
+    },
+    {
+      "path": "models/Shop.glb",
+      "sha256": "4caf832bb4102dd1741d21c2cc1e4f4f53eb9c80f83febf70c6a1f94e6e93c9b"
+    },
+    {
+      "path": "models/ShopOpen.glb",
+      "sha256": "31acad713027b38d3870da46bdc7cd27284f82a7d0ea6d602bda01776c6de2c1"
+    },
+    {
+      "path": "models/Soffit.glb",
+      "sha256": "9ca1810b67e19655ba61e30eb524eb83cad797195aa97012ad0a2306b219caa0"
+    },
+    {
+      "path": "models/Stairs.glb",
+      "sha256": "8ee8d3516d455b52cd5b0a296b5471b4eddaae35ab9e942d99edd2405fe0a095"
+    },
+    {
+      "path": "models/Stand.glb",
+      "sha256": "4044298b145c90445db38f0faa24e75e1003ff2d745896ed1e743fb6b4096cc0"
+    },
+    {
+      "path": "models/StandBase.glb",
+      "sha256": "69fcbab78b0b5487a3cef78e0688eac968a4cbd23d2e035e1961ea0ece21ed4e"
+    },
+    {
+      "path": "models/Study.glb",
+      "sha256": "60c01df40f01cf89844bf6c88e6bf9457bc0ddf705c30a716af512bd0aeb8138"
+    },
+    {
+      "path": "models/StudyOpen.glb",
+      "sha256": "901dfc4229d6e8687943701c2baf76fe2bd06d44cb00b59f09f0360968301d85"
+    },
+    {
+      "path": "models/Tablet.glb",
+      "sha256": "3259b9fb690f84ed14ff19cd2ff913794e4f106989434ece63a01673904cbbed"
+    },
+    {
+      "path": "models/Title.glb",
+      "sha256": "6b4e92bf7e2fd02c81466188b13f20485f86b04b137e3c2341efcba781b623a6"
+    },
+    {
+      "path": "models/Track.glb",
+      "sha256": "0da657cb784ab92c611e7632db13db13276279eb34376e89021d124318a9a880"
+    },
+    {
+      "path": "models/Water.glb",
+      "sha256": "af1d65e2260c2078082dc19df874840e6ec45a926e9b74c7968a079bc483aaa1"
+    },
+    {
+      "path": "models/West.glb",
+      "sha256": "3f89c2d74f0869df096db4df68d8ab3797befcb9c8f0c89d8e5ddd13fae4813d"
+    },
+    {
+      "path": "models/Yard.glb",
+      "sha256": "28d0b6fdb2726c42270f989577d0de4aa348ca101823a669e033fee1f474f404"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "943298cf5498f5cc7021df12889bafad707aa4bf63fd277b18222581926d2c4a"
+    },
+    {
+      "path": "site.html",
+      "sha256": "1903af758d57665b1440f176be54360890971b347155b00d84eb09a397210270"
+    },
+    {
+      "path": "src/Annex.sculta",
+      "sha256": "1afc28867f369f97a022e6e9c627081168d3319102e83b3ab914c030d9402ff9"
+    },
+    {
+      "path": "src/Auxiliary.sculta",
+      "sha256": "038a81f0add691a4a3256cf2dea5030e774c652b14035ccd34b8dc63885c2f03"
+    },
+    {
+      "path": "src/Block.sculta",
+      "sha256": "45739aae852071e3d679620f315c08eb510cdf6d01d1be33ca2a7ccfc9a56279"
+    },
+    {
+      "path": "src/Bridge.sculta",
+      "sha256": "fa843be77026db8503cb47150f57668210d134fe8a3cf6c3707ac1ca0f7ee45f"
+    },
+    {
+      "path": "src/Bridges.sculta",
+      "sha256": "7098f2fa25a682d139295036ac1e70f8a8833b5b0c47860ee5055469c989c05a"
+    },
+    {
+      "path": "src/Campus.sculta",
+      "sha256": "658ae657c8635b29584bd8d5bdfe26f788414ca63be8959b97836e8a9361c5ba"
+    },
+    {
+      "path": "src/Chengyun.sculta",
+      "sha256": "bc0c27c166fb8d6bf8c5838d36b807a2fef9920b21c7860da36c982e7ac789ba"
+    },
+    {
+      "path": "src/Circuit.sculta",
+      "sha256": "d4b42adc1bed911bcb91c201742890672fc56e13b83188f92858a8c157ddacc5"
+    },
+    {
+      "path": "src/Corridor.sculta",
+      "sha256": "37b3c8452057a5ee611bdbf330e4857bfe11e30b8b24c0e406cca543fb8e534d"
+    },
+    {
+      "path": "src/Court.sculta",
+      "sha256": "ab6214ca1414e8b03c1e3955bb3527963b4a96aba616591efc15fbfd191fa2d3"
+    },
+    {
+      "path": "src/CultureTest.sculta",
+      "sha256": "894109ffa366f6686e1f4559167e7a030a77e51f3ec3eac64dab1f6378279619"
+    },
+    {
+      "path": "src/Dining.sculta",
+      "sha256": "d4010a589c1db30dc1e385e9982867cbbe82c1e63e3bfa0eb99480ec8de9fb5e"
+    },
+    {
+      "path": "src/DiningCeiling14.sculta",
+      "sha256": "7817e085255894f49385e646b340e7a98eb15345964c6c4e8adbaa2ceacd0f83"
+    },
+    {
+      "path": "src/DiningCeilingUnderside14.sculta",
+      "sha256": "510009e1ed6dd40c78d30cf0beda155750731ca81eb1cbf613f4c9b2eb73fd53"
+    },
+    {
+      "path": "src/DiningDetail.sculta",
+      "sha256": "61f5e832c3ac592223938ac266efeb79a0ba76a4fe448a0ae923d5d608c13b64"
+    },
+    {
+      "path": "src/DiningEntrance14.sculta",
+      "sha256": "adc7a68a33ec0060bd54a0f1515bc42d803b739d3a9f42a70eb6697ed61a6555"
+    },
+    {
+      "path": "src/DiningKitchenEvidence14.sculta",
+      "sha256": "d4414175e316f95e62036b25b2e40510d956265a0dab15a14e441edd30392e41"
+    },
+    {
+      "path": "src/DiningOpen.sculta",
+      "sha256": "b2e4ab0992d0a96d94e5e3a4b0d984295ee76a709ae7dc23ba65920cd815de3a"
+    },
+    {
+      "path": "src/DiningVentClose14.sculta",
+      "sha256": "c45b4b688fba50599a5ab592cf27237a1da1e0e12c4ae039983466942ca18e52"
+    },
+    {
+      "path": "src/DoorTest.sculta",
+      "sha256": "cd829cd4f8598ec3cdc51ad13c914471de75ad22969583f22d6d606538d5296e"
+    },
+    {
+      "path": "src/Dorm.sculta",
+      "sha256": "c1aa45b3ccd6e901da2b05977a098311be4ac732b77d4d43d1f028d6fe45660e"
+    },
+    {
+      "path": "src/Emblem.sculta",
+      "sha256": "8bea7a98f266d0c8b1cd07ce399843f56af8fd3d5c45972adb60d9eb5f488b53"
+    },
+    {
+      "path": "src/Fold.sculta",
+      "sha256": "8d5f22c00925badad775634cf96722532a2e90e2cae9f5ba8cef5de33117779e"
+    },
+    {
+      "path": "src/FoldProbe.sculta",
+      "sha256": "57aaa48d4379f31e2b2e3d78d4b19829b04af5b29c9bba52671621e82b9fa044"
+    },
+    {
+      "path": "src/FourStairs.sculta",
+      "sha256": "d38a554b1a89c2d0ca37364301bfa5f84ecba46cec41eed521320c0c99f95802"
+    },
+    {
+      "path": "src/FrontLinks.sculta",
+      "sha256": "d4afa27ca96fce991af763f8dbce44cf4d2177a4a2f86bcd3a0206ddf4345b01"
+    },
+    {
+      "path": "src/FrontStairDetail.sculta",
+      "sha256": "9c84dfce3ac0a961c4913a7f7a458664ce3bcb8c9a97336e60858284e427c89d"
+    },
+    {
+      "path": "src/Gallery.sculta",
+      "sha256": "5915351085a414aaece28d6b31b8c3d3f5fdeae0783f4949ddd0d9bf81bdc15f"
+    },
+    {
+      "path": "src/Gate.sculta",
+      "sha256": "969ef167020f9d74321be08842328296aab94df2da79ab7d18dd92b2b5dbf1a1"
+    },
+    {
+      "path": "src/Gym.sculta",
+      "sha256": "7c3f776f3423bad35ce06f955eba1054e36672cbb5bc3e69728e85478b5079fc"
+    },
+    {
+      "path": "src/GymOpen.sculta",
+      "sha256": "8298768efa3b89ed8cd5cf061c6735706a9cd3ed2713ee13fab177a4ae36887e"
+    },
+    {
+      "path": "src/GymRoof.sculta",
+      "sha256": "6d50585c408e9bf4f0cc1f54b88e80c58bae9fba60e9aaeb2071fe0066e56685"
+    },
+    {
+      "path": "src/JointTable.sculta",
+      "sha256": "f60d50dad983904679b649e2d5234596a79fed4087c8b84fd4e4210036a26b5d"
+    },
+    {
+      "path": "src/JointWindow.sculta",
+      "sha256": "3ba498ad00b4f7777094f93630fbcf11f5da3ace4e0bc4a85af8ec132b94f9a5"
+    },
+    {
+      "path": "src/Library.sculta",
+      "sha256": "8e4003f56ce63317f338f182d740817b7f9b625272fe5e2ed6975361c0e039d2"
+    },
+    {
+      "path": "src/LinkTest.sculta",
+      "sha256": "c71046ea2adcd8a5743e2c79e244f26a7d16ab5ea66a81d4fc4274f624c07a62"
+    },
+    {
+      "path": "src/Main.sculta",
+      "sha256": "2d5030b07b99223799be016a92944ab2dd46b13bc82d225356bca0dc0a8b22e5"
+    },
+    {
+      "path": "src/Measure.sculta",
+      "sha256": "e4ad3b5a6a16f9670bf7792205eb62e9b290b98cc6d4d20f6fa1c021d301164f"
+    },
+    {
+      "path": "src/North.sculta",
+      "sha256": "5b5195cdba6d028c21745308b03c1e9ba745d35e482380e0e7beec6860691b83"
+    },
+    {
+      "path": "src/NorthCourt.sculta",
+      "sha256": "dc6f08b185a8cfc28d89380ebe1a807afa98f53b5d9044e7719a45c4d12aa70a"
+    },
+    {
+      "path": "src/Office.sculta",
+      "sha256": "d4de3ebe002a93aff732f26def52f7615711ae7906a843a83578cd4e5770933a"
+    },
+    {
+      "path": "src/Pavilion.sculta",
+      "sha256": "1eedbc095c8ddb75ba8704353f8fa565d04f702cb9d1d31bb743b0d1b07e7107"
+    },
+    {
+      "path": "src/Poet.sculta",
+      "sha256": "b8a5a898843e5f45d952fbae4a93cb883800a230af69fa455dc9f79f418174df"
+    },
+    {
+      "path": "src/Pond.sculta",
+      "sha256": "91b71f630cb1e55cdb7d7bdc84af5f80469a76030db06ca4d7d94e67484b1006"
+    },
+    {
+      "path": "src/Prototypes.sculta",
+      "sha256": "2516caf4bfc5570d61520d9bb826fdf986ec5f666ae260d5e17e66b81e7a29a7"
+    },
+    {
+      "path": "src/RearStairs.sculta",
+      "sha256": "04f5b565ef2bb38e1bdbeb7626e17bf237353ac33a5caf2044c128bed00b8d53"
+    },
+    {
+      "path": "src/RoofSeams.sculta",
+      "sha256": "25cd7ead7d50f647d9f04b747190487bf337c4cd2d26ac0f9034e9a8de541c5c"
+    },
+    {
+      "path": "src/Route.sculta",
+      "sha256": "ac3c67fe1ddf514e560159a4efac169a454207bf370df60477698f972d4cbc62"
+    },
+    {
+      "path": "src/Shop.sculta",
+      "sha256": "129425d7fc436ecbc77628b533f1f93e4474734aca8f4ac9e07e7de57b179911"
+    },
+    {
+      "path": "src/ShopOpen.sculta",
+      "sha256": "40bd8208bc18062ddf26984c44592dfafa534fa6c2951ce867fb83b4da328179"
+    },
+    {
+      "path": "src/Soffit.sculta",
+      "sha256": "92fe9e301d60b230cb2d6c0dc0a6d12c1cd02c0d5532f70abd32dd49f614f9b7"
+    },
+    {
+      "path": "src/Stairs.sculta",
+      "sha256": "11a2889c0828a4a9a4db01cba8258149c22fd872980ec6d41f29cce14a76a66f"
+    },
+    {
+      "path": "src/Stand.sculta",
+      "sha256": "f6ee77e1d37d430169f14aa17d1313e3d2049ab385e2d588744529a3f67acea5"
+    },
+    {
+      "path": "src/StandBase.sculta",
+      "sha256": "f39fe2bce02517bf4c5e40375fb90c5544369488db47fac3adb5895ab7e213d3"
+    },
+    {
+      "path": "src/StoneBond.sculta",
+      "sha256": "6fba5745f62d531e5ac033b34f31d1138b5a49ecea860fd5ef3938c2ab1c5f79"
+    },
+    {
+      "path": "src/Study.sculta",
+      "sha256": "69806548c12806273e8f927e08ff1d68a47724914f3cc01728c72c7343c980d8"
+    },
+    {
+      "path": "src/StudyOpen.sculta",
+      "sha256": "3b71bb52c0cb22426a250c141a1586511251138abc0083ad4d308dc20452b2ab"
+    },
+    {
+      "path": "src/Tablet.sculta",
+      "sha256": "e94c4915dbb952fca9af70abf8503417db6caf57f6d2ab86f30b8b198bbacb5e"
+    },
+    {
+      "path": "src/Title.sculta",
+      "sha256": "e83c13cd6b86d3a227a6a360ef7f5b5caa5cc4d02f28007c65ad5f16449f7ffe"
+    },
+    {
+      "path": "src/Track.sculta",
+      "sha256": "50868177f04b9b09afee0b86bd3602324b1d05a389993daecccd48b0d868417c"
+    },
+    {
+      "path": "src/Water.sculta",
+      "sha256": "41b5f0c57f69b8c7bd2625851821ff2625586cbef04794e299fb4d8a3f52b359"
+    },
+    {
+      "path": "src/West.sculta",
+      "sha256": "188229d445fb32b60cf13060e44e267237be48ad00c7c664f6e47d26c7aecbd3"
+    },
+    {
+      "path": "src/Yard.sculta",
+      "sha256": "1afe3dc3555dbf2b59733fa5b1001df0345e17c59f130bea3baa9ded0ef79f12"
+    },
+    {
+      "path": "src/build-history-online.cjs",
+      "sha256": "dd7452abbfaf977584db197a9ed9cb6ae9467a584ca9848993ca61eb8948da09"
+    },
+    {
+      "path": "src/build-online.cjs",
+      "sha256": "0c14c99ff1c64723732cc95ee7ad01e2e6a7ab9c0bdd9a894086cb5fd559bced"
+    },
+    {
+      "path": "src/camera-map.json",
+      "sha256": "6c9aa5907f04a8ace189e49b2269f03fe65e5413475ce98d5832b658bb3d5195"
+    },
+    {
+      "path": "src/camera14/capture-hook.js",
+      "sha256": "3b1996b40bb1c79520a36b72bb02903bb33cfec26b6705b279405469e93bf58e"
+    },
+    {
+      "path": "src/camera14/capture.py",
+      "sha256": "f92c174cb26b2cf0b03dd819e536be55f9c783f767d5ddd169358d231b5bbccf"
+    },
+    {
+      "path": "src/camera14/instrument.cjs",
+      "sha256": "009038414a20e237f2643903302ffc68569318ce7321229175b1019613c87038"
+    },
+    {
+      "path": "src/camera14/make_map.py",
+      "sha256": "a4095fc5f1ee8c0a205294ecc47de3d66dbd869acbe30b619bc65aeb8af0e593"
+    },
+    {
+      "path": "src/camera14/prepare-capture.mjs",
+      "sha256": "9f73ec735b7092a61ae40164f3358af03a77e93c2cc16ceffd2d4d47a47e834b"
+    },
+    {
+      "path": "src/camera14/requirements.txt",
+      "sha256": "75361a925bc2769e8f527e0c21ed03b5df343134d57defaa6bb22bc03cd37b4d"
+    },
+    {
+      "path": "src/camera14/verify-cameras.mjs",
+      "sha256": "71138bf415e5786ed71ab6188795e8c94e2eb47a603019b9e40f0e902fc992e0"
+    },
+    {
+      "path": "src/camera14/verify_pack.py",
+      "sha256": "61761a4559410785a495a168593c58a7015fbe618b4d35ffe7a66c93406ea27e"
+    },
+    {
+      "path": "src/check-online-assets.cjs",
+      "sha256": "8cc62eda3ba597cf4b92e4f3772ac1f6e90aa86b1c42d256789a6bba1d0e4750"
+    },
+    {
+      "path": "src/check-online-browser.py",
+      "sha256": "ac677c77d62e0b0463551297df51fc9a5492bd57039b6cf28afc7de9b623dd40"
+    },
+    {
+      "path": "src/check-online-keyboard.cjs",
+      "sha256": "d2204a92671d45621b24adf2a58381eee678d239bd75d39a8eced98b70daba7a"
+    },
+    {
+      "path": "src/check-public.mjs",
+      "sha256": "5dc46f0e78d8bc1d66daa942f8dd355f88bc436709ef22b002a7257ede912dbc"
+    },
+    {
+      "path": "src/check14.mjs",
+      "sha256": "0a20303efb45e470df1c9bc37380d39bdb4a6a8b942eeb7da67e906d2874847c"
+    },
+    {
+      "path": "src/checks/checks.json",
+      "sha256": "8c7453156cdedf3959ea8d70f2f1d86d6cf484288ca2fc2b0e77941404d93418"
+    },
+    {
+      "path": "src/checks/checks14.json",
+      "sha256": "304f012e1495df119b36590a840d31f1334038024e4cbc266f67ed92a9bcdafb"
+    },
+    {
+      "path": "src/checks/detailcheck.json",
+      "sha256": "e8c83f65f611f3a41f7f448c17376e03dce4119d63e7d9c9e1d46680c8ae267a"
+    },
+    {
+      "path": "src/checks/dormfit.json",
+      "sha256": "16c590793e7733a039ef917642c47c3bbe0f5caa4260fa425bc4405bbafc371f"
+    },
+    {
+      "path": "src/checks/foldcheck.json",
+      "sha256": "6881cd4ffebf501483469714a6625cade692328d09f384d26b08d6957f174e85"
+    },
+    {
+      "path": "src/checks/gate_fit.json",
+      "sha256": "99e9495d8f93ded09b83d2b710a09b586135e81eaa183891f6c0bc16397b8416"
+    },
+    {
+      "path": "src/checks/linkcheck.json",
+      "sha256": "fbb0ec5c60224714890b3e67190867496032045f379ac3fc743db663d6856aac"
+    },
+    {
+      "path": "src/checks/merge-review14.json",
+      "sha256": "3ff0ddb5bbda5a641867d198b45a67b310d324e3d93b8c1a33495bc9e92d51ec"
+    },
+    {
+      "path": "src/checks/pagescheck.json",
+      "sha256": "27c9b00d0135a0c945aed494cb4790b68cffc928069188ca1a1c40f5a69b421a"
+    },
+    {
+      "path": "src/checks/photo_fit.json",
+      "sha256": "fde8416d813bbf93d8aa5be244d6e12c81a3c52ef6b813907fc0578d9d0d111c"
+    },
+    {
+      "path": "src/checks/roof_fit.json",
+      "sha256": "a74058fd1ee98db9b43268440278361536fa7f84c3b50b9f964411ba4944b43a"
+    },
+    {
+      "path": "src/checks/routes.json",
+      "sha256": "94d51c8b31d6ac046b88322358c29e9a1f2683a28abe9cd4d4109a1470dbb83f"
+    },
+    {
+      "path": "src/checks/solidcheck.json",
+      "sha256": "2bd43c6d1def33e415573de0eeccaf889771a33c409d567bde540881a9f23731"
+    },
+    {
+      "path": "src/checks/stair-audit14.json",
+      "sha256": "5452303002904ed5c474be73c1cd6ccc1aa4d3ac865a39a29b5fd5e0b092f7c6"
+    },
+    {
+      "path": "src/checks/standcheck.json",
+      "sha256": "ca26ab48bfea01a92fb0bfefd566ec1658fd80109ed6ea88c590d43771063b9d"
+    },
+    {
+      "path": "src/checks/stonecheck.json",
+      "sha256": "5395d79253220c7b5ce9467c8ef50ba793a0a91503e3a992b2ff52504e368bfa"
+    },
+    {
+      "path": "src/checks/treecheck.json",
+      "sha256": "6700f0c31e98060512ecdf0a42c213b1dc83b7c8220ddc0dbed6ec558c7bbaac"
+    },
+    {
+      "path": "src/checks/web-final14.json",
+      "sha256": "92fb53d9ab3a6599e49e6792c4b77f7a604e0b66b4894df86f59cdeedec6820d"
+    },
+    {
+      "path": "src/checks/webcheck.json",
+      "sha256": "bf1a2a8302a55436665520c52a85012014ceac0aacd0d00cd2018cf665e59b77"
+    },
+    {
+      "path": "src/checks/wingscheck.json",
+      "sha256": "55081a405cdebcf35b0341e26d17da7c303314cab8777d5d8de724571e29197f"
+    },
+    {
+      "path": "src/export.mjs",
+      "sha256": "4b122275a5ad98ccfd9dc44b7de101df4995d217838c4757e90b99e7dcbc14b5"
+    },
+    {
+      "path": "src/extract-views.cjs",
+      "sha256": "1ffd5bd3bb32b9b50db4f9a5354bf1309fd13a34c6d61d9575a8138707202a9b"
+    },
+    {
+      "path": "src/gate_fit.json",
+      "sha256": "863bcc59ff4459c6dac4a9fb778b2f64fb7df662c724a8b8e878a47313ff57ca"
+    },
+    {
+      "path": "src/history/v12/Campus.sculta",
+      "sha256": "11e81dd691a4f335ce15e4429f2c2e69d6d15514c36402532e7d378a399fde87"
+    },
+    {
+      "path": "src/history/v12/Prototypes.sculta",
+      "sha256": "b0e7d40588a46aa9c8712aa0824d7a1e7b00f29faa99b8526a1b0c268e5d00ad"
+    },
+    {
+      "path": "src/history/v12/route_support.py",
+      "sha256": "32ffb53143c3a53eed83c084335fae68dcdb95f0d026c22b0d0e542f2fc650a4"
+    },
+    {
+      "path": "src/history/v12/route_test.py",
+      "sha256": "6d63bb11d266fe749e8e604bea19845e53a3926888c872dc0a5ece6b644a51b2"
+    },
+    {
+      "path": "src/history/v12/routes.expected.json",
+      "sha256": "18047c14f89b9b7595d83179af8d6aba4054c852cba4b67164fadfce355777f8"
+    },
+    {
+      "path": "src/history/v12/routes.json",
+      "sha256": "18047c14f89b9b7595d83179af8d6aba4054c852cba4b67164fadfce355777f8"
+    },
+    {
+      "path": "src/history/v13/Annex.sculta",
+      "sha256": "a6b3ef38c95f554e3485369fa45e09615ff54020ece8c6b9727788297093855b"
+    },
+    {
+      "path": "src/history/v13/Auxiliary.sculta",
+      "sha256": "a788847f0cfabe9ffb60beb48ae8684dc49ffe073a9aee1467c1e11788bba8c7"
+    },
+    {
+      "path": "src/history/v13/Block.sculta",
+      "sha256": "cd1b8331f5a314683574240ed0b8ba68f475d85ad62988c2d53158c1a1cb0b6a"
+    },
+    {
+      "path": "src/history/v13/Bridge.sculta",
+      "sha256": "fa843be77026db8503cb47150f57668210d134fe8a3cf6c3707ac1ca0f7ee45f"
+    },
+    {
+      "path": "src/history/v13/Bridges.sculta",
+      "sha256": "005076517a7c88ca1d3fe2613e4e822536d931674f82c5d133e38cacec2be7c3"
+    },
+    {
+      "path": "src/history/v13/Campus.sculta",
+      "sha256": "1b04d3f11ee1357153a5a251fcdfaa5ac2e540f4368110d11b7053915e537727"
+    },
+    {
+      "path": "src/history/v13/Chengyun.sculta",
+      "sha256": "a62a64d670cbf1fcd15e7b7d773ec70d2e177579d690b72b310a1dd87ea409ab"
+    },
+    {
+      "path": "src/history/v13/Circuit.sculta",
+      "sha256": "2c533430cee6f1e6b960b364f28f02469067caaaf28d2cb1fabd02008ed21f27"
+    },
+    {
+      "path": "src/history/v13/Corridor.sculta",
+      "sha256": "37b3c8452057a5ee611bdbf330e4857bfe11e30b8b24c0e406cca543fb8e534d"
+    },
+    {
+      "path": "src/history/v13/Court.sculta",
+      "sha256": "b2ab1f4f39d66b5b387f61e0e1f83d0e5b4880c1cba8bc24c84c86c83172be9e"
+    },
+    {
+      "path": "src/history/v13/CultureTest.sculta",
+      "sha256": "a9b1c1fe26ee39266a69758e6adbc9a6626b658ae04ca51dedb952dd561ba0a2"
+    },
+    {
+      "path": "src/history/v13/Dining.sculta",
+      "sha256": "27c9bdda8fe768e80b9dc7239c1c81b23e500d53781c2596a64e81166c90e756"
+    },
+    {
+      "path": "src/history/v13/DiningDetail.sculta",
+      "sha256": "f29750b8190f27f54e025f7f6ae27d369c1a7c3534beb9344c6fe7acf4a45bb7"
+    },
+    {
+      "path": "src/history/v13/DiningOpen.sculta",
+      "sha256": "c76b25923db3722fb4d7e97ddcb59459e235d2d6b2bfa3ee53f9769fe5a4f493"
+    },
+    {
+      "path": "src/history/v13/DoorTest.sculta",
+      "sha256": "9783600a07b83952f9bd91d0283d196d5c017a90b83b6195edb9ad49e89b89fc"
+    },
+    {
+      "path": "src/history/v13/Dorm.sculta",
+      "sha256": "45f93adaefa9d9b6e1d3b0386fa8666d014e4d33c1e515b75fa431e2b6cd4e3a"
+    },
+    {
+      "path": "src/history/v13/Emblem.sculta",
+      "sha256": "8bea7a98f266d0c8b1cd07ce399843f56af8fd3d5c45972adb60d9eb5f488b53"
+    },
+    {
+      "path": "src/history/v13/Fold.sculta",
+      "sha256": "8d5f22c00925badad775634cf96722532a2e90e2cae9f5ba8cef5de33117779e"
+    },
+    {
+      "path": "src/history/v13/FoldProbe.sculta",
+      "sha256": "57aaa48d4379f31e2b2e3d78d4b19829b04af5b29c9bba52671621e82b9fa044"
+    },
+    {
+      "path": "src/history/v13/FourStairs.sculta",
+      "sha256": "1f91ee926a40e96732471d2efb0b8d1b266782acb649becc1fa4ced6cbd801c6"
+    },
+    {
+      "path": "src/history/v13/FrontLinks.sculta",
+      "sha256": "d4afa27ca96fce991af763f8dbce44cf4d2177a4a2f86bcd3a0206ddf4345b01"
+    },
+    {
+      "path": "src/history/v13/Gallery.sculta",
+      "sha256": "ce897ec39d354b64410cb0f32260e5758f2d5c20c11f6dd7c70e16bbb472c499"
+    },
+    {
+      "path": "src/history/v13/Gate.sculta",
+      "sha256": "fbe56f1aa9f9155b55cb18420c1520ecf7897c6257aa1c1922b02a1f4c407b8b"
+    },
+    {
+      "path": "src/history/v13/Gym.sculta",
+      "sha256": "99d634fb2999ea630e3437a8e37751870eb5f9249bd51c9b83e4245cb2d1c6b2"
+    },
+    {
+      "path": "src/history/v13/JointTable.sculta",
+      "sha256": "f60d50dad983904679b649e2d5234596a79fed4087c8b84fd4e4210036a26b5d"
+    },
+    {
+      "path": "src/history/v13/JointWindow.sculta",
+      "sha256": "3ba498ad00b4f7777094f93630fbcf11f5da3ace4e0bc4a85af8ec132b94f9a5"
+    },
+    {
+      "path": "src/history/v13/Library.sculta",
+      "sha256": "c0dc9e5f99e64b56723a82762c66a914dac469f9e874a10982a9970cbe473dc2"
+    },
+    {
+      "path": "src/history/v13/LinkTest.sculta",
+      "sha256": "494bcabe655423736bbf5cc1eef4a5c3a2b1c5455e8c631b632cc47acafa5a8c"
+    },
+    {
+      "path": "src/history/v13/Main.sculta",
+      "sha256": "ac9480341ebeb5ae0f67239e6c038ece686b20b841561b1edcc3d465b7240bf6"
+    },
+    {
+      "path": "src/history/v13/Measure.sculta",
+      "sha256": "e4ad3b5a6a16f9670bf7792205eb62e9b290b98cc6d4d20f6fa1c021d301164f"
+    },
+    {
+      "path": "src/history/v13/North.sculta",
+      "sha256": "59caa626d4c70d72a47ca86a815b2e18f9a310bfc6b59180ca1682d77c425aac"
+    },
+    {
+      "path": "src/history/v13/NorthCourt.sculta",
+      "sha256": "1a1791d9a3fa3925cb705bea65826f3125f627be2f3b364733c92a2daadfb19e"
+    },
+    {
+      "path": "src/history/v13/Office.sculta",
+      "sha256": "57273cfff47e7c9b244aee86768fb411633728593190ab780b153b93b2276943"
+    },
+    {
+      "path": "src/history/v13/Pavilion.sculta",
+      "sha256": "1eedbc095c8ddb75ba8704353f8fa565d04f702cb9d1d31bb743b0d1b07e7107"
+    },
+    {
+      "path": "src/history/v13/Poet.sculta",
+      "sha256": "b8a5a898843e5f45d952fbae4a93cb883800a230af69fa455dc9f79f418174df"
+    },
+    {
+      "path": "src/history/v13/Pond.sculta",
+      "sha256": "d1ea243d773e40bdd37698da9d205943057859b712d1d74d809b1f9d44cf7567"
+    },
+    {
+      "path": "src/history/v13/Prototypes.sculta",
+      "sha256": "961f95c1d05003f0880bb30b90e6e662af6fa264ddb02b277208d24d5b901d0a"
+    },
+    {
+      "path": "src/history/v13/RearStairs.sculta",
+      "sha256": "aac90193b9cb1d9f835bc276b0f41455819ae867ac9635149b0eec68f61d9652"
+    },
+    {
+      "path": "src/history/v13/RoofSeams.sculta",
+      "sha256": "25cd7ead7d50f647d9f04b747190487bf337c4cd2d26ac0f9034e9a8de541c5c"
+    },
+    {
+      "path": "src/history/v13/Route.sculta",
+      "sha256": "c0514d6ce72365bedc2b66408c864ff58518827772b72aba5b1e7605f32ee889"
+    },
+    {
+      "path": "src/history/v13/Shop.sculta",
+      "sha256": "129425d7fc436ecbc77628b533f1f93e4474734aca8f4ac9e07e7de57b179911"
+    },
+    {
+      "path": "src/history/v13/ShopOpen.sculta",
+      "sha256": "40bd8208bc18062ddf26984c44592dfafa534fa6c2951ce867fb83b4da328179"
+    },
+    {
+      "path": "src/history/v13/Soffit.sculta",
+      "sha256": "92fe9e301d60b230cb2d6c0dc0a6d12c1cd02c0d5532f70abd32dd49f614f9b7"
+    },
+    {
+      "path": "src/history/v13/Stairs.sculta",
+      "sha256": "11a2889c0828a4a9a4db01cba8258149c22fd872980ec6d41f29cce14a76a66f"
+    },
+    {
+      "path": "src/history/v13/Stand.sculta",
+      "sha256": "e09a6e051cdc6769ab6f444f530d2ebc7d08b2c2cbbc79870a8d754a66c74b42"
+    },
+    {
+      "path": "src/history/v13/StoneBond.sculta",
+      "sha256": "6fba5745f62d531e5ac033b34f31d1138b5a49ecea860fd5ef3938c2ab1c5f79"
+    },
+    {
+      "path": "src/history/v13/Study.sculta",
+      "sha256": "69806548c12806273e8f927e08ff1d68a47724914f3cc01728c72c7343c980d8"
+    },
+    {
+      "path": "src/history/v13/StudyOpen.sculta",
+      "sha256": "3b71bb52c0cb22426a250c141a1586511251138abc0083ad4d308dc20452b2ab"
+    },
+    {
+      "path": "src/history/v13/Tablet.sculta",
+      "sha256": "d193baf436fa07defe96fc8af6b86a57a9d485f0095fc50320e234962ea32174"
+    },
+    {
+      "path": "src/history/v13/Title.sculta",
+      "sha256": "e83c13cd6b86d3a227a6a360ef7f5b5caa5cc4d02f28007c65ad5f16449f7ffe"
+    },
+    {
+      "path": "src/history/v13/Track.sculta",
+      "sha256": "ff98f162ea8020047c9e3f2527487fd3350ae42c13b29c2322b3d260f236c158"
+    },
+    {
+      "path": "src/history/v13/Water.sculta",
+      "sha256": "41b5f0c57f69b8c7bd2625851821ff2625586cbef04794e299fb4d8a3f52b359"
+    },
+    {
+      "path": "src/history/v13/West.sculta",
+      "sha256": "188229d445fb32b60cf13060e44e267237be48ad00c7c664f6e47d26c7aecbd3"
+    },
+    {
+      "path": "src/history/v13/Yard.sculta",
+      "sha256": "bff32e83e43a88c139d0c54eb4f63f255ffe57f67f38da3eea2e13aa0c84af13"
+    },
+    {
+      "path": "src/history/v13/export.mjs",
+      "sha256": "4b122275a5ad98ccfd9dc44b7de101df4995d217838c4757e90b99e7dcbc14b5"
+    },
+    {
+      "path": "src/history/v13/gate_fit.json",
+      "sha256": "863bcc59ff4459c6dac4a9fb778b2f64fb7df662c724a8b8e878a47313ff57ca"
+    },
+    {
+      "path": "src/history/v13/model-map.json",
+      "sha256": "7c1ba9ed5de397e809fbb66815dd3beed856ad51cc9fb145e6fa4172496d17d7"
+    },
+    {
+      "path": "src/history/v13/pack.cjs",
+      "sha256": "8981a8380cd8ba6444e63a96433f74b9b84516170c704d73e6f9312c3fadfd45"
+    },
+    {
+      "path": "src/history/v13/prepare-routes.mjs",
+      "sha256": "788db81e215f1c5bbd06c5c10aa761614bcb0b1c75d8c0cca02c0fa6c93cff34"
+    },
+    {
+      "path": "src/history/v13/preview-map.json",
+      "sha256": "005f6173632534e2ba903eb2746f098beec2f3ee1b9f1cd51bc448a7c8b45907"
+    },
+    {
+      "path": "src/history/v13/previews/Annex.png",
+      "sha256": "15f4f7a475009f2c7ce9f86441d2ff3ddbfad5725bcbc85abb3d91bf4358a544"
+    },
+    {
+      "path": "src/history/v13/previews/Auxiliary.png",
+      "sha256": "61af8971bb6d6d9f22fea14af5b39eb46d78731462aa926ffd1e4c87eec8861c"
+    },
+    {
+      "path": "src/history/v13/previews/Block.png",
+      "sha256": "a0d6f181712223877c1d72fc1a0c2fd2fe4ef0e4362941c7ee3d95e075a808bf"
+    },
+    {
+      "path": "src/history/v13/previews/Bridge.png",
+      "sha256": "230daa5c60f7f6dbc8e59b2a3f5b4b2bcbe60f5727d9a755a6873fdae568ba2c"
+    },
+    {
+      "path": "src/history/v13/previews/Bridges.png",
+      "sha256": "fde92b6c038fd6468aa544c8aec96d8165242f3bcb3137697bc8d427a33fc926"
+    },
+    {
+      "path": "src/history/v13/previews/Campus.png",
+      "sha256": "78247d6375ef97eba0ccfba2f7b646f2507954434d87fd9c4398bfc3a5f1ef81"
+    },
+    {
+      "path": "src/history/v13/previews/Chengyun.png",
+      "sha256": "f97ac9044e8ad353fa909baa5a261e5757b1fcf636d53a646dd88b6a700ced70"
+    },
+    {
+      "path": "src/history/v13/previews/Circuit.png",
+      "sha256": "a681e232c691475b5d9abb82f30a6a9028c9a1f0200fcda63effa680c256d315"
+    },
+    {
+      "path": "src/history/v13/previews/Corridor.png",
+      "sha256": "20b896c9aa63d35d5fff9c7943f3c5d06aec162906d26a0dda1f10effc04527c"
+    },
+    {
+      "path": "src/history/v13/previews/Court.png",
+      "sha256": "cf98132b4ca9d00cc5b5c4f53f72bf4d256f833d8d80e74fdde085fee06938e1"
+    },
+    {
+      "path": "src/history/v13/previews/Dining.png",
+      "sha256": "0fdc0bfce9946cc6d9ee6cc34cde3eeae1246fec9e0d22d2b9f94ddf9facaf03"
+    },
+    {
+      "path": "src/history/v13/previews/DiningOpen.png",
+      "sha256": "7de428d464d554947d44e99e035200bf3e8ac12b51f330514b15ceddf82a717e"
+    },
+    {
+      "path": "src/history/v13/previews/Dorm.png",
+      "sha256": "e5c78723302caaa3df954c5a33d4224e24ea2b70d7b84bec8c6c349e2b7e57e9"
+    },
+    {
+      "path": "src/history/v13/previews/Emblem.png",
+      "sha256": "ead5da91fa4e45c79d35c83172afdb894f1cdddbf7f17ef750679f530af18bef"
+    },
+    {
+      "path": "src/history/v13/previews/Fold.png",
+      "sha256": "534a0ce93d5754de0dab69b060892a63a53cfa3ea0e612dd5edb51df95e2af1b"
+    },
+    {
+      "path": "src/history/v13/previews/FourStairs.png",
+      "sha256": "e0612c46ca8c9d4bee857da5ea0f90d9a30dcb663a8b00031bb260117084a8c0"
+    },
+    {
+      "path": "src/history/v13/previews/Gallery.png",
+      "sha256": "6fdb44aadd581376a6fadfb6349e0b5841d213ff48385cc82349cddd4f24e5fb"
+    },
+    {
+      "path": "src/history/v13/previews/Gate.png",
+      "sha256": "3448f8c5e80361afd00d9a053a1bb7f47453ee824b20dd8ce8b99269c89655e0"
+    },
+    {
+      "path": "src/history/v13/previews/GateIso.png",
+      "sha256": "c77f6c059864057ced03b6b27ae444d8c58d747d9fcaa16b7ad0f03289fb12c6"
+    },
+    {
+      "path": "src/history/v13/previews/Gym.png",
+      "sha256": "772d8b09b168aa34aff0cc8ffa37d236a2b0e0ef88cf432a20521d2b631cb0a7"
+    },
+    {
+      "path": "src/history/v13/previews/Library.png",
+      "sha256": "5719128c445d6011d46fe0ad214deab7fe0b99d699e98cfc96a5cfd94210de75"
+    },
+    {
+      "path": "src/history/v13/previews/Main.png",
+      "sha256": "52871275ba644f7b0f613e6eb3ad4852fcb45928bce419dbd4c7ae50e5566735"
+    },
+    {
+      "path": "src/history/v13/previews/North.png",
+      "sha256": "32a21cb6a063af14a6061640aa4e365746c3520e0c46cdc445b4f658836f860b"
+    },
+    {
+      "path": "src/history/v13/previews/NorthCourt.png",
+      "sha256": "8450aff28f2cf881320975cff6ef8151b6621d964e6ab21238855120801ec5e3"
+    },
+    {
+      "path": "src/history/v13/previews/Office.png",
+      "sha256": "fd3208152c5b7c01d59f3a1e88d8b48b55847ffedb0436bf336d8334682cd38d"
+    },
+    {
+      "path": "src/history/v13/previews/Pavilion.png",
+      "sha256": "41d805c9209cfd860abcd5116738beac22fd04b2cca2279a32e13d80030c8a3b"
+    },
+    {
+      "path": "src/history/v13/previews/Plan.png",
+      "sha256": "97d53709581301f7aaf7d85a42675eab8bf6b4eab92d1bae7bfd5b3808d10628"
+    },
+    {
+      "path": "src/history/v13/previews/Poet.png",
+      "sha256": "199d0acb3db4349be0fe3e6fc09db2c2863fe26b8bf48dc15665622f53bf0236"
+    },
+    {
+      "path": "src/history/v13/previews/Pond.png",
+      "sha256": "63990a9890a36bcfc47dd3b4661e0b78f1f5a1c26563d03f15d4b45a1c3f3e25"
+    },
+    {
+      "path": "src/history/v13/previews/RearStairs.png",
+      "sha256": "c3890c362014b4786cdc7390243865327043307e41b9183e8382b1bb6e8e8350"
+    },
+    {
+      "path": "src/history/v13/previews/Route.png",
+      "sha256": "7329771e2b52e5c3c925f89fa5ba14005be08bf594041117029a209302eb0979"
+    },
+    {
+      "path": "src/history/v13/previews/ShopOpen.png",
+      "sha256": "87826010d7f1d9b5112b72342b9d6eec5e4d048d9320f415f7d31141ac54340c"
+    },
+    {
+      "path": "src/history/v13/previews/Soffit.png",
+      "sha256": "84c772c91a0cdf111562db1b83fca9a1a6a522cd003e33adeebcce52e0930c07"
+    },
+    {
+      "path": "src/history/v13/previews/Stairs.png",
+      "sha256": "193461520637d5034d01b81b995ad89e25530949ca648df54d9fd4e35442d441"
+    },
+    {
+      "path": "src/history/v13/previews/Stand.png",
+      "sha256": "2c1a278f32193d368074e0eaa3f979521fadeeee536b2a52ff6fc05ae9d09d49"
+    },
+    {
+      "path": "src/history/v13/previews/StudyOpen.png",
+      "sha256": "37ebd238350ca1993d9092b6c086805f8b3fbf800e6a76a6bc662b090b18b973"
+    },
+    {
+      "path": "src/history/v13/previews/Tablet.png",
+      "sha256": "884502b35ec56aacc80867a891c1eb5946e8237861f5579470bf0faa01bcab18"
+    },
+    {
+      "path": "src/history/v13/previews/Title.png",
+      "sha256": "49f21e8fe7727c8bc0c05368089e3530181d5ec8e3b3911d44b4ca9e1f5a3951"
+    },
+    {
+      "path": "src/history/v13/previews/Track.png",
+      "sha256": "683a5d1c1a24cd96c5cc97d32ca00acdd254a6a6bac651e2890f9d1d8b09a277"
+    },
+    {
+      "path": "src/history/v13/previews/Water.png",
+      "sha256": "0e9c71d11a2c80ded98b2ec302d3841255793614de52b68fa757c7b4e06481b6"
+    },
+    {
+      "path": "src/history/v13/previews/West.png",
+      "sha256": "0171a905f4c7577ea393fbbe78335a6375ea12b1d64a854f7dd4dcdf384ff8f6"
+    },
+    {
+      "path": "src/history/v13/previews/Yard.png",
+      "sha256": "608451064afd4c5b0cb6d28bdf2c1f522d0151ec7a4a9f74865b9ebf9eb58c96"
+    },
+    {
+      "path": "src/history/v13/provenance/detail.py",
+      "sha256": "e99f6e7e166ebed1daf7e1a1d43848d85bb6e0b4265533089ef670f3317d1bc8"
+    },
+    {
+      "path": "src/history/v13/provenance/pack.cjs",
+      "sha256": "6d9f0872a2c4b548dbb1a07a117b6a884ac842d2fa12578569eb190513044b0c"
+    },
+    {
+      "path": "src/history/v13/provenance/route_test_v12.py",
+      "sha256": "7886a79142365bd1feeeda3c6dd157dad8c82c197afd4e0ba864226f54a871fc"
+    },
+    {
+      "path": "src/history/v13/provenance/route_test_v13.py",
+      "sha256": "7bfc799e18d95ece35c9d0c6bb2f5e7d3a955077c7168566b7e1c15559c6dd41"
+    },
+    {
+      "path": "src/history/v13/provenance/webpics.py",
+      "sha256": "452ddbd1a37c5e43057f3f5ba9dd445787ba50d13fe6b5f8fbed8d3d41a1aea2"
+    },
+    {
+      "path": "src/history/v13/rear_stair_probes.py",
+      "sha256": "f00b89e65a20d69944cb980e6cfffd9acb07197feea571fc50a561cad091f865"
+    },
+    {
+      "path": "src/history/v13/render-models.mjs",
+      "sha256": "08896b4ddc81df11a76c50299174e65de46f703e062b64fcdb8a8416e87986a3"
+    },
+    {
+      "path": "src/history/v13/render-previews.mjs",
+      "sha256": "8a96773cea2201b06c43a3fff53b2f4543c5b2b989b48ea0ed5e7fc7ade074d5"
+    },
+    {
+      "path": "src/history/v13/reproducibility.json",
+      "sha256": "e883b88ab91736a742bf7ad1588739424f01f5614cacb4e9fa1a72e55de1e920"
+    },
+    {
+      "path": "src/history/v13/roof_fit.json",
+      "sha256": "27dd6811c379d661ead92d0382c04567eac35cef024c16da3cfc5de2cac4efe6"
+    },
+    {
+      "path": "src/history/v13/route_support.py",
+      "sha256": "002f834577e124e6e0ca2dc27e70fc01d976ea2c1c87cc90824d316dafb85a0f"
+    },
+    {
+      "path": "src/history/v13/route_test.py",
+      "sha256": "6a4ce9852ef410be07bfed57296e890b9510943555d31d6d339ba8c43f34d79a"
+    },
+    {
+      "path": "src/history/v13/routes.expected.json",
+      "sha256": "d8cb17440fc9e0220015e4ca75fb29cc3c2a1120c5aa872eaf4a44ad854af7c5"
+    },
+    {
+      "path": "src/history/v13/routes.json",
+      "sha256": "d8cb17440fc9e0220015e4ca75fb29cc3c2a1120c5aa872eaf4a44ad854af7c5"
+    },
+    {
+      "path": "src/history/v13/template.html",
+      "sha256": "da444f3674b8eeff1b8ed27913d031018feacd731db493bbf31d524ac69376c6"
+    },
+    {
+      "path": "src/history/v13/verify-rebuild.mjs",
+      "sha256": "c85ad3ece2f85d6c0b0ac5f5cdfa310807ca2cd83d79509e05143d5cb6af6864"
+    },
+    {
+      "path": "src/history/v13/viewer.js",
+      "sha256": "a141ab3f80aeef90e1c7d9d170700e45f75e885414ee5c28f41d396390ae50f2"
+    },
+    {
+      "path": "src/model-map.json",
+      "sha256": "ba45cae61f3af0a5df52fb328c8977ee2bc7c82f0eef6b62ed9c0bd191178c75"
+    },
+    {
+      "path": "src/online-assets.mjs",
+      "sha256": "34c32a93e90bd82e81a51655e866d0d866ff3a5967c79ca62989720895eb1178"
+    },
+    {
+      "path": "src/online-keyboard.js",
+      "sha256": "fe98a0d22b9cf23b597b3bf876b5e4f05a88881041cc2652ac4c53e86a731c0f"
+    },
+    {
+      "path": "src/online-mobile.css",
+      "sha256": "c8645b49d2622b90324ac03be1ac7b306d736b59681e208781f88c2b24181664"
+    },
+    {
+      "path": "src/pack.cjs",
+      "sha256": "db068009378769c6616839f97c3d54dc07de715b0f5dd3777accb5dfcf24ed47"
+    },
+    {
+      "path": "src/parameters/DEPENDENCIES.json",
+      "sha256": "b4b74c0d7f658ca4b5eeef3750d43e7ea19169394511ed7ed63d0702cbc0aa92"
+    },
+    {
+      "path": "src/parameters/after.json",
+      "sha256": "a66d687ce8ca5aa4525f3d9040182858a63c01e3cfb81c200aeaf9984d3bc9bd"
+    },
+    {
+      "path": "src/parameters/align_stair14.py",
+      "sha256": "7a5ef2fea17babcf626d5647bf0f08a0164eb8a7b36bbc00875c9ed3f82391d0"
+    },
+    {
+      "path": "src/parameters/angles_source.py",
+      "sha256": "1fc2c0fcf553d8583a4247f95b5d6a895c6026bf9198719627b2b291b84c4588"
+    },
+    {
+      "path": "src/parameters/base10.json",
+      "sha256": "2a781d785caba97906c211a9cc080cb0e8dc72db671950aa970a9f341c5437c9"
+    },
+    {
+      "path": "src/parameters/camera-proof14.json",
+      "sha256": "ced26e97dcb305e663e9ec2920ef411fab062e04afafb2182ad423b40c9a14e6"
+    },
+    {
+      "path": "src/parameters/cameras14.json",
+      "sha256": "af6d6a8000feee531ec42b4996d677d3469e464cb1a84b62107e51108211fa89"
+    },
+    {
+      "path": "src/parameters/campus_source.py",
+      "sha256": "7bef1138743c21c96a48e6ca7acd04352ea857cc6fcc4e703c85e81123431a49"
+    },
+    {
+      "path": "src/parameters/checks.json",
+      "sha256": "8c7453156cdedf3959ea8d70f2f1d86d6cf484288ca2fc2b0e77941404d93418"
+    },
+    {
+      "path": "src/parameters/checks14.json",
+      "sha256": "304f012e1495df119b36590a840d31f1334038024e4cbc266f67ed92a9bcdafb"
+    },
+    {
+      "path": "src/parameters/chengyun_source.py",
+      "sha256": "6fd7ed6488d085256a18c1b5a9b90face3eb13c6f8611549d67c9f21a044a116"
+    },
+    {
+      "path": "src/parameters/compare.py",
+      "sha256": "215aacec954166e107cae54a894e0eb826c150ba1b9bf32475265fcf7b42b962"
+    },
+    {
+      "path": "src/parameters/court14.py",
+      "sha256": "b57daa84b68b42beeb016b7c6c5fce4773157f6e376b34ecf8eecc20e1d893a9"
+    },
+    {
+      "path": "src/parameters/court_source.py",
+      "sha256": "cc695654b9c5a60b4929cfe1c03de53fef7134be9e06864e9057371cf61000c6"
+    },
+    {
+      "path": "src/parameters/culture.py",
+      "sha256": "2488eb973babf34f1885c246dd09f6c5d1afb049f504b151762b546aea4eab7e"
+    },
+    {
+      "path": "src/parameters/detail.py",
+      "sha256": "5fab6e7c82133e152a8742a9b3162c08403cfb98894022848345af4e013a8cc3"
+    },
+    {
+      "path": "src/parameters/detailcheck.json",
+      "sha256": "e8c83f65f611f3a41f7f448c17376e03dce4119d63e7d9c9e1d46680c8ae267a"
+    },
+    {
+      "path": "src/parameters/dining14.py",
+      "sha256": "c2b1490ab628f68ce64a9185ded46f001c285287dfc6cd639a74dfa66ae447cb"
+    },
+    {
+      "path": "src/parameters/dining_photo_details.py",
+      "sha256": "23a9cd2db43ca3b2782b2e0b30a73289bcd61ba7168a3a642ef9e45a11b8c844"
+    },
+    {
+      "path": "src/parameters/dining_source.py",
+      "sha256": "4e187c2c2c4fecaf1a9585356a779654984c7e09cfd2dd706935d7fe2fbea364"
+    },
+    {
+      "path": "src/parameters/door_test.py",
+      "sha256": "62ebb41d54ce4c7c8df6adb1173d659af46883ce5bf26926f2c6739eaf0c2e81"
+    },
+    {
+      "path": "src/parameters/dormfit.json",
+      "sha256": "16c590793e7733a039ef917642c47c3bbe0f5caa4260fa425bc4405bbafc371f"
+    },
+    {
+      "path": "src/parameters/entry_source.py",
+      "sha256": "63cd4c676294c19571f9be8f414ccd466ad5ecc7dfb9993bd5334e80d1866f58"
+    },
+    {
+      "path": "src/parameters/extensions.py",
+      "sha256": "f9ad6d2fe3690ad26206279b45754dd8f43d3f2ddd7d9a4a3fcf88473b6fd2da"
+    },
+    {
+      "path": "src/parameters/facades.py",
+      "sha256": "42ef3c9d954a3c86675b0cfca7701336cce51b2ee167d036e7ffe1ebbef8f738"
+    },
+    {
+      "path": "src/parameters/finish_web14.py",
+      "sha256": "4469e09bde6ab426957714abfdfd94a2a733376e4611fe408be2cbca334ddc42"
+    },
+    {
+      "path": "src/parameters/fold_test.py",
+      "sha256": "3592013106aa2a4d86e4208f1e6307d1341fcf7c376329fc5bbcb7ee187e5c90"
+    },
+    {
+      "path": "src/parameters/foldcheck.json",
+      "sha256": "6881cd4ffebf501483469714a6625cade692328d09f384d26b08d6957f174e85"
+    },
+    {
+      "path": "src/parameters/gallery_test.py",
+      "sha256": "5d6059dfbad83864f22d025adf39d7248f5d717b38d43eb46e61417d298d88a7"
+    },
+    {
+      "path": "src/parameters/gate14.py",
+      "sha256": "d95c025b4d3f28f6e9bcc7209f1a3cbeb3f9b3786bef62535f3eb5ace77f4c4e"
+    },
+    {
+      "path": "src/parameters/gate_fit.json",
+      "sha256": "99e9495d8f93ded09b83d2b710a09b586135e81eaa183891f6c0bc16397b8416"
+    },
+    {
+      "path": "src/parameters/gate_fit.py",
+      "sha256": "fc1e320df832dc57482a2e163f5c295ae517c1288f239af25d8d9c2a060f9610"
+    },
+    {
+      "path": "src/parameters/gate_profile.py",
+      "sha256": "f015a5bb274829362fd17ada677ade89713e1cd2dbb49f047a4e6778eb7f42af"
+    },
+    {
+      "path": "src/parameters/gold-runs14.json",
+      "sha256": "f6f01ee10a390683abbde9621cfb965ab8093a7f9a2e8b064c1bbacf56020d8b"
+    },
+    {
+      "path": "src/parameters/gym14.py",
+      "sha256": "b8e0f05cc3042e341bd53b489d8942d4512f0edc91b3f883ca084f44998b7d9a"
+    },
+    {
+      "path": "src/parameters/heritage12.py",
+      "sha256": "94038406eb21126789e1efc4d10b1c465ef73ee88de2f4bb315a02347b09bb76"
+    },
+    {
+      "path": "src/parameters/inner_stair.py",
+      "sha256": "0d8dd52bc389a305ef1880100399549b4308665edf90bd7401738ef88fe5245e"
+    },
+    {
+      "path": "src/parameters/inspect_pairs.py",
+      "sha256": "da49421750a60dc863765d2a87eb4d05f1736619a624312d4caea53d04c15b4a"
+    },
+    {
+      "path": "src/parameters/interference.py",
+      "sha256": "28772b77ca9b93d6e490ddd81623626bb323e3cfd1cbb680fa4ce630698b71bd"
+    },
+    {
+      "path": "src/parameters/layout.json",
+      "sha256": "e82e705e881288c367c8b80b363a03992c6f461984ac74154a63700912c46b98"
+    },
+    {
+      "path": "src/parameters/lettering.py",
+      "sha256": "eae7c183e4bf01a6ab28240f5f1eb2bfe75841d820a89468db8325d2960c8d2f"
+    },
+    {
+      "path": "src/parameters/link_test.py",
+      "sha256": "e550b1fb09bb8763202c27751feb43e4eca21d2d60ee8411b71db85a4828bda9"
+    },
+    {
+      "path": "src/parameters/linkcheck.json",
+      "sha256": "fbb0ec5c60224714890b3e67190867496032045f379ac3fc743db663d6856aac"
+    },
+    {
+      "path": "src/parameters/merge-review14.json",
+      "sha256": "3ff0ddb5bbda5a641867d198b45a67b310d324e3d93b8c1a33495bc9e92d51ec"
+    },
+    {
+      "path": "src/parameters/merge_review14.py",
+      "sha256": "09cbf2d1a0e70f8dd48ba02f7f1ebc4d69cb9df73a3fee27c0303584c413b4cf"
+    },
+    {
+      "path": "src/parameters/ortho.py",
+      "sha256": "9206d0c63660c924da4a4361d91bb52e2dadcfb1b3e9a7e20080a14ef1510d14"
+    },
+    {
+      "path": "src/parameters/outline.py",
+      "sha256": "f7c162ebb317ae7d2ea672c5bc066a3fc098baf374639b1f3072cefe221a0faf"
+    },
+    {
+      "path": "src/parameters/pagescheck.json",
+      "sha256": "27c9b00d0135a0c945aed494cb4790b68cffc928069188ca1a1c40f5a69b421a"
+    },
+    {
+      "path": "src/parameters/pagescheck.py",
+      "sha256": "4c82934e6bcc89ba54473fd6b87c42c85fc98e5512ceb5624f45a3dd671f8724"
+    },
+    {
+      "path": "src/parameters/parts14.json",
+      "sha256": "61d26666e7d97020df721c82a3815873f1dd7313086f36a268329c32df4eea26"
+    },
+    {
+      "path": "src/parameters/passage.py",
+      "sha256": "9bbf744416777c433ad59b0f9e91524c302b966c3347f189702d92830dd279db"
+    },
+    {
+      "path": "src/parameters/patch_test.py",
+      "sha256": "82edf53a243d30b9483574cc41978f97fd3b9cdd7e740e5cae6834923640e4c6"
+    },
+    {
+      "path": "src/parameters/paved.json",
+      "sha256": "2565f8c2490297cad4ddf41e82c209839cfa723cbddc5499465d2214c0f7320d"
+    },
+    {
+      "path": "src/parameters/photo_fit.json",
+      "sha256": "fde8416d813bbf93d8aa5be244d6e12c81a3c52ef6b813907fc0578d9d0d111c"
+    },
+    {
+      "path": "src/parameters/photo_test.py",
+      "sha256": "ed7fd87eaa2f24d778750902f5b1646e40f280eccb8d976ce0c9a18b151cb5e7"
+    },
+    {
+      "path": "src/parameters/pipe_source.py",
+      "sha256": "f95ac8bfc47994056e92cc5a273e5b0abbf16f96a939d46703bb687a6f560d07"
+    },
+    {
+      "path": "src/parameters/rear_stairs13.py",
+      "sha256": "011e299de4ce5445706dd97c7db3e123dfe5107d1d521a25a2c8f2a075ac960b"
+    },
+    {
+      "path": "src/parameters/rebuild.py",
+      "sha256": "148991a4885fd4158a0b0e94dbb1edc215e1283d9675844cc30c57c6acbe0994"
+    },
+    {
+      "path": "src/parameters/roof-seams.json",
+      "sha256": "68b3a1bce9838794bec1fd2b8e9b09a026d9c371f9e50a76cc0b4664292ee690"
+    },
+    {
+      "path": "src/parameters/roof_compare.py",
+      "sha256": "0e7097de859601532d36a4ba51e16ebff3abaac03861bee29bcf135623a63cd5"
+    },
+    {
+      "path": "src/parameters/roof_fit.json",
+      "sha256": "a74058fd1ee98db9b43268440278361536fa7f84c3b50b9f964411ba4944b43a"
+    },
+    {
+      "path": "src/parameters/roof_fit.py",
+      "sha256": "890bdf94600dc5520ac43555e6e8128c4d28a89ea484fdb7d7c729d76e71a410"
+    },
+    {
+      "path": "src/parameters/route_test.py",
+      "sha256": "7dd9c30faa883091ba8626bb1d3ea3c3f110fd2d88e0b2eac8064a907760f0a0"
+    },
+    {
+      "path": "src/parameters/routes.json",
+      "sha256": "94d51c8b31d6ac046b88322358c29e9a1f2683a28abe9cd4d4109a1470dbb83f"
+    },
+    {
+      "path": "src/parameters/seam_test.py",
+      "sha256": "4732cb5b3ba1b74f2a65faa2f4f007760b9c4262a6bf57328b8e31b2ec285fc1"
+    },
+    {
+      "path": "src/parameters/shop_source.py",
+      "sha256": "168c7d5d99ddda321c315ea72db22f187d57b7ea9186e039ea9480d5654d9432"
+    },
+    {
+      "path": "src/parameters/show.py",
+      "sha256": "27313e85336b72c803d83655267dc3ec5dd2b0b2f6043ca757507eb740c3df13"
+    },
+    {
+      "path": "src/parameters/signature.json",
+      "sha256": "560adde8303270d631f33c9a89aea6dbf2058e317aae3107eb4e25188310aa85"
+    },
+    {
+      "path": "src/parameters/silhouettes.json",
+      "sha256": "700ec38252151d008bf93cb7c344aba8229797ad2bc8f2e10721c4fce45ea0cd"
+    },
+    {
+      "path": "src/parameters/site_source.py",
+      "sha256": "5d3263337946fec0606d22b694d21e0890d8e87f337f08f2273d07cd65993123"
+    },
+    {
+      "path": "src/parameters/sky.json",
+      "sha256": "11edbe4b5eaab0a9abb73b08dc78200a85d104c5124b4502411d2cef5cc32785"
+    },
+    {
+      "path": "src/parameters/solid_test.py",
+      "sha256": "b237de07e9be9e9c951b9a86f6c1d79849e08673b153695175fadc94ec823106"
+    },
+    {
+      "path": "src/parameters/solidcheck.json",
+      "sha256": "2bd43c6d1def33e415573de0eeccaf889771a33c409d567bde540881a9f23731"
+    },
+    {
+      "path": "src/parameters/stair-audit14.json",
+      "sha256": "5452303002904ed5c474be73c1cd6ccc1aa4d3ac865a39a29b5fd5e0b092f7c6"
+    },
+    {
+      "path": "src/parameters/stair-before14.json",
+      "sha256": "ed8d2e5e8c3d6293ee17e21b28b188f2de3cedcc950aedb8fe1d6563c982da05"
+    },
+    {
+      "path": "src/parameters/stair-params14.json",
+      "sha256": "fc078aead18cf9bd74a5708ff99f5a93fe33b6181ce2264d2e457f6edd88ba43"
+    },
+    {
+      "path": "src/parameters/stair_check14.py",
+      "sha256": "369aea6dd3aee6cb316d4a522e6a388fb410930415aff9dbee961eff76a7ef0d"
+    },
+    {
+      "path": "src/parameters/stand_front14.py",
+      "sha256": "b7657767c9935c0b5005ca3510ebf6ac3dc3d0ad91911f30e913101b289fa4ad"
+    },
+    {
+      "path": "src/parameters/stand_test.py",
+      "sha256": "f1fe153f5097ee192232facdae9d755c376accbe920d26cf577bbcb08df6b09d"
+    },
+    {
+      "path": "src/parameters/standcheck.json",
+      "sha256": "ca26ab48bfea01a92fb0bfefd566ec1658fd80109ed6ea88c590d43771063b9d"
+    },
+    {
+      "path": "src/parameters/standpatch.py",
+      "sha256": "d6bb20cc76340556f0ae8bf62607af7c5caa8e5f8808ca302b5af351ead6a7c0"
+    },
+    {
+      "path": "src/parameters/stone_test.py",
+      "sha256": "fd4aab9897b0dbc6f366f16d77e37e42c5811855c8878b4d8a91430e9291b3ac"
+    },
+    {
+      "path": "src/parameters/stonecheck.json",
+      "sha256": "5395d79253220c7b5ce9467c8ef50ba793a0a91503e3a992b2ff52504e368bfa"
+    },
+    {
+      "path": "src/parameters/teaching_source.py",
+      "sha256": "ee229a9aed2fde12a4a0889bb73e5a9b5fe51918224bcd311c5168fc03ab0098"
+    },
+    {
+      "path": "src/parameters/verify_model.py",
+      "sha256": "10d6523a04e0da4dca68aca114b25b72356854e11e07b5e27aac73456442d443"
+    },
+    {
+      "path": "src/parameters/webpics.py",
+      "sha256": "4ee2554604fc15bd3a7c5e287b77d96e4ad6322cf36e93afa51e7c91b28b9826"
+    },
+    {
+      "path": "src/parameters/webtest.py",
+      "sha256": "5a5de1d0a797213dadbaac3b9732d3cc0f126c8f30aa7239249b07e29f89f9ec"
+    },
+    {
+      "path": "src/parameters/west_stand.py",
+      "sha256": "f67ce515314a6372031654d0a0e398607d5e7cc3e6d8cb38e9305a2bd085eb55"
+    },
+    {
+      "path": "src/parameters/window12_check.py",
+      "sha256": "bac7382d7fd191ecb7b14e8200be798e884014656d8f436ba34363e3d788162d"
+    },
+    {
+      "path": "src/parameters/wings_source.py",
+      "sha256": "47d0675187e6fcaa3a0c1d1f79d07c98b1a0f8281b40ef20670c9ef682f9de94"
+    },
+    {
+      "path": "src/parameters/zoom.py",
+      "sha256": "e557e477a09fab0767dc9cf80e0c4792ff67c6bb228e45fce9b15cbf9e49fd84"
+    },
+    {
+      "path": "src/prepare-routes.mjs",
+      "sha256": "c73d92bdc7fd5f2ef52232dfb09d66e8c9d1d287a0f192195b155b4e83aad9b1"
+    },
+    {
+      "path": "src/preview-map.json",
+      "sha256": "4e89097c4130fa192d0bb0e0533c8ecae5b97617b977f9da6b3c6f98cae37647"
+    },
+    {
+      "path": "src/previews/Annex.png",
+      "sha256": "15f4f7a475009f2c7ce9f86441d2ff3ddbfad5725bcbc85abb3d91bf4358a544"
+    },
+    {
+      "path": "src/previews/Auxiliary.png",
+      "sha256": "c8912c432ba23c2eb6bcb297c26b40b1b7bf15cb8df22729667db26835deb085"
+    },
+    {
+      "path": "src/previews/Block.png",
+      "sha256": "5e5674d7c9241cbeff3e90167584f01569de43572e1cb4b87a24ca9607f2fd8f"
+    },
+    {
+      "path": "src/previews/Bridge.png",
+      "sha256": "230daa5c60f7f6dbc8e59b2a3f5b4b2bcbe60f5727d9a755a6873fdae568ba2c"
+    },
+    {
+      "path": "src/previews/Bridges.png",
+      "sha256": "975aafcdc54d34e4f0590281e2560000c8567a871a26b575dfa992d4d990dc60"
+    },
+    {
+      "path": "src/previews/Campus.png",
+      "sha256": "1f44fb9d9bf7d0e4c9ab7cd26a9b07a515e6846e9bb0929114c300a416355bdd"
+    },
+    {
+      "path": "src/previews/Chengyun.png",
+      "sha256": "d4ddbae7be599b89d93485015887742a00a40fa34c71026b0a40402cc4d1d61a"
+    },
+    {
+      "path": "src/previews/Circuit.png",
+      "sha256": "15af41675944b8cb603db5ad20fc46731715b3dacfbf8c14aacab3453742e14f"
+    },
+    {
+      "path": "src/previews/Corridor.png",
+      "sha256": "20b896c9aa63d35d5fff9c7943f3c5d06aec162906d26a0dda1f10effc04527c"
+    },
+    {
+      "path": "src/previews/Court.png",
+      "sha256": "514f778e09d6c89dcd2f382c12afabcc9bfa9bfdc481a4385525a6eae502bb8f"
+    },
+    {
+      "path": "src/previews/Dining.png",
+      "sha256": "0fdc0bfce9946cc6d9ee6cc34cde3eeae1246fec9e0d22d2b9f94ddf9facaf03"
+    },
+    {
+      "path": "src/previews/DiningCeiling14.png",
+      "sha256": "65f4887a5d02680215d251a4f9c89dc6e2525f23f09ca119c401d468d1ea4bdb"
+    },
+    {
+      "path": "src/previews/DiningDetail.png",
+      "sha256": "5108133766718f95b25bd5e59ff786218cc701ec86dcf31c3fcbdaea2a3eabbd"
+    },
+    {
+      "path": "src/previews/DiningOpen.png",
+      "sha256": "0aa5d719094879d270e044b4b99dc4fa2ac8b5e8fc094bea54a187d32ec2ffa6"
+    },
+    {
+      "path": "src/previews/Dorm.png",
+      "sha256": "ebd9826043068121469a1d9038c988a452dba79505ab6fd4224b4156ada15ae2"
+    },
+    {
+      "path": "src/previews/Emblem.png",
+      "sha256": "ead5da91fa4e45c79d35c83172afdb894f1cdddbf7f17ef750679f530af18bef"
+    },
+    {
+      "path": "src/previews/Fold.png",
+      "sha256": "534a0ce93d5754de0dab69b060892a63a53cfa3ea0e612dd5edb51df95e2af1b"
+    },
+    {
+      "path": "src/previews/FourStairs.png",
+      "sha256": "58abd815d509e3ef053c7a0932a47d0532ae3afa21403f6b1ead839b72616726"
+    },
+    {
+      "path": "src/previews/FrontStairDetail.png",
+      "sha256": "b6333d2fc7a62920fee8eecd8fffaf29c426a577b0a82841b55ecffd72ecdf27"
+    },
+    {
+      "path": "src/previews/Gallery.png",
+      "sha256": "03e6030c7ba9cd56a1b32eff3b56050a8f12101c829571857913d5059648f485"
+    },
+    {
+      "path": "src/previews/Gate.png",
+      "sha256": "290ad0e3c652cb8e54860c6eed334cd73f240bb640ff7327e7e21e8de42108b2"
+    },
+    {
+      "path": "src/previews/GateIso.png",
+      "sha256": "c3bc3a8de168f5ee745830443259b200433c65d828b649cf1ddf26b82c6cc381"
+    },
+    {
+      "path": "src/previews/Gym.png",
+      "sha256": "5a19a49b48715ab68f89f6a53d4b34cf8fbebfc8fa450155af92fb9bbdce4440"
+    },
+    {
+      "path": "src/previews/GymOpen.png",
+      "sha256": "62f05360950047d38f117885d228876e8e5b14118225e23444d2b6a5909c367f"
+    },
+    {
+      "path": "src/previews/GymRoof.png",
+      "sha256": "5e158a9c3db8a6259c7f3e13947f1e80ee14334bf5b5f84bb17e480b3ac82955"
+    },
+    {
+      "path": "src/previews/Library.png",
+      "sha256": "a2ab622febc3b51ced8981b40560a566fe2f0300655559b3cb353b869d241c9b"
+    },
+    {
+      "path": "src/previews/Main.png",
+      "sha256": "b996863970f4d7dc6f056ee6006c69dd5cf556c5575904a4941c39e8b5d41596"
+    },
+    {
+      "path": "src/previews/North.png",
+      "sha256": "d26ddf6bd571040a620fee53d7196ace4bce5558c0e823b0078e171f99ad9224"
+    },
+    {
+      "path": "src/previews/NorthCourt.png",
+      "sha256": "fc5ba21a6f05eaefc3dac5a8d43b17cf86b841ff5d837c4d5ad384174fe6b41b"
+    },
+    {
+      "path": "src/previews/Office.png",
+      "sha256": "cce9307fbcd3e2151d38484c8cf84bcc3ead4c8b65b1ed1933f34b06300da493"
+    },
+    {
+      "path": "src/previews/Pavilion.png",
+      "sha256": "41d805c9209cfd860abcd5116738beac22fd04b2cca2279a32e13d80030c8a3b"
+    },
+    {
+      "path": "src/previews/Plan.png",
+      "sha256": "e5fd776a9d82dcd79102c7ca089d39e9392a5bc194d13f1dfa7e80dc6906cf30"
+    },
+    {
+      "path": "src/previews/Poet.png",
+      "sha256": "199d0acb3db4349be0fe3e6fc09db2c2863fe26b8bf48dc15665622f53bf0236"
+    },
+    {
+      "path": "src/previews/Pond.png",
+      "sha256": "fc62156285d08a55bfee50867f950b89b223664a3993d96de45ce082e74e7842"
+    },
+    {
+      "path": "src/previews/RearStairs.png",
+      "sha256": "5e54c8bf561ab97d22ee363c848b60c1740b1ac335021e22ae3212ffd23d0468"
+    },
+    {
+      "path": "src/previews/Route.png",
+      "sha256": "d2f1bcbb229f0a710b2f9c9e8f3b38eecffb44028a8321425538e2b735ec8d6d"
+    },
+    {
+      "path": "src/previews/ShopOpen.png",
+      "sha256": "87826010d7f1d9b5112b72342b9d6eec5e4d048d9320f415f7d31141ac54340c"
+    },
+    {
+      "path": "src/previews/Soffit.png",
+      "sha256": "84c772c91a0cdf111562db1b83fca9a1a6a522cd003e33adeebcce52e0930c07"
+    },
+    {
+      "path": "src/previews/Stairs.png",
+      "sha256": "193461520637d5034d01b81b995ad89e25530949ca648df54d9fd4e35442d441"
+    },
+    {
+      "path": "src/previews/Stand.png",
+      "sha256": "bffd714f0e721ffc3969fac71c5646aa415550865c53218c33675dcc69f88e96"
+    },
+    {
+      "path": "src/previews/StandBase.png",
+      "sha256": "f43f002397a4feb959159b52ceb2854d4329bb8aa420f6738e6c36093a97f116"
+    },
+    {
+      "path": "src/previews/StudyOpen.png",
+      "sha256": "37ebd238350ca1993d9092b6c086805f8b3fbf800e6a76a6bc662b090b18b973"
+    },
+    {
+      "path": "src/previews/Tablet.png",
+      "sha256": "e3a22dea4cf7e77f3d323faa9a169d0b25e126fa0761f6d094fce1d6bf4bfcdb"
+    },
+    {
+      "path": "src/previews/Title.png",
+      "sha256": "49f21e8fe7727c8bc0c05368089e3530181d5ec8e3b3911d44b4ca9e1f5a3951"
+    },
+    {
+      "path": "src/previews/Track.png",
+      "sha256": "443399ed1f0b04ab9c96cfce828e6bbd8e0419d5a1beae14ef3949d7f317cd87"
+    },
+    {
+      "path": "src/previews/Water.png",
+      "sha256": "0e9c71d11a2c80ded98b2ec302d3841255793614de52b68fa757c7b4e06481b6"
+    },
+    {
+      "path": "src/previews/West.png",
+      "sha256": "0171a905f4c7577ea393fbbe78335a6375ea12b1d64a854f7dd4dcdf384ff8f6"
+    },
+    {
+      "path": "src/previews/Yard.png",
+      "sha256": "1a9ca89c8835ff231f232de8c0b63e702da63bb739447212b22b9815d0a4909b"
+    },
+    {
+      "path": "src/provenance/detail.py",
+      "sha256": "e99f6e7e166ebed1daf7e1a1d43848d85bb6e0b4265533089ef670f3317d1bc8"
+    },
+    {
+      "path": "src/provenance/pack.cjs",
+      "sha256": "6d9f0872a2c4b548dbb1a07a117b6a884ac842d2fa12578569eb190513044b0c"
+    },
+    {
+      "path": "src/provenance/route_test_v12.py",
+      "sha256": "7886a79142365bd1feeeda3c6dd157dad8c82c197afd4e0ba864226f54a871fc"
+    },
+    {
+      "path": "src/provenance/route_test_v13.py",
+      "sha256": "7bfc799e18d95ece35c9d0c6bb2f5e7d3a955077c7168566b7e1c15559c6dd41"
+    },
+    {
+      "path": "src/provenance/webpics.py",
+      "sha256": "452ddbd1a37c5e43057f3f5ba9dd445787ba50d13fe6b5f8fbed8d3d41a1aea2"
+    },
+    {
+      "path": "src/rear_stair_probes.py",
+      "sha256": "39f39e3d64d55b1f8e955ca94759f43f63c0b7b13663faf818aec33ec097c860"
+    },
+    {
+      "path": "src/render-models.mjs",
+      "sha256": "08896b4ddc81df11a76c50299174e65de46f703e062b64fcdb8a8416e87986a3"
+    },
+    {
+      "path": "src/render-previews.mjs",
+      "sha256": "8a96773cea2201b06c43a3fff53b2f4543c5b2b989b48ea0ed5e7fc7ade074d5"
+    },
+    {
+      "path": "src/reproducibility.json",
+      "sha256": "9de0a0361c83b9720d9016932dc34f911a7efb3f6bdb9408ad55dc1c1a32a2c2"
+    },
+    {
+      "path": "src/roof_fit.json",
+      "sha256": "27dd6811c379d661ead92d0382c04567eac35cef024c16da3cfc5de2cac4efe6"
+    },
+    {
+      "path": "src/route_support.py",
+      "sha256": "3de699046a1cb063b550684ec492c8306997d831d102974df15d1d93884892e9"
+    },
+    {
+      "path": "src/route_test.py",
+      "sha256": "aac4463ef29756faad53905676e59ae652615acf81fd7791ab7c987ab3099602"
+    },
+    {
+      "path": "src/routes.expected.json",
+      "sha256": "94d51c8b31d6ac046b88322358c29e9a1f2683a28abe9cd4d4109a1470dbb83f"
+    },
+    {
+      "path": "src/routes.json",
+      "sha256": "94d51c8b31d6ac046b88322358c29e9a1f2683a28abe9cd4d4109a1470dbb83f"
+    },
+    {
+      "path": "src/source-groups.json",
+      "sha256": "616795132f2468216aa9365085fcf4c5fbed43ae5cd23c4e016ef4ab0d4d7753"
+    },
+    {
+      "path": "src/template.html",
+      "sha256": "7f727fad139e14c29fb397193a1721e8a0e05f677ac319c9ef3f275ef85e7b4a"
+    },
+    {
+      "path": "src/update-views.mjs",
+      "sha256": "2bd2ba341b07cc03a247a847f8a7714d4f7b01e2695ee7f529b6dab8f377ef04"
+    },
+    {
+      "path": "src/verification-history14/README.md",
+      "sha256": "da1f3d5c0bd553ed60a5e5e6ff5d8b5472c76c51c11f0acfebacd287beed9d0a"
+    },
+    {
+      "path": "src/verification-history14/clean-install.json",
+      "sha256": "a087699da774ba0babfa36583a3e0f21e8b94f10d350af9105125adb2387d46d"
+    },
+    {
+      "path": "src/verification-history14/legacy-browser.json",
+      "sha256": "943a0390f6489417fae77254ddc99d89631f93d40dc86c37ae003457878be9c7"
+    },
+    {
+      "path": "src/verification-history14/local-browser.json",
+      "sha256": "b2f7ae89a44bd5778481909d90cd1e45913a114642f744ab5a1ed3ab3f631c3c"
+    },
+    {
+      "path": "src/verification-history14/online-browser.json",
+      "sha256": "172a06e94d6374b67e7da3cfd60d1dd733a2af55db68eac6176cf6078cc44932"
+    },
+    {
+      "path": "src/verification-history14/online-legacy-browser.json",
+      "sha256": "3cc7d2102a4fd3d048cb36250fa541e2e34dd795a4b86b8b8e1b1d840a645688"
+    },
+    {
+      "path": "src/verification-history14/online-resources.json",
+      "sha256": "6ea3388a8b8fd8a8264d1be768bd92b4b21d830c857712652f5c1ef34d485a4e"
+    },
+    {
+      "path": "src/verification-history14/previous-public-failure.json",
+      "sha256": "08aff5540b10bd84f8310e6244854f277f77367578f61bcd6bf3dcb48b3b58ab"
+    },
+    {
+      "path": "src/verification-history14/security.json",
+      "sha256": "bf0595d855023686e43ee8d229a569d9cd34b914a7ba31a2194c18430400614b"
+    },
+    {
+      "path": "src/verification-history14/source-integrity.json",
+      "sha256": "3266a23b15918f8d1aa105c57c108a0887909ae4576c54a643d4584c00515e1f"
+    },
+    {
+      "path": "src/verification-online14/clean-network-rebuild.json",
+      "sha256": "7673c136eb0022a09f2475cc20d0e431ec1b88a7194ec4365bf6abd3e88f5446"
+    },
+    {
+      "path": "src/verification-online14/local-browser.json",
+      "sha256": "bc0279ad728af1c904a1bcf79a039dc20042ce7803e5ad39270d2d9c9b23e747"
+    },
+    {
+      "path": "src/verification-online14/security.json",
+      "sha256": "6f0916bec7b86a8880a40f03cc6cbd50d4088932d17f12ac23554575bd2fc6a1"
+    },
+    {
+      "path": "src/verification-online14/shader-strings.json",
+      "sha256": "2a9006b44cc7be833eb4390b6c0b8656f37dfe008294ed6dcc5aaafd7ea96dd6"
+    },
+    {
+      "path": "src/verification-online14/source-integrity.json",
+      "sha256": "69e2380d3c9a4c551146dd86010830e096e3ce41d53d47ddae1cf31332535606"
+    },
+    {
+      "path": "src/verification-online15/README.md",
+      "sha256": "474afc57ee9d7c9d25a47af8985c90b40e1e77e1466c66efed5a5907e610959a"
+    },
+    {
+      "path": "src/verification-online15/browser-cache.json",
+      "sha256": "0cafb4e3966e7775cf6d40102f855e8b18e991ee57261e2036d1ac3bff7ed1c4"
+    },
+    {
+      "path": "src/verification-online15/clean-install.json",
+      "sha256": "9f435039d510abf8f82de5c08379b513bd2302c3ac61389f10f6deea77361343"
+    },
+    {
+      "path": "src/verification-online15/local-browser.json",
+      "sha256": "9d3e0ac2eef8356525a0d48723f51a9fbe026ee268a87a3464ab879f1c5e416b"
+    },
+    {
+      "path": "src/verification-online15/mobile-layout.json",
+      "sha256": "20c0b177ffdc3b7d400748b7991a82bb687307b5d7085cc8bcc4c79ca6d62faa"
+    },
+    {
+      "path": "src/verification-online15/online-browser.json",
+      "sha256": "f755739fb420baf4a1b91a166e7164e4a38fa2fa46c8f175d443223a2422fa08"
+    },
+    {
+      "path": "src/verification-online15/online-history-browser.json",
+      "sha256": "78a75f5c801d24d0e2a7f24106caa000a25fea1565f4b9364526ff5e4d5192ee"
+    },
+    {
+      "path": "src/verification-online15/online-resources.json",
+      "sha256": "dea4d8e35ebd697483812f57bf2b1ea71f8880abfb7dbb01dc5c4e484c728524"
+    },
+    {
+      "path": "src/verification-online15/previous-regressions.json",
+      "sha256": "48a52435bf4eeec3f1e137ee7c5b7d4faa92a250a8090cdb3fba2c3e201a4484"
+    },
+    {
+      "path": "src/verification-online15/runtime-browser.json",
+      "sha256": "13d835164aa2995fa77c614511b40805316d2b36921ba8d2302a92f5485f294f"
+    },
+    {
+      "path": "src/verification-online15/runtime-node.json",
+      "sha256": "d55ae19f97f7c70720d47de1fa0c34b2e943fb30834fd76b999f6ff33b588b0c"
+    },
+    {
+      "path": "src/verification-online15/source-integrity.json",
+      "sha256": "49961e3f6ca79e35529d02b0706d3a24ca1b6cae4a33a3c89b93736a96c80a2e"
+    },
+    {
+      "path": "src/verification14/cameras.json",
+      "sha256": "3f5fb94402d81820f70821ca1f4eeac8e9c19f1d2235eb41b2f8db63889d8726"
+    },
+    {
+      "path": "src/verification14/clean-rebuild.json",
+      "sha256": "f8b19fbe125694a1eb5ea9cce34c1b3e7dfcc928d8302878da0ce5589e79d69c"
+    },
+    {
+      "path": "src/verification14/models.json",
+      "sha256": "9f41bab4245f071719a337b60bb753879a26174ace294f0ea02033ab1417a60b"
+    },
+    {
+      "path": "src/verification14/portable-capture.json",
+      "sha256": "0afebaa687d90128c3dd1200068ae3d69d77a7e073e23c1be7532e1324a4cebd"
+    },
+    {
+      "path": "src/verification14/previews.json",
+      "sha256": "f6b3f5fcf70a6bdb78a55afd7e44692ad6ac35862568f272755b4cf67b78166b"
+    },
+    {
+      "path": "src/verification14/public-final-scan.json",
+      "sha256": "4d88762e475430f4e64e83f45886ff50fa6f1d749b8629630e483f25e05c753f"
+    },
+    {
+      "path": "src/verification14/public-negative-tests.json",
+      "sha256": "8fd7b2a88c9920a60f1c6636320c60ecb99ad99a0dc7552fc892c7a3cde1a50e"
+    },
+    {
+      "path": "src/verification14/public-scan.json",
+      "sha256": "a30f9b96e8659a08c36c25b7093dc3c226a3c379d3da7288d07cc1c140d28bbc"
+    },
+    {
+      "path": "src/verification14/source-unchanged.json",
+      "sha256": "1e530654bb75b122be05e3f09b108c4f41f440fd496cae03ee36a203d6b32df6"
+    },
+    {
+      "path": "src/verification14/tested-core.json",
+      "sha256": "1b7b4a144032e2da896b0525960292e3de5bde2d1ff42f4fb147dc0cd009bcd4"
+    },
+    {
+      "path": "src/verify-previews.mjs",
+      "sha256": "1a8e77bd0c7faec28fea82a9f0435ca4d9ec6a747f2dabc0a5511295bf026cd5"
+    },
+    {
+      "path": "src/verify-rebuild.mjs",
+      "sha256": "c85ad3ece2f85d6c0b0ac5f5cdfa310807ca2cd83d79509e05143d5cb6af6864"
+    },
+    {
+      "path": "src/view-previews/camera-map.json",
+      "sha256": "6c9aa5907f04a8ace189e49b2269f03fe65e5413475ce98d5832b658bb3d5195"
+    },
+    {
+      "path": "src/view-previews/view-000.png",
+      "sha256": "12ce363d5f01dec06acbe4f7fcde1330bd1e0c11234718e383a9d676abcdfa73"
+    },
+    {
+      "path": "src/view-previews/view-001.png",
+      "sha256": "958e1ad53d3dd88301cfbec05656e4b955f91ca4c801e29c894e6b17056ca50d"
+    },
+    {
+      "path": "src/view-previews/view-002.png",
+      "sha256": "f0841d47548c2f6e43c5a6bd150237a12dd86a35e786a89471ec5edb29adbe9d"
+    },
+    {
+      "path": "src/view-previews/view-003.png",
+      "sha256": "5c0a57d7d54721e2cafb397f8610a21d0ac831f64af50ad9f1763ece5cfde9d8"
+    },
+    {
+      "path": "src/view-previews/view-004.png",
+      "sha256": "61c17788538b1608af8bac16dd14ae7a3010f65ad38d61f05a66b019e2a2f324"
+    },
+    {
+      "path": "src/view-previews/view-005.png",
+      "sha256": "687a49824b434b87bd172415b7553f649f57084ff23bd5fc2a553d183aa51a77"
+    },
+    {
+      "path": "src/view-previews/view-006.png",
+      "sha256": "7a9576c28423c3a89744a60dcbf1714407d54dc7dd29803123a2965a2cc1d729"
+    },
+    {
+      "path": "src/view-previews/view-007.png",
+      "sha256": "ed403362a8058b51ed731c9080bb2515f7175d8b89f29b7a3d6c079687367bdd"
+    },
+    {
+      "path": "src/view-previews/view-008.png",
+      "sha256": "82787c60f72b9a6cfa56f7dc6221c1120d7023c29f257caeafbfbe86e02d04d0"
+    },
+    {
+      "path": "src/view-previews/view-009.png",
+      "sha256": "0c938066d0e28810d0133a8f6dd568be74dcb36665312faab0b13eb956249c9e"
+    },
+    {
+      "path": "src/view-previews/view-010.png",
+      "sha256": "1fa649fdc8bbf22a1d89acd0143b2aa58cd648e9b971f20f6050fef4af5bf711"
+    },
+    {
+      "path": "src/view-previews/view-011.png",
+      "sha256": "d52c5dd48cea656fb1fb999892ee56c091e01c66118ff5a96cc49e3fb6a9b353"
+    },
+    {
+      "path": "src/view-previews/view-012.png",
+      "sha256": "587deaea99560e9c20317e5e63023934ee51c429dc1f17451bce43ccb5b455af"
+    },
+    {
+      "path": "src/view-previews/view-013.png",
+      "sha256": "17817093a010267d329f2d83cb4a08914dfb4efeaa2d4b37e35154b22f194cb1"
+    },
+    {
+      "path": "src/view-previews/view-014.png",
+      "sha256": "26ef156e3ede09b5aec868d0fdb7f12e2f265336fe17ac82b184de2c0cdccec5"
+    },
+    {
+      "path": "src/view-previews/view-015.png",
+      "sha256": "bc8944e6c2f4b3fa5bf22070c6bcaf470701df844d9ec90b1a16e58eee7c4905"
+    },
+    {
+      "path": "src/view-previews/view-016.png",
+      "sha256": "91f1f7272ba22fa856a58a1f9abc9309ca20c78cdc122c14304752174010a650"
+    },
+    {
+      "path": "src/view-previews/view-017.png",
+      "sha256": "749b2465d6137a714cbdd78d6d0345b55327b14dc0447453b03e46df2b456918"
+    },
+    {
+      "path": "src/view-previews/view-018.png",
+      "sha256": "73f0997a408ed4f3ff8cbc5d9c932ce484f884881d6e2d0245b873610a4181c7"
+    },
+    {
+      "path": "src/view-previews/view-019.png",
+      "sha256": "88dc70b7fcc86a63df35f3be1f441f9776a5ab018b569bd87e631d1a142015ca"
+    },
+    {
+      "path": "src/view-previews/view-020.png",
+      "sha256": "a968affc59f8cceb03cbee24b8c81ab2b5c5668db21ce7aaf6712333ace07bcb"
+    },
+    {
+      "path": "src/view-previews/view-021.png",
+      "sha256": "44fffdb4f8638ecfa573839204b9929a917206820cb071ba8808dcc8eaf8e888"
+    },
+    {
+      "path": "src/view-previews/view-022.png",
+      "sha256": "f9934641e07e345007fa1962e456b4c39a31fc8c46e78455378d1b4fb1332815"
+    },
+    {
+      "path": "src/view-previews/view-023.png",
+      "sha256": "3120c1ec07b3548990e1506ff9ac596950b5d5235948efb034c5635a9eba90cf"
+    },
+    {
+      "path": "src/view-previews/view-024.png",
+      "sha256": "abae13488d33e60b471206d03b377facdadcb6a2985b73e7faca95f21f6e9691"
+    },
+    {
+      "path": "src/view-previews/view-025.png",
+      "sha256": "b4166a2a2ea8cd53ac5bd8e919134f68bd42e9cb0c0410d1c95ef3c9f942580a"
+    },
+    {
+      "path": "src/view-previews/view-026.png",
+      "sha256": "17a270b798ad0236cda3d769b97407560a868401d700f387f39364701f9056fc"
+    },
+    {
+      "path": "src/view-previews/view-027.png",
+      "sha256": "fcf7f1d5b9c925de42efba871882383ea2e2464f0b1d03d2e147090144184cfd"
+    },
+    {
+      "path": "src/view-previews/view-028.png",
+      "sha256": "41232f960ace2f2d5c19a33dd0989dda9ca8267cd56ff2f26767989115a9ce77"
+    },
+    {
+      "path": "src/view-previews/view-029.png",
+      "sha256": "4987da06645f8bcff3bcbb40c8d65b9474c785bba0612b0ff6d2480f4eef899f"
+    },
+    {
+      "path": "src/view-previews/view-030.png",
+      "sha256": "855a7b238c819c539dfc926c0ce92a4f722299dce11beb8d3d7833e0add1909c"
+    },
+    {
+      "path": "src/view-previews/view-031.png",
+      "sha256": "8b3ad0eff5d6f96d04693a479111c5707d9a26881a896a93e92da2c2124c7ce2"
+    },
+    {
+      "path": "src/view-previews/view-032.png",
+      "sha256": "153f479c7b715697c93c0773836325720afb56022f7bdf58a5b3b36e1cafd443"
+    },
+    {
+      "path": "src/view-previews/view-033.png",
+      "sha256": "c69501e11bd13a8a05a810cb2a70a8a2d3f09c764ec2319a88850f23437f1008"
+    },
+    {
+      "path": "src/view-previews/view-034.png",
+      "sha256": "d9e836131b9961e27a0dd6c80997a8ee14f0b8abd17059a8b055fe335cb8fc2c"
+    },
+    {
+      "path": "src/view-previews/view-035.png",
+      "sha256": "cb1d116eb13b0684fc24133b247e58f90399b23a4ec4c6941ff313c2ea2635b9"
+    },
+    {
+      "path": "src/view-previews/view-036.png",
+      "sha256": "72e8221dd880cc98a7812ee10053b218e56db77cd7b12e3ec0563739651e2794"
+    },
+    {
+      "path": "src/view-previews/view-037.png",
+      "sha256": "0b528b31f8cfc72f3366216aafa6e4727f81448bd1b94bf44837ba9ef4cae49d"
+    },
+    {
+      "path": "src/view-previews/view-038.png",
+      "sha256": "cd1a70a85137ab2bec25cbc9c72f9d25fb28704c44bef97d2b43ee8369784828"
+    },
+    {
+      "path": "src/view-previews/view-039.png",
+      "sha256": "a7a43350509a75e01f5599cac026365cbff6d42d391a0e03e195c4d70cf817b5"
+    },
+    {
+      "path": "src/view-previews/view-040.png",
+      "sha256": "a120c2091c8f1828c14c470150a3309508f0d71fa1cd7e53a4a14bf829f64c8c"
+    },
+    {
+      "path": "src/view-previews/view-041.png",
+      "sha256": "d6a3082c0fd94c58152aa6cbd7de7cd9bc2f4985e219bfd937f58b80da3299e6"
+    },
+    {
+      "path": "src/view-previews/view-042.png",
+      "sha256": "b202b23129bacdcb16704e455bed668e0ae2c243e27978a3a6a3df65b73788f6"
+    },
+    {
+      "path": "src/view-previews/view-043.png",
+      "sha256": "041320e31060ae1f8096e51b5176fa482390db859df756b34da7c6b13d726bb5"
+    },
+    {
+      "path": "src/view-previews/view-044.png",
+      "sha256": "dac3b843a16b60599528367bdd97dd40a108e9e4c46327d0078ed6ec1a74e5a6"
+    },
+    {
+      "path": "src/view-previews/view-045.png",
+      "sha256": "cdb194f7a713443b88a4b3fd3fb06e6e5196fe2d50982483ac36fbf3f7075f35"
+    },
+    {
+      "path": "src/view-previews/view-046.png",
+      "sha256": "f25351c0d7a0aa96af5a148290f67eae785c9935de36c7571af2396655404604"
+    },
+    {
+      "path": "src/view-previews/view-047.png",
+      "sha256": "7b2e10163d465326e8d53f8ea04d1693b9c55b04d6a3778ed41f9e2245cdbbba"
+    },
+    {
+      "path": "src/view-previews/view-048.png",
+      "sha256": "3399df95daeefd6441b82a1b737cc40748db51e64660697baedd734fec23fa74"
+    },
+    {
+      "path": "src/view-previews/view-049.png",
+      "sha256": "b2e38f094d32b80205aebf33623beb46e5d236c443c719c4ee2e9dcd9121a787"
+    },
+    {
+      "path": "src/view-previews/view-050.png",
+      "sha256": "873d77be6286516b6c6639db85611aa5bd2919769798358c7879d1ec0a75d390"
+    },
+    {
+      "path": "src/view-previews/view-051.png",
+      "sha256": "357799ebeaa740c385ab1aa62eeb920f4b968748d9d5715470f0d40f4a39ea38"
+    },
+    {
+      "path": "src/view-previews/view-052.png",
+      "sha256": "3914f1a09f05f687f28a64f535a8611bfc83f1b62cbfe1f4dfe9f10b442e3fe8"
+    },
+    {
+      "path": "src/view-previews/view-053.png",
+      "sha256": "307c81df8dbb27c972a0be7aa4b54a2607c9d9937d902fa6751295542f385a8c"
+    },
+    {
+      "path": "src/view-previews/view-054.png",
+      "sha256": "2f2260b970b5f48a44250d0568ee85ac59888e9cfabb25aa4e9d7c5949d38d4d"
+    },
+    {
+      "path": "src/view-previews/view-055.png",
+      "sha256": "381ebc01ef7ceb4f7b3cb077ec6b27d7d8d8aa192070f5658d001840d29b1c74"
+    },
+    {
+      "path": "src/view-previews/view-056.png",
+      "sha256": "05af675b56764ed72718b2d4ca0419ad3568e2cebbad566f8d5e681c8fd95fb3"
+    },
+    {
+      "path": "src/view-previews/view-057.png",
+      "sha256": "1a5b40ca68cbacf3334244848f84b5f3abb8fb7957da1e390ed330677bd02d4d"
+    },
+    {
+      "path": "src/view-previews/view-058.png",
+      "sha256": "06237ea804f1e66a900739ef61913bbe7ca18b7d6a899850fafb1d8814727bcb"
+    },
+    {
+      "path": "src/view-previews/view-059.png",
+      "sha256": "23a3133479082f2a9d5462e1907d40d5264a12862e656e3a03cfc7e34236debb"
+    },
+    {
+      "path": "src/view-previews/view-060.png",
+      "sha256": "3a0f6afc350f5d7aa0077b526bc46045dd96d0dd32599d02d7844a3d4f1d7f95"
+    },
+    {
+      "path": "src/view-previews/view-061.png",
+      "sha256": "135c735483b62d8174ecff1f284221622a555f5cd882fa152f3f036dbea78e3f"
+    },
+    {
+      "path": "src/view-previews/view-062.png",
+      "sha256": "a9355177d71c5dfbc922c203cb6f1b0ad38283d66209f6b174074f0b00e99868"
+    },
+    {
+      "path": "src/view-previews/view-063.png",
+      "sha256": "b612960911f0bbcdc34ef41eae97f8511fa62de5715ec681ffcf1d39db2e6a43"
+    },
+    {
+      "path": "src/view-previews/view-064.png",
+      "sha256": "143dca541bce159d6c0d04ca2a4a5a4bb61c8d4866c6878cd8aab21e3d1c6322"
+    },
+    {
+      "path": "src/view-previews/view-065.png",
+      "sha256": "02bcff3081dcac8407518fbe1f788e45cd328aa1fc568ac4f1467e95e4baf63e"
+    },
+    {
+      "path": "src/view-previews/view-066.png",
+      "sha256": "f456c20ae7f00ce9fdd58457ac4bbf951235089082ee817e67dd59e22ef0caa9"
+    },
+    {
+      "path": "src/view-previews/view-067.png",
+      "sha256": "b197e711d6cc71994684a3fd4292af7536e44f425e246ae17deaa15624ba5de9"
+    },
+    {
+      "path": "src/view-previews/view-068.png",
+      "sha256": "adf90d17367c02a74ab2ac5e7ea0c75de77f2ed37b3d879a294351ba35e913af"
+    },
+    {
+      "path": "src/view-previews/view-069.png",
+      "sha256": "680b5e7af7095b47ae28b775b406c9142c01fabe0a7484363711277132cdfcd0"
+    },
+    {
+      "path": "src/view-previews/view-070.png",
+      "sha256": "174219641e2024dba44d14b23dc840105e5fa7608511069b5adc734863f8c6c1"
+    },
+    {
+      "path": "src/view-previews/view-071.png",
+      "sha256": "8aa1fef67f6e869f2d97eb44dfe4f74827cf18f3bec06d048836e21c278bbf08"
+    },
+    {
+      "path": "src/view-previews/view-072.png",
+      "sha256": "88a6857ae1f0640b3136e39126c2596812c1512c092e5921baa23efc0c07855a"
+    },
+    {
+      "path": "src/view-previews/view-073.png",
+      "sha256": "4583a6b37d81f5686ff13fda1220fe0ff7b6542e6f8f9fb394552d34a6daf5d7"
+    },
+    {
+      "path": "src/view-previews/view-074.png",
+      "sha256": "5f815eecea8803e2f2fc362a7efed82c75b8362177344531928c41e91a41b13d"
+    },
+    {
+      "path": "src/viewer.js",
+      "sha256": "8115c037fbdc89c0d05d5826db7b7e54493d19fad495f2cadc8cb270e6374163"
+    },
+    {
+      "path": "src/views.json",
+      "sha256": "fdcbd4538a13dc585099dc5a539ac1ff728977d26813fa62bd8115534d7f8504"
+    },
+    {
+      "path": "web-assets/Annex.glb.gz",
+      "sha256": "1a41d1bb29bf84567659836ea3b38d47341929c80830f303f6757447e5ea615a"
+    },
+    {
+      "path": "web-assets/Block.glb.gz",
+      "sha256": "87d1adbfda5d62597d8bd1a85ef7a1357cdc428dcfce952a6595b7c8b61a654a"
+    },
+    {
+      "path": "web-assets/Campus.glb.gz",
+      "sha256": "2416c38397778856c6df955dd07d804eb667d368054894b5ebfe0057460d8518"
+    },
+    {
+      "path": "web-assets/Circuit.glb.gz",
+      "sha256": "710984faf04a0dac44e1f33c9dd8f03e61b3fe061a8d0a5a033fce3d60dec329"
+    },
+    {
+      "path": "web-assets/Dining.glb.gz",
+      "sha256": "165f729eb7515c980cfc622076d8cefbfb3e5d13d289a4744ddd9d90297eab19"
+    },
+    {
+      "path": "web-assets/DiningCeiling14.glb.gz",
+      "sha256": "8470a04e146a492c02a4066c91f80f3f9d80042be088493d58185bfa198d5e97"
+    },
+    {
+      "path": "web-assets/DiningDetail.glb.gz",
+      "sha256": "60569f555f5cb4bda05ba610c3f6110cda95772b5583ec74ebc6b7cff88d293b"
+    },
+    {
+      "path": "web-assets/DiningOpen.glb.gz",
+      "sha256": "f860d6e369eb4ae1cb5362e54774b1816682037f1412064e4693015bca9a825b"
+    },
+    {
+      "path": "web-assets/FourStairs.glb.gz",
+      "sha256": "f26a24ec36c21536153cb7e3acdbfc3743b210e5753a79e012d961f217efea41"
+    },
+    {
+      "path": "web-assets/FrontStairDetail.glb.gz",
+      "sha256": "30271e9825d38ece5da45eb73df03ccd7ccb645bc55991168b798a200c548c40"
+    },
+    {
+      "path": "web-assets/Gallery.glb.gz",
+      "sha256": "9fbf75c1b22542e577c51e0f35cd309e895132934b3fc91e49cf170878d29435"
+    },
+    {
+      "path": "web-assets/Gate.glb.gz",
+      "sha256": "555d37186404053424a7b02ab181c7f79e4a164e986efa9ba1407ed9e9676860"
+    },
+    {
+      "path": "web-assets/GymOpen.glb.gz",
+      "sha256": "290f077c6cde0ee3e699df2f3ca67870461d574120e52c5c4fa698bc68b24170"
+    },
+    {
+      "path": "web-assets/GymRoof.glb.gz",
+      "sha256": "003452246cde3e4c9dcdb6d93b7afb3092174b9030e8320ea24ac2072244f2cc"
+    },
+    {
+      "path": "web-assets/North.glb.gz",
+      "sha256": "55c210c447dae062b3c446965cbf968e22b417858c109e62a50bebc74f19d99a"
+    },
+    {
+      "path": "web-assets/RearStairs.glb.gz",
+      "sha256": "aef5c0e162b1becc4c5c713de15cdc7672b61ceb43420e3a020944db2a9f16b9"
+    },
+    {
+      "path": "web-assets/Route.glb.gz",
+      "sha256": "e77b05b7e688c80196e8af89a9ab2692e053daf5de2f4d929c61d57f300a178c"
+    },
+    {
+      "path": "web-assets/ShopOpen.glb.gz",
+      "sha256": "9902e6844a2396fdd70b671fa5f1268032b32c67ce8765e7988c8fdec7449210"
+    },
+    {
+      "path": "web-assets/StandBase.glb.gz",
+      "sha256": "8b292e1cd0fa6a6f7135be287898382a0295af26dda6df19c778f320d40e5f5d"
+    },
+    {
+      "path": "web-assets/StudyOpen.glb.gz",
+      "sha256": "7e941c139781c7050e29d25eb445f012b6dc033f171b7ec7406c86e4c82dd14e"
+    },
+    {
+      "path": "web-assets/Tablet.glb.gz",
+      "sha256": "24ff1cbb48eff10c72237ef32d03f5150dbfe93d99ffd4e18d4e1de83fdee4a8"
+    },
+    {
+      "path": "web-assets/manifest.json",
+      "sha256": "3a2959ee3665141d9110a70bf4170ad4db05baf328e4660d3459f5222cd357ca"
+    },
+    {
+      "path": "web-assets/viewer-b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c.js",
+      "sha256": "b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c"
+    },
+    {
+      "path": "web-assets/viewer.js",
+      "sha256": "b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c"
+    }
+  ],
+  "current_route_recomputed": {
+    "objects": 71621,
+    "queries": 10413,
+    "paths": 500,
+    "walk": 1680,
+    "floor": 7374,
+    "errors": [],
+    "byte_equivalent_json": true
+  }
+}
