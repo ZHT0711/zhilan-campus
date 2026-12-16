@@ -77,7 +77,7 @@ function walk(dir){for(const entry of readdirSync(dir,{withFileTypes:true})){
   binary(gunzipSync(bytes,{maxOutputLength:268435456}),label+' decoded');stats.compressed_resources++;
  }
  else if(/\.(?:png|glb)$/i.test(entry.name))binary(bytes,label);
- else if(/\.(?:py|js|mjs|cjs|html|md|json|sculta|txt|yml|yaml)$/.test(entry.name)||['.gitignore','.gitattributes','.nojekyll'].includes(entry.name)){
+ else if(/\.(?:py|js|mjs|cjs|css|html|md|json|sculta|txt|yml|yaml)$/.test(entry.name)||['.gitignore','.gitattributes','.nojekyll'].includes(entry.name)){
   const text=bytes.toString('utf8');inspectText(text,label);stats.text_files++;
   if(entry.name.endsWith('.html'))html(text,label);
  }

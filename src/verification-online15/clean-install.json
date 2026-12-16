@@ -1,0 +1,51 @@
+{
+  "version": 14,
+  "runtime_revision": 15,
+  "passed": true,
+  "scope": "Fresh reviewed Git index export, locked npm ci, byte-exact network rebuild and checks; not a physical-device or public browser test",
+  "reviewed_git_tree": "84d2f3508f7f808c548411c45c016bb22a0b228c",
+  "checked_staged_file_count": 599,
+  "staged_inventory_sha256": "f4edd34a1517c6b0e1f1da7bb2240315f91afcc96643d433c9a856581c9f8144",
+  "all_exported_blobs_still_exact": true,
+  "dependencies": {
+    "three": "0.180.0",
+    "esbuild": "0.28.2",
+    "sculta-3d": "0.4.6"
+  },
+  "npm_ci_exit_code": 0,
+  "checks": [
+    {
+      "command": "node src/build-online.cjs --check",
+      "exit_code": 0
+    },
+    {
+      "command": "node src/check-online-assets.cjs",
+      "exit_code": 0
+    },
+    {
+      "command": "node src/check-online-keyboard.cjs",
+      "exit_code": 0
+    },
+    {
+      "command": "node src/check14.mjs",
+      "exit_code": 0
+    },
+    {
+      "command": "node src/check-public.mjs",
+      "exit_code": 0
+    }
+  ],
+  "public_scan": {
+    "passed": true,
+    "text_files": 355,
+    "glb_metadata": 54,
+    "png_files": 150,
+    "png_readable_chunks": 0,
+    "embedded_resources": 293,
+    "compressed_resources": 24,
+    "scope": "Public tree text plus readable PNG/GLB, decoded gzip GLBs and inline HTML resources",
+    "limitations": "Pattern-based inspection; not a guarantee against unknown encodings or sensitive information visible in pixels"
+  },
+  "install_script_policy": "No approval command, ignore-scripts flag, policy change or install-script bypass; exact normal npm ci output retained privately",
+  "limitations": "The 599-file snapshot precedes this clean-install evidence and later public-release documentation; geometry sources were protected rather than newly edited/rebuilt"
+}

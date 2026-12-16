@@ -1,0 +1,101 @@
+{
+  "baseline_commit": "3b14bcb92ad13238542ef007bf30c191936b776c",
+  "meets_current_runtime_standard": false,
+  "scope": "Historical negative evidence, not a passing current-release test",
+  "node_preload": {
+    "scope": "Previous network preload only; no geometry or camera changes",
+    "cases": [
+      {
+        "name": "Different GLB with intact magic is accepted",
+        "expected_rejection": true,
+        "observed_acceptance": true,
+        "source_sha256": "a62f48a72f12e37310339faf39892bc47dceff5d391f6b37c74f2f555f98642f",
+        "changed_sha256": "3500f39bb56323c3ea732b4b4c88688995210cce0ced5e0dff8ca2d7ef70c1b2"
+      },
+      {
+        "name": "Stalled request has no abort signal or internal deadline",
+        "observed": "still-pending",
+        "observation_ms": 100,
+        "has_abort_signal": false,
+        "scope": "A 100ms observation proves absent cancellation API, not a measured 20-second browser timeout"
+      }
+    ],
+    "reproduced": 2
+  },
+  "actual_previous_browser": {
+    "scope": "Previous generated online viewer on temporary loopback HTTP",
+    "cases": [
+      {
+        "name": "rapid tour start",
+        "result": {
+          "clicks": 1,
+          "tour": "playing",
+          "queue_size": 2,
+          "duplicate_callback_count": 1
+        }
+      },
+      {
+        "name": "rapid tour start",
+        "result": {
+          "clicks": 2,
+          "tour": "playing",
+          "queue_size": 3,
+          "duplicate_callback_count": 2
+        }
+      },
+      {
+        "name": "changed but parseable GLB accepted",
+        "ready": true,
+        "served_source_sha256": "887c863dd9e00c314088ff9c3ea53c6c1f9baad82005ddf97fa7c78da33e2332",
+        "original_sha256": "a62f48a72f12e37310339faf39892bc47dceff5d391f6b37c74f2f555f98642f"
+      }
+    ],
+    "reproduced": true
+  },
+  "expected_keyboard_failures": [
+    "Ctrl+ArrowRight changes view",
+    "contenteditable H hides interface",
+    "already-prevented ArrowLeft changes view",
+    "textarea ArrowRight changes view",
+    "ArrowRight scroll default is not prevented"
+  ],
+  "old_layout_summary": {
+    "320x568": {
+      "status": "fail",
+      "passed": 359,
+      "failed": 4,
+      "failures": 4
+    },
+    "390x844": {
+      "status": "fail",
+      "passed": 385,
+      "failed": 4,
+      "failures": 4
+    },
+    "790x568": {
+      "status": "fail",
+      "passed": 359,
+      "failed": 4,
+      "failures": 4
+    },
+    "844x390": {
+      "status": "fail",
+      "passed": 369,
+      "failed": 6,
+      "failures": 6
+    },
+    "1280x820": {
+      "status": "fail",
+      "passed": 420,
+      "failed": 4,
+      "failures": 4
+    }
+  },
+  "intermediate_browser_failure": {
+    "passed": false,
+    "reference_report": "browser-20261216-032059.json",
+    "cause": "Unbound native setTimeout called as an object method raised Illegal invocation in Chromium; fixed by wrappers before final regression"
+  },
+  "cache_old_alias_reproduced": true,
+  "limitations": "100ms old preload observation is not a measured 20-second timeout; old raw reports remain unchanged privately and are not published wholesale"
+}

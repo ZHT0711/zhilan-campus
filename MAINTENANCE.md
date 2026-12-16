@@ -121,7 +121,7 @@ npm run check:online
 npm run check:public
 ```
 
-`src/build-online.cjs` 从原 viewer/template、views、model-map、preview-map、camera-map 和 routes 生成21,328字节HTML、外部 `web-assets/viewer.js` 与21个按需gzip模型。依赖版本不变。原 `src/viewer.js`、GLB、相机数组、透明排序及截图均不修改；异步模型缓存保留原加载契约，无WebGL图集不下载模型，下载链接仍指向原GLB。写出前验证路径边界与已有祖先，不允许链接或同前缀兄弟目录逃逸。
+`src/build-online.cjs` 从原 viewer/template、views、model-map、preview-map、camera-map 和 routes 生成25,930字节HTML、外部 `web-assets/viewer.js` 与21个按需gzip模型。依赖版本不变。原 `src/viewer.js`、GLB、相机数组、透明排序及截图均不修改；异步模型缓存保留原加载契约，无WebGL图集不下载模型，下载链接仍指向原GLB。写出前验证路径边界与已有祖先，不允许链接或同前缀兄弟目录逃逸。
 
 `web-assets/manifest.json` 包含入口、bundle、原离线HTML/core viewer、每个压缩模型与对应原GLB、75张原机位PNG的SHA。`check:online` 重建所有输出并逐字节比较；gzip解压也必须与原模型逐字节一致。`check:public` 增加gzip解压后GLB元数据检查，不能只检查压缩字节。
 
@@ -156,3 +156,24 @@ npm run check:public
 清洗后的JSON和范围索引在 `src/verification-history14`，应用commit写在每份公网证据中，源/模型不随文档发布变化。578文件的Git导出干净锁定安装、check:online/check:public及字节保护通过；该快照早于新增验收证据，不泛称覆盖之后的文档。未批准esbuild postinstall或绕过安装脚本策略。
 
 旧公网失败只另存摘要，原私有225428失败JSON和probe保持不改；不延长超时、不用本地或HTTP200代替真实初始化。Headless Chrome/模拟触屏不代表实体手机、其他浏览器、网速保证、跨GPU三维像素等同或校园实测一比一。Campus的相交提示和字体/四角首跑/宿舍楼距等未验项仍保留。
+
+## 网络交互修订 15
+
+模型版本保持14，网络manifest的runtime_revision为15。src/build-online.cjs在网络变体中接入src/online-assets.mjs、src/online-keyboard.js，并把src/online-mobile.css追加在原样式之后；不改动原viewer/template及离线pack输入。新CSS采用LF canonical，公开扫描包含CSS文本。manifest记录三个新模块的源SHA。
+
+online-assets核对压缩与原GLB的SHA、GLB长度及版本，限制响应体大小，20秒期限覆盖fetch和响应体读取。相同模型共享一个在途请求；超时或取消后，晚到的结果不能覆盖新请求或产生模型URL。解析失败清理URL与缓存，下一次点击三维模式可重试。20秒是请求期限，不是所有设备上的完整渲染速度保证。
+
+site引用 `web-assets/viewer-<完整SHA256>.js`，manifest的bundle_output给出实际路径；viewer.js维护别名与它逐字节相同。check:online同时检查两份输出，浏览器检查也核对实际脚本路径与SHA。相同浏览器先打开缓存旧alias、再取得当前HTML的负例已复现；改为内容寻址后重新请求新版脚本。此修复不使缓存的旧HTML自动更新，也不保证所有中间缓存立即刷新。生成器保留旧哈希文件，不擅自删除仍可能被旧HTML引用的资源。
+
+网络jump仅在自己仍是当前请求时返回启动序号，startTour核对该序号后启动动画。online-keyboard通过回调读取现有状态，过滤修饰键、已处理的事件与可编辑控件，保留普通0、左右、H及Esc行为。面板打开时隐藏actions/dock；关闭后恢复。几何、相机与透明排序保持原源。
+
+```sh
+npm run check:online:runtime
+npm run check:online:browser
+npm run check:maintenance
+npm run check:public
+```
+
+check:online:runtime包括15项加载故障契约、全部21份真实gzip/GLB及键盘检查。check:online:browser使用临时只读回环服务器，检查损坏文件、HTTP失败、真实20秒超时后的重试、旧请求晚到、连点漫游及键盘行为，只写.rebuild-check/online15。需调用者提供Python Playwright和Chromium/Chrome，可用ZHILAN_CHROME指定浏览器。新证据在src/verification-online15，与旧verification14、verification-online14、verification-history14分开。
+
+实际生成页面另测75个三维机位、225次PNG SHA、89次窄屏相机、下载/图层/漫游及历史入口；实体手机不包含在Headless Chrome或触屏模拟验收内。改模型或相机仍须重新采集对应PNG并跑Sculta与路线检查。

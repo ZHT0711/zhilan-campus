@@ -1,0 +1,3 @@
+/* ONLINE15-MOBILE-LAYOUT: a sheet panel is modal over the canvas controls. */
+body.panel #actions,
+body.panel #dock { display: none; }

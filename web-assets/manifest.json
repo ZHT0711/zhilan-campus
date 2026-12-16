@@ -1,15 +1,23 @@
 {
   "version": 14,
+  "runtime_revision": 15,
   "entry": "site.html",
   "view_count": 75,
   "model_count": 21,
-  "html_bytes": 21328,
-  "html_sha256": "d244e92638f62242f0af0aa0a398ab5598f9a32c64e92a5d2a45af812bac6ff5",
-  "bundle_sha256": "44bed59d717571883e88cce23cec2db3f38d2cc13072b724ea61bdf57dabf803",
+  "html_bytes": 25930,
+  "html_sha256": "1903af758d57665b1440f176be54360890971b347155b00d84eb09a397210270",
+  "bundle_output": "web-assets/viewer-b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c.js",
+  "bundle_sha256": "b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c",
   "offline_html_sha256": "6a14cb7e5e59062d147bf7e5f53639ddd5a64287dd7cb1f22d29fd34cc5d2259",
   "core_viewer_sha256": "8115c037fbdc89c0d05d5826db7b7e54493d19fad495f2cadc8cb270e6374163",
+  "online_modules": {
+    "assets_sha256": "34c32a93e90bd82e81a51655e866d0d866ff3a5967c79ca62989720895eb1178",
+    "keyboard_sha256": "fe98a0d22b9cf23b597b3bf876b5e4f05a88881041cc2652ac4c53e86a731c0f",
+    "mobile_css_sha256": "c8645b49d2622b90324ac03be1ac7b306d736b59681e208781f88c2b24181664"
+  },
   "source_models": "unchanged Sculta GLBs; gzip payloads verified byte-for-byte",
-  "source_cameras": "unchanged core views initializer; only asset/image I/O differs",
+  "source_cameras": "unchanged core views initializer; network I/O, keyboard handling and tour-start ownership differ",
+  "runtime_integrity": "Compressed and decoded SHA-256 checked before parsing; bounded body size and 20000ms request deadline; failed requests permit retry",
   "png_origin": "original verified actual-camera PNGs, not newly captured network-entry pixels",
   "models": [
     {
@@ -17,6 +25,7 @@
       "output": "web-assets/Campus.glb.gz",
       "bytes": 3886701,
       "sha256": "2416c38397778856c6df955dd07d804eb667d368054894b5ebfe0057460d8518",
+      "model_bytes": 20621972,
       "model_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983"
     },
     {
@@ -24,6 +33,7 @@
       "output": "web-assets/Block.glb.gz",
       "bytes": 1453984,
       "sha256": "87d1adbfda5d62597d8bd1a85ef7a1357cdc428dcfce952a6595b7c8b61a654a",
+      "model_bytes": 6990344,
       "model_sha256": "d331d3909632968fdcdcfce8cab55dc18dcd3cbec07e8bfabc8115e8c87a75dd"
     },
     {
@@ -31,6 +41,7 @@
       "output": "web-assets/Route.glb.gz",
       "bytes": 64296,
       "sha256": "e77b05b7e688c80196e8af89a9ab2692e053daf5de2f4d929c61d57f300a178c",
+      "model_bytes": 480104,
       "model_sha256": "a62f48a72f12e37310339faf39892bc47dceff5d391f6b37c74f2f555f98642f"
     },
     {
@@ -38,6 +49,7 @@
       "output": "web-assets/Circuit.glb.gz",
       "bytes": 62259,
       "sha256": "710984faf04a0dac44e1f33c9dd8f03e61b3fe061a8d0a5a033fce3d60dec329",
+      "model_bytes": 468312,
       "model_sha256": "ec10e069157ec2e272ce1c7762fa19ed3ef6d42032a5003dc9f5d82417cdd2f7"
     },
     {
@@ -45,6 +57,7 @@
       "output": "web-assets/North.glb.gz",
       "bytes": 71289,
       "sha256": "55c210c447dae062b3c446965cbf968e22b417858c109e62a50bebc74f19d99a",
+      "model_bytes": 654084,
       "model_sha256": "dc8d244331ba62eaf75cc4e0d57502135f244612b253b44c5b1e95a91d97e45b"
     },
     {
@@ -52,6 +65,7 @@
       "output": "web-assets/StudyOpen.glb.gz",
       "bytes": 30746,
       "sha256": "7e941c139781c7050e29d25eb445f012b6dc033f171b7ec7406c86e4c82dd14e",
+      "model_bytes": 198008,
       "model_sha256": "901dfc4229d6e8687943701c2baf76fe2bd06d44cb00b59f09f0360968301d85"
     },
     {
@@ -59,6 +73,7 @@
       "output": "web-assets/DiningOpen.glb.gz",
       "bytes": 228936,
       "sha256": "f860d6e369eb4ae1cb5362e54774b1816682037f1412064e4693015bca9a825b",
+      "model_bytes": 1194308,
       "model_sha256": "58996115ce4e8a4aa49a66f39e110f1059f51ffb29d4c5b325855797159a529b"
     },
     {
@@ -66,6 +81,7 @@
       "output": "web-assets/ShopOpen.glb.gz",
       "bytes": 51485,
       "sha256": "9902e6844a2396fdd70b671fa5f1268032b32c67ce8765e7988c8fdec7449210",
+      "model_bytes": 306468,
       "model_sha256": "31acad713027b38d3870da46bdc7cd27284f82a7d0ea6d602bda01776c6de2c1"
     },
     {
@@ -73,6 +89,7 @@
       "output": "web-assets/Gate.glb.gz",
       "bytes": 606726,
       "sha256": "555d37186404053424a7b02ab181c7f79e4a164e986efa9ba1407ed9e9676860",
+      "model_bytes": 1802176,
       "model_sha256": "54378a3072179901499588fc8191c97ba458526f72f784c451430e2bec82329f"
     },
     {
@@ -80,6 +97,7 @@
       "output": "web-assets/Annex.glb.gz",
       "bytes": 89972,
       "sha256": "1a41d1bb29bf84567659836ea3b38d47341929c80830f303f6757447e5ea615a",
+      "model_bytes": 853844,
       "model_sha256": "ffa93969f5d2575176e0ecabb545f8fa49222f3c98015fb5f30863fb39ab176d"
     },
     {
@@ -87,6 +105,7 @@
       "output": "web-assets/Tablet.glb.gz",
       "bytes": 55637,
       "sha256": "24ff1cbb48eff10c72237ef32d03f5150dbfe93d99ffd4e18d4e1de83fdee4a8",
+      "model_bytes": 223068,
       "model_sha256": "3259b9fb690f84ed14ff19cd2ff913794e4f106989434ece63a01673904cbbed"
     },
     {
@@ -94,6 +113,7 @@
       "output": "web-assets/Gallery.glb.gz",
       "bytes": 242886,
       "sha256": "9fbf75c1b22542e577c51e0f35cd309e895132934b3fc91e49cf170878d29435",
+      "model_bytes": 1277928,
       "model_sha256": "b3eba8aee6e9b5c8fc9ecb9dcfa162d1c06d74434f793faa34c9892495f9bd2d"
     },
     {
@@ -101,6 +121,7 @@
       "output": "web-assets/Dining.glb.gz",
       "bytes": 298429,
       "sha256": "165f729eb7515c980cfc622076d8cefbfb3e5d13d289a4744ddd9d90297eab19",
+      "model_bytes": 1687372,
       "model_sha256": "e61bb316733f31c30e9f8efeec6489db8449750d829422f97f261951c4fb1c3d"
     },
     {
@@ -108,6 +129,7 @@
       "output": "web-assets/FourStairs.glb.gz",
       "bytes": 21168,
       "sha256": "f26a24ec36c21536153cb7e3acdbfc3743b210e5753a79e012d961f217efea41",
+      "model_bytes": 142264,
       "model_sha256": "aefc316dbd3bf695d2b6a425e17c211208b5c53a950314dd61209fd6d3f52fa2"
     },
     {
@@ -115,6 +137,7 @@
       "output": "web-assets/RearStairs.glb.gz",
       "bytes": 10814,
       "sha256": "aef5c0e162b1becc4c5c713de15cdc7672b61ceb43420e3a020944db2a9f16b9",
+      "model_bytes": 66948,
       "model_sha256": "d3a4022622968b2ff2ffea0d7e180952b3586ed2aa198291c3b5b04df790f1c4"
     },
     {
@@ -122,6 +145,7 @@
       "output": "web-assets/GymOpen.glb.gz",
       "bytes": 90789,
       "sha256": "290f077c6cde0ee3e699df2f3ca67870461d574120e52c5c4fa698bc68b24170",
+      "model_bytes": 772612,
       "model_sha256": "a00b4ef2e18a982ff2976bd6e06067a38790d5f6a3aec6571fc760f24944d701"
     },
     {
@@ -129,6 +153,7 @@
       "output": "web-assets/GymRoof.glb.gz",
       "bytes": 17586,
       "sha256": "003452246cde3e4c9dcdb6d93b7afb3092174b9030e8320ea24ac2072244f2cc",
+      "model_bytes": 172880,
       "model_sha256": "8f537c56beac01ccc90f71724fffbd942fb85c99506f56c1a3afda126499a565"
     },
     {
@@ -136,6 +161,7 @@
       "output": "web-assets/DiningDetail.glb.gz",
       "bytes": 87717,
       "sha256": "60569f555f5cb4bda05ba610c3f6110cda95772b5583ec74ebc6b7cff88d293b",
+      "model_bytes": 380288,
       "model_sha256": "76211f1cfb39411c5fed25d8d1a91fab1cd6a22511e05d1f3131522247c70ff5"
     },
     {
@@ -143,6 +169,7 @@
       "output": "web-assets/DiningCeiling14.glb.gz",
       "bytes": 134310,
       "sha256": "8470a04e146a492c02a4066c91f80f3f9d80042be088493d58185bfa198d5e97",
+      "model_bytes": 595492,
       "model_sha256": "8c221e80d4c23c2f6326d6b0953ff13d17bed57f0814f1d763291af1bb7a27b6"
     },
     {
@@ -150,6 +177,7 @@
       "output": "web-assets/StandBase.glb.gz",
       "bytes": 93147,
       "sha256": "8b292e1cd0fa6a6f7135be287898382a0295af26dda6df19c778f320d40e5f5d",
+      "model_bytes": 851104,
       "model_sha256": "69fcbab78b0b5487a3cef78e0688eac968a4cbd23d2e035e1961ea0ece21ed4e"
     },
     {
@@ -157,6 +185,7 @@
       "output": "web-assets/FrontStairDetail.glb.gz",
       "bytes": 11078,
       "sha256": "30271e9825d38ece5da45eb73df03ccd7ccb645bc55991168b798a200c548c40",
+      "model_bytes": 69524,
       "model_sha256": "547a360c0bd48683118a8dc224b72341463c5cc0d9e5b0319553e3045480267a"
     }
   ],

@@ -1,0 +1,58 @@
+{
+  "runtime_revision": 15,
+  "passed": true,
+  "date": "2026-12-16T12:01:06",
+  "scope": "bounded mobile layout verification only; headless Chromium emulation, not physical-device verification",
+  "browser": {
+    "name": "chromium",
+    "version": "159.0.8154.59",
+    "executable": "local Google Chrome",
+    "headless": true
+  },
+  "summary": {
+    "320x568": {
+      "status": "pass",
+      "passed": 353,
+      "failed": 0,
+      "failures": 0
+    },
+    "390x844": {
+      "status": "pass",
+      "passed": 379,
+      "failed": 0,
+      "failures": 0
+    },
+    "790x568": {
+      "status": "pass",
+      "passed": 353,
+      "failed": 0,
+      "failures": 0
+    },
+    "844x390": {
+      "status": "pass",
+      "passed": 363,
+      "failed": 0,
+      "failures": 0
+    },
+    "1280x820": {
+      "status": "pass",
+      "passed": 414,
+      "failed": 0,
+      "failures": 0
+    }
+  },
+  "passed_checks": 1862,
+  "css_injected": false,
+  "entry_sha256": "1903af758d57665b1440f176be54360890971b347155b00d84eb09a397210270",
+  "bundle_sha256": "b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c",
+  "tested_controls": [
+    "75 dock buttons",
+    "info and layer sheets",
+    "three floating actions",
+    "seven floor choices",
+    "tour pause/resume",
+    "progress drag",
+    "tour exit"
+  ],
+  "limitations": "Headless viewport/touch emulation, DPR=1; not physical-device verification or network-fault testing"
+}

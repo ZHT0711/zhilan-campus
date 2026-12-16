@@ -18,7 +18,7 @@ function scan(base){for(const item of readdirSync(base,{withFileTypes:true})){
  const path=join(base,item.name);
  if(item.isSymbolicLink())throw Error('Public source symlink: '+item.name);
  if(item.isDirectory())scan(path);
- else if(/\.(?:py|js|mjs|cjs|html|md|json|sculta|txt)$/.test(item.name)&&privatePattern.test(readFileSync(path,'utf8')))
+ else if(/\.(?:py|js|mjs|cjs|css|html|md|json|sculta|txt)$/.test(item.name)&&privatePattern.test(readFileSync(path,'utf8')))
   throw Error('Private content: '+item.name);
 }}
 // The checker contains the pattern itself; source code checks omit this exact file.
@@ -72,7 +72,7 @@ if(args.has('--full')){
 for(const item of readdirSync(dir,{withFileTypes:true})){
  if(item.name==='check14.mjs')continue;
  const path=join(dir,item.name);if(item.isDirectory())scan(path);
- else if(/\.(?:py|js|mjs|cjs|html|md|json|sculta|txt)$/.test(item.name)&&privatePattern.test(readFileSync(path,'utf8')))throw Error('Private content: '+item.name);
+ else if(/\.(?:py|js|mjs|cjs|css|html|md|json|sculta|txt)$/.test(item.name)&&privatePattern.test(readFileSync(path,'utf8')))throw Error('Private content: '+item.name);
 }
 run(process.execPath,[join(dir,'check-public.mjs')]);
 const result={version:14,full,model_count:models.length,preview_count:previews.length,

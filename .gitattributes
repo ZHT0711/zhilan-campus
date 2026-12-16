@@ -6,6 +6,7 @@
 *.json text eol=lf
 *.md text eol=lf
 *.html text eol=lf
+*.css text eol=lf
 *.png binary
 *.glb binary
 # Preserve the original self-contained historical page byte-for-byte.

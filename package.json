@@ -11,6 +11,8 @@
     "build": "node src/pack.cjs",
     "build:online": "node src/build-online.cjs",
     "check:online": "node src/build-online.cjs --check",
+    "check:online:runtime": "node src/check-online-assets.cjs && node src/check-online-keyboard.cjs",
+    "check:online:browser": "python src/check-online-browser.py",
     "geometry": "node src/render-models.mjs",
     "previews": "node src/render-previews.mjs",
     "routes": "node src/prepare-routes.mjs && python src/route_test.py",

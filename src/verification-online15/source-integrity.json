@@ -1,0 +1,45 @@
+{
+  "version": 14,
+  "runtime_revision": 15,
+  "passed": true,
+  "baseline_commit": "3b14bcb92ad13238542ef007bf30c191936b776c",
+  "baseline_tracked_files": 584,
+  "allowed_modified_files": [
+    ".gitattributes",
+    "MAINTENANCE.md",
+    "README.md",
+    "package.json",
+    "site.html",
+    "src/build-online.cjs",
+    "src/check-public.mjs",
+    "src/check14.mjs",
+    "web-assets/manifest.json",
+    "web-assets/viewer.js"
+  ],
+  "preserved_tracked_files": 574,
+  "preserved_inventory_sha256": "246d725761cc3abc32f284d248ab1ea56a475cb34d814073bf2213006b3fc746",
+  "sculta_sources_unchanged": 119,
+  "models_unchanged": 51,
+  "preset_pngs_unchanged": 48,
+  "actual_camera_pngs_unchanged": 75,
+  "offline_index_sha256": "6a14cb7e5e59062d147bf7e5f53639ddd5a64287dd7cb1f22d29fd34cc5d2259",
+  "original_archive_sha256": "243aaaf9e53184f46b6bf28292e2ca4d07ff07aba38a32adb662816165baf706",
+  "protected_core_sha256": {
+    "src/viewer.js": "8115c037fbdc89c0d05d5826db7b7e54493d19fad495f2cadc8cb270e6374163",
+    "src/template.html": "7f727fad139e14c29fb397193a1721e8a0e05f677ac319c9ef3f275ef85e7b4a",
+    "src/routes.json": "94d51c8b31d6ac046b88322358c29e9a1f2683a28abe9cd4d4109a1470dbb83f",
+    "src/camera-map.json": "6c9aa5907f04a8ace189e49b2269f03fe65e5413475ce98d5832b658bb3d5195",
+    "src/views.json": "fdcbd4538a13dc585099dc5a539ac1ff728977d26813fa62bd8115534d7f8504",
+    "package-lock.json": "943298cf5498f5cc7021df12889bafad707aa4bf63fd277b18222581926d2c4a"
+  },
+  "new_application_files": [
+    "src/online-assets.mjs",
+    "src/online-keyboard.js",
+    "src/online-mobile.css",
+    "src/check-online-assets.cjs",
+    "src/check-online-keyboard.cjs",
+    "src/check-online-browser.py",
+    "web-assets/viewer-b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c.js"
+  ],
+  "limitations": "Byte preservation is not a survey, physical-device test or proof of zero campus intersections; previous geometry checks retain their original version scope"
+}

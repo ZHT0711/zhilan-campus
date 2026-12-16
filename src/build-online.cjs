@@ -23,7 +23,7 @@ function inputPath(name){
 const json=name=>JSON.parse(fs.readFileSync(inputPath('src/'+name),'utf8'));
 const views=json('views.json').views,models=json('model-map.json').models,previews=json('preview-map.json'),camera=json('camera-map.json');
 if(!camera.complete||camera.view_count!==views.length||camera.captures.length!==views.length)throw Error('Incomplete actual-camera mapping');
-const outputs=new Map,assetPaths={},picPaths={},viewPaths={},modelProof=[],pngProof=[];
+const outputs=new Map,assetPaths={},assetProofs={},picPaths={},viewPaths={},modelProof=[],pngProof=[];
 const legacy=require(inputPath('src/build-history-online.cjs'))({inputPath,hash});
 for(const [name,bytes]of legacy.outputs)outputs.set(name,bytes);
 for(const name of [...new Set(views.map(v=>v[6]||'Campus'))]){
@@ -33,7 +33,8 @@ for(const name of [...new Set(views.map(v=>v[6]||'Campus'))]){
  const packed=z.gzipSync(bytes,{level:7}),output='web-assets/'+name+'.glb.gz';
  if(!z.gunzipSync(packed).equals(bytes))throw Error('Compression changed geometry');
  outputs.set(output,packed);assetPaths[name]=output;
- modelProof.push({name,output,bytes:packed.length,sha256:hash(packed),model_sha256:row.model_sha256});
+ assetProofs[name]={bytes:bytes.length,sha256:row.model_sha256,packed_bytes:packed.length,packed_sha256:hash(packed)};
+ modelProof.push({name,output,bytes:packed.length,sha256:hash(packed),model_bytes:bytes.length,model_sha256:row.model_sha256});
 }
 for(const row of previews){
  const output='src/'+row.output,bytes=fs.readFileSync(inputPath(output));
@@ -49,26 +50,17 @@ for(const row of camera.captures){
  if(hash(bytes)!==row.output_sha256||!model||row.source_sha256!==model.model_sha256)throw Error('Stale actual-camera PNG');
  viewPaths[row.index]=output;pngProof.push({index:row.index,output,sha256:row.output_sha256,model_sha256:row.source_sha256});
 }
-let viewer=fs.readFileSync(inputPath('src/viewer.js'),'utf8');
+for(const name of ['online-assets.mjs','online-keyboard.js'])inputPath('src/'+name);
+let viewer="import {createOnlineAssetStore} from './online-assets.mjs';\nimport {installOnlineKeyboard} from './online-keyboard.js';\n"+fs.readFileSync(inputPath('src/viewer.js'),'utf8');
 function replaceOnce(old,value){if(viewer.split(old).length!==2)throw Error('Viewer contract changed: '+old.slice(0,45));viewer=viewer.replace(old,value);}
-const preload=`const pendingAssets=new Map;
-async function preload(name){
- if(urls.has(name)||!assets[name].startsWith('web-assets/'))return;
- if(!pendingAssets.has(name))pendingAssets.set(name,(async()=>{
-  const response=await fetch(assets[name]);if(!response.ok)throw Error('Model HTTP '+response.status);
-  const packed=new Uint8Array(await response.arrayBuffer());
-  const data=packed[0]===31&&packed[1]===139?gunzipSync(packed):packed;
-  if(data[0]!==103||data[1]!==108||data[2]!==84||data[3]!==70)throw Error('Not a Sculta GLB');
-  const blob=new Blob([data],{type:'model/gltf-binary'});urls.set(name,{blob,url:URL.createObjectURL(blob)});
- })().catch(error=>{pendingAssets.delete(name);throw error}));
- return pendingAssets.get(name);
-}
+const preload=`const onlineAssets=createOnlineAssetStore({paths:assets,proofs:onlineData.modelProofs,urls,decode:gunzipSync,
+ onState:(name,state)=>{if(name===asset()){sr.assetLoad=state.phase;sr.assetError=state.error}}});
+const preload=name=>onlineAssets.preload(name);
 `;
 replaceOnce('function attach(name){',preload+'function attach(name){');
 replaceOnce('async function read(name){','async function read(name){\n await preload(name);');
 replaceOnce(' })());\n return cache.get(name)',` })().catch(error=>{
-  cache.delete(name);const entry=urls.get(name);if(entry)URL.revokeObjectURL(entry.url);
-  urls.delete(name);pendingAssets.delete(name);throw error
+  cache.delete(name);onlineAssets.invalidate(name);throw error
  }));
  return cache.get(name)`);
 replaceOnce("'data:image/png;base64,'+(viewpics[current]||pics[v[5]])","(viewpics[current]||pics[v[5]])");
@@ -89,17 +81,38 @@ replaceOnce("$('download').href=attach(name).url;","$('download').href='models/'
 replaceOnce('try{\n  if(!renderer)init();',"try{\n  if(!renderer)init();\n  await preload(name);if(token!==seq)return;\n  $('download').href=attach(name).url;");
 replaceOnce('sourceInfo:async()=>{','sourceInfo:async()=>{\n  const sourceName=asset();await preload(sourceName);');
 replaceOnce('const b=await attach(asset()).blob.arrayBuffer()','const b=await attach(sourceName).blob.arrayBuffer()');
+replaceOnce("sr.fallback='true';jump(current);","sr.fallback='true';sr.loadError=e?.message||'Three-dimensional view unavailable';jump(current);");
+replaceOnce("status.textContent='当前使用离线图集，可浏览、缩放和下载。用 Chrome 或 Edge 打开可重试三维。'",`const error=e?.message||'';
+ const reason=/timed out/.test(error)?'网络响应超时':/checksum|size|GLB/.test(error)?'模型文件校验失败':/HTTP/.test(error)?'模型下载失败':'三维显示暂不可用';
+ status.textContent=reason+'，已显示图集。点击「三维漫游」可重试，也可下载当前模型。'`);
+replaceOnce("if(!loaded)status.textContent='正在载入离线三维模型，可先看图集。';","if(!loaded)status.textContent='正在载入三维模型，可先看图集。';");
+replaceOnce('loaded=true;activeAsset=name;',"sr.fallback='false';sr.loadError='';loaded=true;activeAsset=name;");
+replaceOnce('status.textContent=v[4];setupCamera();vis()','status.textContent=v[4];setupCamera();vis();return token');
+replaceOnce('await jump(5);if(lite||current!==5||!loaded)return;',"const tourSequence=await jump(5);if(tourSequence!==seq||lite||current!==5||!loaded||activeAsset!==asset())return;");
+const oldKeyboard=`addEventListener('keydown',e=>{
+ if(e.key==='Escape'){panel();document.body.classList.remove('quiet');if(touring)jump(1);return}
+ if(['INPUT','SELECT'].includes(e.target.tagName))return;
+ if(e.key==='0')jump(0);if(e.key==='ArrowRight')jump(current+1);if(e.key==='ArrowLeft')jump(current-1);if(e.code==='KeyH')document.body.classList.toggle('quiet')
+});`;
+replaceOnce(oldKeyboard,`installOnlineKeyboard({jump,getCurrent:()=>current,isTouring:()=>touring,closePanels:()=>panel(),
+ restoreInterface:()=>document.body.classList.remove('quiet'),toggleInterface:()=>document.body.classList.toggle('quiet')});`);
 const bundle=build.buildSync({absWorkingDir:src,stdin:{contents:viewer,resolveDir:src,sourcefile:'online-viewer.js',loader:'js'},
  define:{__roofcam__:JSON.stringify(json('roof_fit.json').viewer),__gatecam__:JSON.stringify(json('gate_fit.json').viewer)},
  // Keep shader string values intact, but encode multiline literals as escaped strings.
  // The generated file then meets the same whitespace checks as maintained sources.
  bundle:true,format:'iife',write:false,minify:true,legalComments:'inline',target:'es2020',
  supported:{'template-literal':false}}).outputFiles[0].text;
-outputs.set('web-assets/viewer.js',Buffer.from(bundle));
+const bundleBytes=Buffer.from(bundle),bundleOutput='web-assets/viewer-'+hash(bundleBytes)+'.js';
+// Keep the maintenance alias; returning browsers request immutable content-addressed bytes.
+outputs.set('web-assets/viewer.js',bundleBytes);
+outputs.set(bundleOutput,bundleBytes);
 let html=fs.readFileSync(inputPath('src/template.html'),'utf8');
-const data={assets:assetPaths,pics:picPaths,viewpics:viewPaths,routes:json('routes.json')};
+const mobileCSS=fs.readFileSync(inputPath('src/online-mobile.css'));
+if(html.split('</style>').length!==2)throw Error('Viewer style contract changed');
+html=html.replace('</style>','\n'+mobileCSS.toString('utf8')+'\n</style>');
+const data={assets:assetPaths,modelProofs:assetProofs,pics:picPaths,viewpics:viewPaths,routes:json('routes.json')};
 html=html.replace('const assets=__assets__,pics=__pics__,viewpics=__viewpics__,routes=__routes__;','const onlineData='+JSON.stringify(data)+';const assets=onlineData.assets,pics=onlineData.pics,viewpics=onlineData.viewpics,routes=onlineData.routes;')
- .replace('<script>__js__</script>','<script src="web-assets/viewer.js" defer></script>')
+ .replace('<script>__js__</script>','<script src="'+bundleOutput+'" defer></script>')
  .replace('src="data:image/png;base64,__crest__"','src="src/previews/Emblem.png"')
  .replace('src="data:image/png;base64,__cover__"','src="src/previews/Block.png"')
  .replace('离线页面内置 Sculta 导出的模型与图集。','网络入口按需加载 Sculta 模型与图集；离线单文件保留于 index.html。');
@@ -109,12 +122,14 @@ html=html.replace(historyHref,'href="history/site.html"');
 if(/__(?:assets|pics|viewpics|routes|js|crest|cover)__/.test(html))throw Error('Unresolved network-entry placeholder');
 html=html.replace(/\r\n/g,'\n').split('\n').map(s=>s.replace(/[ \t]+$/,'')).join('\n');
 outputs.set('site.html',Buffer.from(html));
-const manifest={version:14,entry:'site.html',view_count:views.length,model_count:modelProof.length,
- html_bytes:Buffer.byteLength(html),html_sha256:hash(Buffer.from(html)),bundle_sha256:hash(Buffer.from(bundle)),
+const manifest={version:14,runtime_revision:15,entry:'site.html',view_count:views.length,model_count:modelProof.length,
+ html_bytes:Buffer.byteLength(html),html_sha256:hash(Buffer.from(html)),bundle_output:bundleOutput,bundle_sha256:hash(bundleBytes),
  offline_html_sha256:hash(fs.readFileSync(inputPath('index.html'))),
  core_viewer_sha256:hash(fs.readFileSync(inputPath('src/viewer.js'))),
+ online_modules:{assets_sha256:hash(fs.readFileSync(inputPath('src/online-assets.mjs'))),keyboard_sha256:hash(fs.readFileSync(inputPath('src/online-keyboard.js'))),mobile_css_sha256:hash(mobileCSS)},
  source_models:'unchanged Sculta GLBs; gzip payloads verified byte-for-byte',
- source_cameras:'unchanged core views initializer; only asset/image I/O differs',
+ source_cameras:'unchanged core views initializer; network I/O, keyboard handling and tour-start ownership differ',
+ runtime_integrity:'Compressed and decoded SHA-256 checked before parsing; bounded body size and 20000ms request deadline; failed requests permit retry',
  png_origin:'original verified actual-camera PNGs, not newly captured network-entry pixels',models:modelProof,pngs:pngProof};
 manifest.historical_companion={entry:legacy.manifest.entry,manifest:'history/web-assets/manifest.json',view_count:34,archive_sha256:legacy.manifest.archive_sha256};
 outputs.set('web-assets/manifest.json',Buffer.from(JSON.stringify(manifest,null,2)+'\n'));

@@ -1,0 +1,25 @@
+{
+  "runtime_revision": 15,
+  "passed": true,
+  "asset_contract": {
+    "passed": true,
+    "checks": 15,
+    "published_model_payloads": 21,
+    "unit_deadline_ms": 30,
+    "runtime_deadline_ms": 20000
+  },
+  "keyboard_checks_passed": 121,
+  "expected_legacy_keyboard_failures_reproduced": 5,
+  "source_sha256": {
+    "src/online-assets.mjs": "34c32a93e90bd82e81a51655e866d0d866ff3a5967c79ca62989720895eb1178",
+    "src/online-keyboard.js": "fe98a0d22b9cf23b597b3bf876b5e4f05a88881041cc2652ac4c53e86a731c0f",
+    "src/check-online-assets.cjs": "8cc62eda3ba597cf4b92e4f3772ac1f6e90aa86b1c42d256789a6bba1d0e4750",
+    "src/check-online-keyboard.cjs": "d2204a92671d45621b24adf2a58381eee678d239bd75d39a8eced98b70daba7a"
+  },
+  "rerun": [
+    "npm run check:online:runtime",
+    "npm run check:online:browser",
+    "npm run check:online"
+  ],
+  "scope": "Controlled Node contracts, all 21 actual published payloads, and live keyboard callback contract; not an arbitrary-input safety proof"
+}
