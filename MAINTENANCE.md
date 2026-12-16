@@ -177,3 +177,9 @@ npm run check:public
 check:online:runtime包括15项加载故障契约、全部21份真实gzip/GLB及键盘检查。check:online:browser使用临时只读回环服务器，检查损坏文件、HTTP失败、真实20秒超时后的重试、旧请求晚到、连点漫游及键盘行为，只写.rebuild-check/online15。需调用者提供Python Playwright和Chromium/Chrome，可用ZHILAN_CHROME指定浏览器。新证据在src/verification-online15，与旧verification14、verification-online14、verification-history14分开。
 
 实际生成页面另测75个三维机位、225次PNG SHA、89次窄屏相机、下载/图层/漫游及历史入口；实体手机不包含在Headless Chrome或触屏模拟验收内。改模型或相机仍须重新采集对应PNG并跑Sculta与路线检查。
+
+### 修订15真实公网验收
+
+应用提交 `b5b51cfc15e6bf906617e63303be253a1f6c3b11`，既有Pages运行49717112256成功。匿名公网完整轮20261216-122032退出0：75三维、225次PNG SHA、89窄屏、交互及下载通过。桌面、模拟触屏与无WebGL图集三类新浏览器均核对实际HTML和实际内容寻址脚本响应，不拿单独资源GET冒充浏览器用到的字节。最大相机眼位误差约1.45e-9，仍按<1e-7验收。
+
+另一公网冷启动实际渲染历史34/34机位、下载2模型并核对8次浏览器响应字节。66项无版本参数HTTPS资源与应用参考字节相同，TLS校验正常。清洗结果在 `src/verification-online15`；其后只提交证据与文档，应用、几何、路线、相机和PNG不变。导航50秒、ready/历史load/历史ready26秒和场景300秒均未放宽；测得时间不作网速保证。实体手机、其他浏览器、字体/楼梯方向、食堂实际门数与宿舍楼距仍待现场校准，Campus413条相交提示未全量解决。

@@ -1,0 +1,170 @@
+{
+  "version": 14,
+  "runtime_revision": 15,
+  "passed": true,
+  "tested_application_commit": "b5b51cfc15e6bf906617e63303be253a1f6c3b11",
+  "pages_run": 49717112256,
+  "url": "https://zht0711.github.io/zhilan-campus/site.html",
+  "date": "2026-12-16T12:22:13.109088",
+  "reference_report": "webtest-online-20261216-122032.json",
+  "scope": "Actual public HTTPS network entry, three fresh anonymous browser scenarios; not loopback, offline HTML or a status-only check",
+  "anonymous": true,
+  "tls_verification": true,
+  "browser": "159.0.8154.59",
+  "limits": {
+    "navigation_s": 50,
+    "ready_s": 26,
+    "history_load_s": 26,
+    "history_ready_s": 26,
+    "scenario_s": 300,
+    "camera_error": 1e-07
+  },
+  "desktop_3d_views": 75,
+  "matched_gallery_views_per_scenario": {
+    "desktop": 75,
+    "touch": 75,
+    "fallback": 75
+  },
+  "gallery_sha_checks": 225,
+  "narrow_camera_checks": 89,
+  "max_camera_eye_error": 1.4471481790678808e-09,
+  "max_camera_target_error": 2.0175535360778957e-14,
+  "download_byte_exact": true,
+  "fallback_download_byte_exact": true,
+  "actual_browser_served_artifacts": [
+    {
+      "scenario": "desktop",
+      "entry_sha256": "1903af758d57665b1440f176be54360890971b347155b00d84eb09a397210270",
+      "bundle_output": "web-assets/viewer-b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c.js",
+      "bundle_sha256": "b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c",
+      "entry_bytes": 25930,
+      "bundle_bytes": 635656,
+      "byte_exact": true
+    },
+    {
+      "scenario": "touch",
+      "entry_sha256": "1903af758d57665b1440f176be54360890971b347155b00d84eb09a397210270",
+      "bundle_output": "web-assets/viewer-b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c.js",
+      "bundle_sha256": "b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c",
+      "entry_bytes": 25930,
+      "bundle_bytes": 635656,
+      "byte_exact": true
+    },
+    {
+      "scenario": "fallback",
+      "entry_sha256": "1903af758d57665b1440f176be54360890971b347155b00d84eb09a397210270",
+      "bundle_output": "web-assets/viewer-b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c.js",
+      "bundle_sha256": "b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c",
+      "entry_bytes": 25930,
+      "bundle_bytes": 635656,
+      "byte_exact": true
+    }
+  ],
+  "cold_start": [
+    {
+      "scenario": "desktop",
+      "navigation_limit_s": 50,
+      "ready_limit_s": 26,
+      "navigation_s": 1.6462330000067595,
+      "html_bytes": 25930,
+      "ready_s": 4.70723289999296,
+      "total_s": 6.373832599987509,
+      "navigation_browser": {
+        "domContentLoaded_ms": 1628.5999999940395,
+        "responseEnd_ms": 672.9000000059605,
+        "transferSize": 9960,
+        "encodedBodySize": 9660,
+        "decodedBodySize": 25930
+      }
+    },
+    {
+      "scenario": "touch",
+      "navigation_limit_s": 50,
+      "ready_limit_s": 26,
+      "navigation_s": 1.5419668999966234,
+      "html_bytes": 25930,
+      "ready_s": 1.9170856999990065,
+      "total_s": 3.4745339999790303,
+      "navigation_browser": {
+        "domContentLoaded_ms": 1535.2000000178814,
+        "responseEnd_ms": 635.8000000119209,
+        "transferSize": 9960,
+        "encodedBodySize": 9660,
+        "decodedBodySize": 25930
+      }
+    },
+    {
+      "scenario": "fallback",
+      "navigation_limit_s": 50,
+      "ready_limit_s": 26,
+      "navigation_s": 0.9600880999932997,
+      "html_bytes": 25930,
+      "ready_s": 0.14386730000842363,
+      "total_s": 1.1205542999960016,
+      "navigation_browser": {
+        "domContentLoaded_ms": 939.3000000119209,
+        "responseEnd_ms": 319,
+        "transferSize": 9960,
+        "encodedBodySize": 9660,
+        "decodedBodySize": 25930
+      }
+    }
+  ],
+  "scenario_seconds": {
+    "desktop": 33.35223160000169,
+    "touch": 36.881704100000206,
+    "fallback": 27.929945299983956
+  },
+  "history_initial_view": {
+    "load_limit_s": 26,
+    "ready_limit_s": 26,
+    "expected_path": "history/site.html",
+    "load_passed": true,
+    "load_s": 0.8805299999949057,
+    "ready_passed": true,
+    "ready_s": 2.994886700005736,
+    "dock_count": 34,
+    "capture": {
+      "ready": true,
+      "index": 0,
+      "view_count": 34,
+      "frame": 1,
+      "calls": 1457,
+      "eye": [
+        -122.9618181818182,
+        305.11545454545455,
+        398.68000000000006
+      ],
+      "target": [
+        -30,
+        4,
+        43
+      ],
+      "fov": 43,
+      "title": "本部全景",
+      "model": 0
+    }
+  },
+  "history_browser_response_bytes": {
+    "history/site.html": {
+      "url": "https://zht0711.github.io/zhilan-campus/history/site.html",
+      "status": 200,
+      "bytes": 11664,
+      "served_sha256": "6096171da259da9448f82a19275615c04371b0636b0cfd9ce8931a8f40925995",
+      "expected_local_sha256": "6096171da259da9448f82a19275615c04371b0636b0cfd9ce8931a8f40925995",
+      "match": true
+    },
+    "history/web-assets/viewer.js": {
+      "url": "https://zht0711.github.io/zhilan-campus/history/web-assets/viewer.js",
+      "status": 200,
+      "bytes": 609393,
+      "served_sha256": "6db7ea99bec803bd2e78b673cec63b73f02e3170e8173a20b3eedd5405551215",
+      "expected_local_sha256": "6db7ea99bec803bd2e78b673cec63b73f02e3170e8173a20b3eedd5405551215",
+      "match": true
+    }
+  },
+  "entry_sha256": "1903af758d57665b1440f176be54360890971b347155b00d84eb09a397210270",
+  "bundle_output": "web-assets/viewer-b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c.js",
+  "bundle_sha256": "b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c",
+  "limitations": "Observed headless Chromium only; no physical-phone test, bandwidth guarantee, cross-GPU pixel equality, full campus intersection proof or one-to-one survey"
+}

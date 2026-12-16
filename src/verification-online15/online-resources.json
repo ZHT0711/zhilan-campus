@@ -1,0 +1,572 @@
+{
+  "version": 14,
+  "runtime_revision": 15,
+  "passed": true,
+  "tested_application_commit": "b5b51cfc15e6bf906617e63303be253a1f6c3b11",
+  "pages_run": 49717112256,
+  "date": "2026-12-16T12:19:34.943920+08:00",
+  "base": "https://zht0711.github.io/zhilan-campus/",
+  "anonymous": true,
+  "tls_verification": true,
+  "file_count": 66,
+  "files": [
+    {
+      "path": "site.html",
+      "status": 200,
+      "bytes": 25930,
+      "sha256": "1903af758d57665b1440f176be54360890971b347155b00d84eb09a397210270",
+      "byte_exact": true,
+      "seconds": 1.021
+    },
+    {
+      "path": "web-assets/viewer.js",
+      "status": 200,
+      "bytes": 635656,
+      "sha256": "b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c",
+      "byte_exact": true,
+      "seconds": 1.355
+    },
+    {
+      "path": "web-assets/viewer-b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c.js",
+      "status": 200,
+      "bytes": 635656,
+      "sha256": "b01198a0e745cf708118385a4505970e0fc0995547d0c065b73f2c49e22f6f4c",
+      "byte_exact": true,
+      "seconds": 1.284
+    },
+    {
+      "path": "web-assets/manifest.json",
+      "status": 200,
+      "bytes": 27239,
+      "sha256": "3a2959ee3665141d9110a70bf4170ad4db05baf328e4660d3459f5222cd357ca",
+      "byte_exact": true,
+      "seconds": 0.681
+    },
+    {
+      "path": ".nojekyll",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_exact": true,
+      "seconds": 0.599
+    },
+    {
+      "path": ".gitattributes",
+      "status": 200,
+      "bytes": 306,
+      "sha256": "810376809cb4eb39c799fbe2080987ddf5354c68d964a048297eda698e83443a",
+      "byte_exact": true,
+      "seconds": 0.661
+    },
+    {
+      "path": "src/check14.mjs",
+      "status": 200,
+      "bytes": 5684,
+      "sha256": "0a20303efb45e470df1c9bc37380d39bdb4a6a8b942eeb7da67e906d2874847c",
+      "byte_exact": true,
+      "seconds": 0.577
+    },
+    {
+      "path": "src/online-assets.mjs",
+      "status": 200,
+      "bytes": 4792,
+      "sha256": "34c32a93e90bd82e81a51655e866d0d866ff3a5967c79ca62989720895eb1178",
+      "byte_exact": true,
+      "seconds": 0.591
+    },
+    {
+      "path": "src/online-keyboard.js",
+      "status": 200,
+      "bytes": 3382,
+      "sha256": "fe98a0d22b9cf23b597b3bf876b5e4f05a88881041cc2652ac4c53e86a731c0f",
+      "byte_exact": true,
+      "seconds": 0.595
+    },
+    {
+      "path": "src/online-mobile.css",
+      "status": 200,
+      "bytes": 136,
+      "sha256": "c8645b49d2622b90324ac03be1ac7b306d736b59681e208781f88c2b24181664",
+      "byte_exact": true,
+      "seconds": 0.569
+    },
+    {
+      "path": "src/check-online-assets.cjs",
+      "status": 200,
+      "bytes": 8631,
+      "sha256": "8cc62eda3ba597cf4b92e4f3772ac1f6e90aa86b1c42d256789a6bba1d0e4750",
+      "byte_exact": true,
+      "seconds": 0.604
+    },
+    {
+      "path": "src/check-online-keyboard.cjs",
+      "status": 200,
+      "bytes": 12019,
+      "sha256": "d2204a92671d45621b24adf2a58381eee678d239bd75d39a8eced98b70daba7a",
+      "byte_exact": true,
+      "seconds": 0.633
+    },
+    {
+      "path": "src/check-online-browser.py",
+      "status": 200,
+      "bytes": 13262,
+      "sha256": "ac677c77d62e0b0463551297df51fc9a5492bd57039b6cf28afc7de9b623dd40",
+      "byte_exact": true,
+      "seconds": 0.624
+    },
+    {
+      "path": "src/build-online.cjs",
+      "status": 200,
+      "bytes": 12297,
+      "sha256": "0c14c99ff1c64723732cc95ee7ad01e2e6a7ab9c0bdd9a894086cb5fd559bced",
+      "byte_exact": true,
+      "seconds": 0.599
+    },
+    {
+      "path": "src/check-public.mjs",
+      "status": 200,
+      "bytes": 5909,
+      "sha256": "5dc46f0e78d8bc1d66daa942f8dd355f88bc436709ef22b002a7257ede912dbc",
+      "byte_exact": true,
+      "seconds": 0.553
+    },
+    {
+      "path": "package.json",
+      "status": 200,
+      "bytes": 1156,
+      "sha256": "27b35027532a19b162f2df185fe60d910c8d5b7e44563bdfd989bc6ee56372b4",
+      "byte_exact": true,
+      "seconds": 0.476
+    },
+    {
+      "path": "package-lock.json",
+      "status": 200,
+      "bytes": 14952,
+      "sha256": "943298cf5498f5cc7021df12889bafad707aa4bf63fd277b18222581926d2c4a",
+      "byte_exact": true,
+      "seconds": 0.552
+    },
+    {
+      "path": "README.md",
+      "status": 200,
+      "bytes": 7425,
+      "sha256": "28a1986b26d191ac4f399c535a21f2d35b9333140a29f11b7e833eb791b1b8ef",
+      "byte_exact": true,
+      "seconds": 0.682
+    },
+    {
+      "path": "MAINTENANCE.md",
+      "status": 200,
+      "bytes": 21675,
+      "sha256": "c8e1208ce54d881ebc1a07b9fc9e3d99ecb83dbfc6357992755faa7af7b6495c",
+      "byte_exact": true,
+      "seconds": 0.632
+    },
+    {
+      "path": "src/Block.sculta",
+      "status": 200,
+      "bytes": 1760104,
+      "sha256": "45739aae852071e3d679620f315c08eb510cdf6d01d1be33ca2a7ccfc9a56279",
+      "byte_exact": true,
+      "seconds": 1.328
+    },
+    {
+      "path": "src/route_test.py",
+      "status": 200,
+      "bytes": 8337,
+      "sha256": "aac4463ef29756faad53905676e59ae652615acf81fd7791ab7c987ab3099602",
+      "byte_exact": true,
+      "seconds": 0.632
+    },
+    {
+      "path": "src/preview-map.json",
+      "status": 200,
+      "bytes": 11902,
+      "sha256": "4e89097c4130fa192d0bb0e0533c8ecae5b97617b977f9da6b3c6f98cae37647",
+      "byte_exact": true,
+      "seconds": 0.684
+    },
+    {
+      "path": "src/camera-map.json",
+      "status": 200,
+      "bytes": 191544,
+      "sha256": "6c9aa5907f04a8ace189e49b2269f03fe65e5413475ce98d5832b658bb3d5195",
+      "byte_exact": true,
+      "seconds": 0.935
+    },
+    {
+      "path": "src/source-groups.json",
+      "status": 200,
+      "bytes": 723,
+      "sha256": "616795132f2468216aa9365085fcf4c5fbed43ae5cd23c4e016ef4ab0d4d7753",
+      "byte_exact": true,
+      "seconds": 0.626
+    },
+    {
+      "path": "src/build-history-online.cjs",
+      "status": 200,
+      "bytes": 7532,
+      "sha256": "dd7452abbfaf977584db197a9ed9cb6ae9467a584ca9848993ca61eb8948da09",
+      "byte_exact": true,
+      "seconds": 0.597
+    },
+    {
+      "path": "history/site.html",
+      "status": 200,
+      "bytes": 11664,
+      "sha256": "6096171da259da9448f82a19275615c04371b0636b0cfd9ce8931a8f40925995",
+      "byte_exact": true,
+      "seconds": 0.594
+    },
+    {
+      "path": "history/web-assets/viewer.js",
+      "status": 200,
+      "bytes": 609393,
+      "sha256": "6db7ea99bec803bd2e78b673cec63b73f02e3170e8173a20b3eedd5405551215",
+      "byte_exact": true,
+      "seconds": 1.339
+    },
+    {
+      "path": "history/web-assets/manifest.json",
+      "status": 200,
+      "bytes": 12724,
+      "sha256": "9612df4ed67794d8d3e8806dda0b4e81ac9031c967a0092ebe4eb91f31776b1d",
+      "byte_exact": true,
+      "seconds": 0.603
+    },
+    {
+      "path": "history/ChangdeZhilanSchoolViewer.html",
+      "status": 200,
+      "bytes": 17502987,
+      "sha256": "243aaaf9e53184f46b6bf28292e2ca4d07ff07aba38a32adb662816165baf706",
+      "byte_exact": true,
+      "seconds": 3.539
+    },
+    {
+      "path": "web-assets/Campus.glb.gz",
+      "status": 200,
+      "bytes": 3886701,
+      "sha256": "2416c38397778856c6df955dd07d804eb667d368054894b5ebfe0057460d8518",
+      "byte_exact": true,
+      "seconds": 1.367,
+      "uncompressed_model_sha256": "a108ad55f5c52ae217aaca0884f441dca197e3903dce17ef60b34153e23b3983"
+    },
+    {
+      "path": "web-assets/Block.glb.gz",
+      "status": 200,
+      "bytes": 1453984,
+      "sha256": "87d1adbfda5d62597d8bd1a85ef7a1357cdc428dcfce952a6595b7c8b61a654a",
+      "byte_exact": true,
+      "seconds": 1.214,
+      "uncompressed_model_sha256": "d331d3909632968fdcdcfce8cab55dc18dcd3cbec07e8bfabc8115e8c87a75dd"
+    },
+    {
+      "path": "web-assets/Route.glb.gz",
+      "status": 200,
+      "bytes": 64296,
+      "sha256": "e77b05b7e688c80196e8af89a9ab2692e053daf5de2f4d929c61d57f300a178c",
+      "byte_exact": true,
+      "seconds": 0.695,
+      "uncompressed_model_sha256": "a62f48a72f12e37310339faf39892bc47dceff5d391f6b37c74f2f555f98642f"
+    },
+    {
+      "path": "web-assets/Circuit.glb.gz",
+      "status": 200,
+      "bytes": 62259,
+      "sha256": "710984faf04a0dac44e1f33c9dd8f03e61b3fe061a8d0a5a033fce3d60dec329",
+      "byte_exact": true,
+      "seconds": 0.68,
+      "uncompressed_model_sha256": "ec10e069157ec2e272ce1c7762fa19ed3ef6d42032a5003dc9f5d82417cdd2f7"
+    },
+    {
+      "path": "web-assets/North.glb.gz",
+      "status": 200,
+      "bytes": 71289,
+      "sha256": "55c210c447dae062b3c446965cbf968e22b417858c109e62a50bebc74f19d99a",
+      "byte_exact": true,
+      "seconds": 0.684,
+      "uncompressed_model_sha256": "dc8d244331ba62eaf75cc4e0d57502135f244612b253b44c5b1e95a91d97e45b"
+    },
+    {
+      "path": "web-assets/StudyOpen.glb.gz",
+      "status": 200,
+      "bytes": 30746,
+      "sha256": "7e941c139781c7050e29d25eb445f012b6dc033f171b7ec7406c86e4c82dd14e",
+      "byte_exact": true,
+      "seconds": 0.63,
+      "uncompressed_model_sha256": "901dfc4229d6e8687943701c2baf76fe2bd06d44cb00b59f09f0360968301d85"
+    },
+    {
+      "path": "web-assets/DiningOpen.glb.gz",
+      "status": 200,
+      "bytes": 228936,
+      "sha256": "f860d6e369eb4ae1cb5362e54774b1816682037f1412064e4693015bca9a825b",
+      "byte_exact": true,
+      "seconds": 0.837,
+      "uncompressed_model_sha256": "58996115ce4e8a4aa49a66f39e110f1059f51ffb29d4c5b325855797159a529b"
+    },
+    {
+      "path": "web-assets/ShopOpen.glb.gz",
+      "status": 200,
+      "bytes": 51485,
+      "sha256": "9902e6844a2396fdd70b671fa5f1268032b32c67ce8765e7988c8fdec7449210",
+      "byte_exact": true,
+      "seconds": 0.69,
+      "uncompressed_model_sha256": "31acad713027b38d3870da46bdc7cd27284f82a7d0ea6d602bda01776c6de2c1"
+    },
+    {
+      "path": "web-assets/Gate.glb.gz",
+      "status": 200,
+      "bytes": 606726,
+      "sha256": "555d37186404053424a7b02ab181c7f79e4a164e986efa9ba1407ed9e9676860",
+      "byte_exact": true,
+      "seconds": 0.879,
+      "uncompressed_model_sha256": "54378a3072179901499588fc8191c97ba458526f72f784c451430e2bec82329f"
+    },
+    {
+      "path": "web-assets/Annex.glb.gz",
+      "status": 200,
+      "bytes": 89972,
+      "sha256": "1a41d1bb29bf84567659836ea3b38d47341929c80830f303f6757447e5ea615a",
+      "byte_exact": true,
+      "seconds": 0.601,
+      "uncompressed_model_sha256": "ffa93969f5d2575176e0ecabb545f8fa49222f3c98015fb5f30863fb39ab176d"
+    },
+    {
+      "path": "web-assets/Tablet.glb.gz",
+      "status": 200,
+      "bytes": 55637,
+      "sha256": "24ff1cbb48eff10c72237ef32d03f5150dbfe93d99ffd4e18d4e1de83fdee4a8",
+      "byte_exact": true,
+      "seconds": 0.637,
+      "uncompressed_model_sha256": "3259b9fb690f84ed14ff19cd2ff913794e4f106989434ece63a01673904cbbed"
+    },
+    {
+      "path": "web-assets/Gallery.glb.gz",
+      "status": 200,
+      "bytes": 242886,
+      "sha256": "9fbf75c1b22542e577c51e0f35cd309e895132934b3fc91e49cf170878d29435",
+      "byte_exact": true,
+      "seconds": 1.021,
+      "uncompressed_model_sha256": "b3eba8aee6e9b5c8fc9ecb9dcfa162d1c06d74434f793faa34c9892495f9bd2d"
+    },
+    {
+      "path": "web-assets/Dining.glb.gz",
+      "status": 200,
+      "bytes": 298429,
+      "sha256": "165f729eb7515c980cfc622076d8cefbfb3e5d13d289a4744ddd9d90297eab19",
+      "byte_exact": true,
+      "seconds": 0.986,
+      "uncompressed_model_sha256": "e61bb316733f31c30e9f8efeec6489db8449750d829422f97f261951c4fb1c3d"
+    },
+    {
+      "path": "web-assets/FourStairs.glb.gz",
+      "status": 200,
+      "bytes": 21168,
+      "sha256": "f26a24ec36c21536153cb7e3acdbfc3743b210e5753a79e012d961f217efea41",
+      "byte_exact": true,
+      "seconds": 0.649,
+      "uncompressed_model_sha256": "aefc316dbd3bf695d2b6a425e17c211208b5c53a950314dd61209fd6d3f52fa2"
+    },
+    {
+      "path": "web-assets/RearStairs.glb.gz",
+      "status": 200,
+      "bytes": 10814,
+      "sha256": "aef5c0e162b1becc4c5c713de15cdc7672b61ceb43420e3a020944db2a9f16b9",
+      "byte_exact": true,
+      "seconds": 0.583,
+      "uncompressed_model_sha256": "d3a4022622968b2ff2ffea0d7e180952b3586ed2aa198291c3b5b04df790f1c4"
+    },
+    {
+      "path": "web-assets/GymOpen.glb.gz",
+      "status": 200,
+      "bytes": 90789,
+      "sha256": "290f077c6cde0ee3e699df2f3ca67870461d574120e52c5c4fa698bc68b24170",
+      "byte_exact": true,
+      "seconds": 0.766,
+      "uncompressed_model_sha256": "a00b4ef2e18a982ff2976bd6e06067a38790d5f6a3aec6571fc760f24944d701"
+    },
+    {
+      "path": "web-assets/GymRoof.glb.gz",
+      "status": 200,
+      "bytes": 17586,
+      "sha256": "003452246cde3e4c9dcdb6d93b7afb3092174b9030e8320ea24ac2072244f2cc",
+      "byte_exact": true,
+      "seconds": 0.586,
+      "uncompressed_model_sha256": "8f537c56beac01ccc90f71724fffbd942fb85c99506f56c1a3afda126499a565"
+    },
+    {
+      "path": "web-assets/DiningDetail.glb.gz",
+      "status": 200,
+      "bytes": 87717,
+      "sha256": "60569f555f5cb4bda05ba610c3f6110cda95772b5583ec74ebc6b7cff88d293b",
+      "byte_exact": true,
+      "seconds": 0.715,
+      "uncompressed_model_sha256": "76211f1cfb39411c5fed25d8d1a91fab1cd6a22511e05d1f3131522247c70ff5"
+    },
+    {
+      "path": "web-assets/DiningCeiling14.glb.gz",
+      "status": 200,
+      "bytes": 134310,
+      "sha256": "8470a04e146a492c02a4066c91f80f3f9d80042be088493d58185bfa198d5e97",
+      "byte_exact": true,
+      "seconds": 0.925,
+      "uncompressed_model_sha256": "8c221e80d4c23c2f6326d6b0953ff13d17bed57f0814f1d763291af1bb7a27b6"
+    },
+    {
+      "path": "web-assets/StandBase.glb.gz",
+      "status": 200,
+      "bytes": 93147,
+      "sha256": "8b292e1cd0fa6a6f7135be287898382a0295af26dda6df19c778f320d40e5f5d",
+      "byte_exact": true,
+      "seconds": 0.741,
+      "uncompressed_model_sha256": "69fcbab78b0b5487a3cef78e0688eac968a4cbd23d2e035e1961ea0ece21ed4e"
+    },
+    {
+      "path": "web-assets/FrontStairDetail.glb.gz",
+      "status": 200,
+      "bytes": 11078,
+      "sha256": "30271e9825d38ece5da45eb73df03ccd7ccb645bc55991168b798a200c548c40",
+      "byte_exact": true,
+      "seconds": 0.56,
+      "uncompressed_model_sha256": "547a360c0bd48683118a8dc224b72341463c5cc0d9e5b0319553e3045480267a"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz",
+      "status": 200,
+      "bytes": 12367724,
+      "sha256": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342",
+      "byte_exact": true,
+      "seconds": 2.861,
+      "uncompressed_model_sha256": "7aa1007f8932ae01c7c8eb00fbc4594161dfae078062d9462f72ab548efbca70"
+    },
+    {
+      "path": "history/web-assets/LegacyStudy.glb.gz",
+      "status": 200,
+      "bytes": 146441,
+      "sha256": "7526dc4815cd0a2c11a3eaff04107a1c38be150a1ba5236d8b021874fa07d2ff",
+      "byte_exact": true,
+      "seconds": 0.877,
+      "uncompressed_model_sha256": "f293ece231050ddd91caed3321d98559447abfe90b3e0a17fd513b8de8e1e1cf"
+    },
+    {
+      "path": "history/web-assets/LegacyBanners.glb.gz",
+      "status": 200,
+      "bytes": 151739,
+      "sha256": "2ce8c9dcd6306ea3e848ca2c163075fded2898c8df194913ebb3b12c246b867e",
+      "byte_exact": true,
+      "seconds": 0.919,
+      "uncompressed_model_sha256": "3ccdb9c76bbd6aad337ebcbd195744913cce37ca507f69f6e51c99edd5720f86"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-00.bin",
+      "status": 200,
+      "bytes": 3200000,
+      "sha256": "7785af793bd1807e01cc0930c92ad4bbd701b4eb3cbc09f568a703562900b4ea",
+      "byte_exact": true,
+      "seconds": 2.533,
+      "source_gzip_sha256": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-01.bin",
+      "status": 200,
+      "bytes": 3200000,
+      "sha256": "179557d49376125a417e17e578df18adb69867ef1a114907aa1dfb927f2f6d90",
+      "byte_exact": true,
+      "seconds": 1.154,
+      "source_gzip_sha256": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-02.bin",
+      "status": 200,
+      "bytes": 3200000,
+      "sha256": "167dc7aac21bb6d47450a6b122c95f37345f99ea5ae67042b67fa2e5d1ee0ace",
+      "byte_exact": true,
+      "seconds": 1.28,
+      "source_gzip_sha256": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342"
+    },
+    {
+      "path": "history/web-assets/LegacyCampus.glb.gz.part-03.bin",
+      "status": 200,
+      "bytes": 2767724,
+      "sha256": "c226766229dfa1add61025ec037be9ff9397cca0b40d6b5949c16c87f7ba428c",
+      "byte_exact": true,
+      "seconds": 1.509,
+      "source_gzip_sha256": "f9d4c78bd936d311edca1d7571e8394d35e83b96fe5cbd0a250c4c3b311e2342"
+    },
+    {
+      "path": "src/verification-online15/browser-cache.json",
+      "status": 200,
+      "bytes": 1362,
+      "sha256": "0cafb4e3966e7775cf6d40102f855e8b18e991ee57261e2036d1ac3bff7ed1c4",
+      "byte_exact": true,
+      "seconds": 0.547
+    },
+    {
+      "path": "src/verification-online15/clean-install.json",
+      "status": 200,
+      "bytes": 1793,
+      "sha256": "9f435039d510abf8f82de5c08379b513bd2302c3ac61389f10f6deea77361343",
+      "byte_exact": true,
+      "seconds": 0.528
+    },
+    {
+      "path": "src/verification-online15/local-browser.json",
+      "status": 200,
+      "bytes": 7447,
+      "sha256": "9d3e0ac2eef8356525a0d48723f51a9fbe026ee268a87a3464ab879f1c5e416b",
+      "byte_exact": true,
+      "seconds": 0.49
+    },
+    {
+      "path": "src/verification-online15/mobile-layout.json",
+      "status": 200,
+      "bytes": 1437,
+      "sha256": "20c0b177ffdc3b7d400748b7991a82bb687307b5d7085cc8bcc4c79ca6d62faa",
+      "byte_exact": true,
+      "seconds": 0.545
+    },
+    {
+      "path": "src/verification-online15/previous-regressions.json",
+      "status": 200,
+      "bytes": 3119,
+      "sha256": "48a52435bf4eeec3f1e137ee7c5b7d4faa92a250a8090cdb3fba2c3e201a4484",
+      "byte_exact": true,
+      "seconds": 0.643
+    },
+    {
+      "path": "src/verification-online15/README.md",
+      "status": 200,
+      "bytes": 2299,
+      "sha256": "ada279b83ebab1b09709b3ce67d64d08dcf7dc947d708348251bd224eee3f1c4",
+      "byte_exact": true,
+      "seconds": 0.617
+    },
+    {
+      "path": "src/verification-online15/runtime-browser.json",
+      "status": 200,
+      "bytes": 2734,
+      "sha256": "13d835164aa2995fa77c614511b40805316d2b36921ba8d2302a92f5485f294f",
+      "byte_exact": true,
+      "seconds": 0.626
+    },
+    {
+      "path": "src/verification-online15/runtime-node.json",
+      "status": 200,
+      "bytes": 988,
+      "sha256": "d55ae19f97f7c70720d47de1fa0c34b2e943fb30834fd76b999f6ff33b588b0c",
+      "byte_exact": true,
+      "seconds": 0.606
+    },
+    {
+      "path": "src/verification-online15/source-integrity.json",
+      "status": 200,
+      "bytes": 1969,
+      "sha256": "49961e3f6ca79e35529d02b0706d3a24ca1b6cae4a33a3c89b93736a96c80a2e",
+      "byte_exact": true,
+      "seconds": 0.641
+    }
+  ],
+  "scope": "Unversioned HTTPS: entry, alias, actual hashed bundle, modules, maintenance sources, 21 current gzip models, original archive, 3 legacy gzip models/4 assembly chunks and 9 local evidence files",
+  "limitations": "This resource pass precedes these three public-result files and later release documentation; status/body checks do not replace actual browser rendering"
+}
