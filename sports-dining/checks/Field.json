@@ -1,0 +1,18 @@
+{
+  "name": "Field",
+  "sha256": "118f29608ee914c41a2378daa07e1d40770066faea72381bccd889f67108e464",
+  "sourceSHA256": "e5beffac527a86fbd7f77ea45d970d6de9e599c8946982e8ae966b5bfefe3951",
+  "entities": 2704,
+  "prototypes": 208,
+  "strict": true,
+  "WT": "ok",
+  "NM": 0,
+  "B": 0,
+  "lint": {
+    "THIN_WALL": 78,
+    "EXTREME_ASPECT": 72,
+    "GRAZING_GAP": 15,
+    "CONTACT_CHECK_INCOMPLETE": 1
+  },
+  "intersections": []
+}

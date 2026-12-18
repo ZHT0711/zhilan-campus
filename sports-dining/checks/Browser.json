@@ -1,0 +1,38 @@
+{
+  "viewer": "0c53750784b8ec7af9ff15aacedfcb264489e9798b504f21195411dac259ff57",
+  "offline": true,
+  "models": {
+    "Field": {
+      "views": 3,
+      "downloadSHA256": "118f29608ee914c41a2378daa07e1d40770066faea72381bccd889f67108e464",
+      "photo": true
+    },
+    "Stand": {
+      "views": 3,
+      "downloadSHA256": "4f1412a85f6d11e77b26ece6fc81dae786c1618aa56120d58ad7b550d4977a36",
+      "photo": true
+    },
+    "Gym": {
+      "views": 3,
+      "downloadSHA256": "237661c3578cbda149c3ad23a39af39f2133e730400527b67bd09731a8622691",
+      "photo": true
+    },
+    "Hall": {
+      "views": 3,
+      "downloadSHA256": "b5d8cbd230bd27f2d0335f85ad36026565451041db9b73a8fe62bd2844785996",
+      "photo": true
+    },
+    "Kitchen": {
+      "views": 3,
+      "downloadSHA256": "508debf50d3be5f4f61fd21cea5d1c934e5609d470a715951435d158656decae",
+      "photo": true
+    },
+    "Campus": {
+      "views": 3,
+      "downloadSHA256": "4abba27f87d08bf5559f666bc22e400ffd100fff2c87a373d31e91179e485096",
+      "photo": true
+    }
+  },
+  "externalRequests": [],
+  "pageErrors": []
+}

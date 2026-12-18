@@ -1,0 +1,18 @@
+{
+  "name": "Gym",
+  "sha256": "237661c3578cbda149c3ad23a39af39f2133e730400527b67bd09731a8622691",
+  "sourceSHA256": "a1cc79a3cecae74da562cf73cf0940023662d69232807ee610dd3e51154c451d",
+  "entities": 10722,
+  "prototypes": 472,
+  "strict": true,
+  "WT": "ok",
+  "NM": 0,
+  "B": 0,
+  "lint": {
+    "THIN_WALL": 71,
+    "EXTREME_ASPECT": 84,
+    "GRAZING_GAP": 102,
+    "CONTACT_CHECK_INCOMPLETE": 1
+  },
+  "intersections": []
+}

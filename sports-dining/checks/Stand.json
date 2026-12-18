@@ -1,0 +1,18 @@
+{
+  "name": "Stand",
+  "sha256": "4f1412a85f6d11e77b26ece6fc81dae786c1618aa56120d58ad7b550d4977a36",
+  "sourceSHA256": "16fb5c1a158a182ec5537831ae3b0605d842be77d2398bb735652c879ec598ef",
+  "entities": 2087,
+  "prototypes": 119,
+  "strict": true,
+  "WT": "ok",
+  "NM": 0,
+  "B": 0,
+  "lint": {
+    "THIN_WALL": 18,
+    "EXTREME_ASPECT": 15,
+    "GRAZING_GAP": 15,
+    "CONTACT_CHECK_INCOMPLETE": 1
+  },
+  "intersections": []
+}

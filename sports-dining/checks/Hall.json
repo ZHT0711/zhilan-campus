@@ -1,0 +1,18 @@
+{
+  "name": "Hall",
+  "sha256": "b5d8cbd230bd27f2d0335f85ad36026565451041db9b73a8fe62bd2844785996",
+  "sourceSHA256": "bd432c83dca289b6e324998ded0718d751a04b03c7ff8a290bc4c8780579e3b5",
+  "entities": 5636,
+  "prototypes": 275,
+  "strict": true,
+  "WT": "ok",
+  "NM": 0,
+  "B": 0,
+  "lint": {
+    "THIN_WALL": 22,
+    "EXTREME_ASPECT": 25,
+    "GRAZING_GAP": 563,
+    "CONTACT_CHECK_INCOMPLETE": 1
+  },
+  "intersections": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Kitchen",
+  "sha256": "508debf50d3be5f4f61fd21cea5d1c934e5609d470a715951435d158656decae",
+  "sourceSHA256": "065f58efe5bbe5f96235b082c7744a2a2f90e2f0389062c579afc27c687e72da",
+  "entities": 106,
+  "prototypes": 85,
+  "strict": true,
+  "WT": "ok",
+  "NM": 0,
+  "B": 0,
+  "lint": {
+    "EXTREME_ASPECT": 1
+  },
+  "intersections": []
+}
