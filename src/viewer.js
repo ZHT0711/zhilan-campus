@@ -2,6 +2,7 @@ import * as T from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {gunzipSync} from 'three/addons/libs/fflate.module.js';
+import {createVisualLighting,shadowEligible} from './visual-lighting.mjs';
 const $=id=>document.getElementById(id);
 const views=[
  ['本部全景',[-135,318,414],[-24,2,37],45,'本部全景　·　查看「前后四廊」「乘云楼」「办公楼」核对接缝。','Campus'],
@@ -81,7 +82,7 @@ const views=[
  ['楼内梯踏面',[-19.386,3.351,45.7],[-19.386,.65,50.7],68,'黑色踏边、花格和六瓣平台参考11号实拍。照片所在楼角以及四角装饰是否相同尚未确定。','FrontStairDetail','FrontStairDetail']
 ];
 const layerNames={entry:'南门、校徽及题字',angles:'办公楼与图书馆',east:'乘云楼',festival:'内院送考牌和红旗',school:'主楼及内院',bridge:'玻璃廊桥和回廊',type:'主楼学期条幅',field:'体育馆与运动区',trees:'树木与灌木',other:'其他建筑与设施',land:'道路与铺地'};
-let renderer,scene,cam,orbit,light,loaded=false,lite=false,current=0,focus='',seq=0,pending=false,activeAsset='';
+let renderer,scene,cam,orbit,light,lighting,loaded=false,lite=false,current=0,focus='',seq=0,pending=false,activeAsset='';
 const disabled=new Set,cache=new Map,urls=new Map;
 const status=$('note'),objects=[];
 const sr=document.body.dataset;
@@ -113,6 +114,7 @@ async function read(name){
   for(const {l,list} of groups.values()){
    const m=list[0],b=new T.InstancedMesh(m.geometry,m.material,list.length);
    list.forEach((o,i)=>b.setMatrixAt(i,o.matrixWorld));b.userData.l=l;
+   b.castShadow=shadowEligible(m.geometry,m.material);b.receiveShadow=!m.material.transparent;
    if(m.material.transparent&&list.length>1){
     m.geometry.computeBoundingSphere();
     b.userData.glass=list.map((o,i)=>({matrix:o.matrixWorld.clone(),center:m.geometry.boundingSphere.center.clone().applyMatrix4(o.matrixWorld),order:i,depth:0}));
@@ -132,6 +134,7 @@ function vis(){
  $('layers').disabled=lite||!['Campus','Block'].includes(asset());
  for(const k of Object.keys(layerNames))$('l'+k).parentElement.hidden=asset()==='Block'&&!['festival','school','type','bridge'].includes(k);
  sr.showFestival=String(objects.some(([n,root])=>root.visible&&root.children.some(o=>o.visible&&o.userData.l==='festival')));$('layers').style.opacity=$('layers').disabled?'.4':'1';
+ if(renderer)renderer.shadowMap.needsUpdate=true;
  render()
 }
 const glassPoint=new T.Vector3;
@@ -149,7 +152,8 @@ function sortGlass(){
 }
 function render(){if(!loaded||lite||pending)return;pending=true;requestAnimationFrame(()=>{
  pending=false;if(lite)return;
- try{sortGlass();renderer.render(scene,cam);sr.view=current;sr.calls=renderer.info.render.calls;sr.frame=(+sr.frame||0)+1;
+ try{const appearance=lighting.update(cam,orbit.target);sr.lighting=appearance.mode;sr.shadows=String(appearance.shadows);sr.shadowRadius=appearance.radius;sr.shadowMapSize=appearance.mapSize;
+ sortGlass();const renderStart=performance.now();renderer.render(scene,cam);sr.renderSubmitMs=(performance.now()-renderStart).toFixed(2);sr.view=current;sr.calls=renderer.info.render.calls;sr.frame=(+sr.frame||0)+1;
  sr.ready=String(activeAsset===asset());sr.renderedAsset=activeAsset;sr.cameraEye=JSON.stringify(cam.position.toArray());sr.cameraTarget=JSON.stringify(orbit.target.toArray());sr.cameraFov=cam.fov;sr.cameraAspect=cam.aspect;
  sr.captureSequence=seq;sr.captureModel=activeAsset;sr.captureCamera=JSON.stringify([...cam.position.toArray(),...orbit.target.toArray(),cam.fov,cam.aspect]);
  $('north').firstElementChild.style.transform='rotate('+orbit.getAzimuthalAngle()+'rad)'}catch(e){fallback(e)}
@@ -257,6 +261,7 @@ function init(){
  orbit.addEventListener('change',()=>{if(!touring && [48,50].includes(current)){cam.near=Math.min(10,Math.max(.1,(cam.position.distanceTo(orbit.target)-42)/12));cam.updateProjectionMatrix()}render()});
  const sky=new T.HemisphereLight(0xf9fbff,0xc4c1ba,1.86);
  light=new T.DirectionalLight(0xfffbf4,2.68);light.position.set(-133,222,140);scene.add(sky,light);
+ lighting=createVisualLighting(r,scene,sky,light);
  const canvas=r.domElement;
  canvas.addEventListener('pointerdown',e=>{
   panel();if(!touring)return;
@@ -274,7 +279,7 @@ function init(){
  });
  canvas.addEventListener('lostpointercapture',()=>{glance=null});
  canvas.addEventListener('wheel',e=>{if(touring){e.preventDefault();zoom(e.deltaY>0?1.1:1/1.1)}},{passive:false});
- r.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();renderer=null;objects.splice(0);cache.clear();fallback(new Error('WebGL context lost'))});
+ r.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();lighting.dispose();renderer=null;objects.splice(0);cache.clear();fallback(new Error('WebGL context lost'))});
  resize()
 }
 $('floor').onchange=()=>{if(inGarden!==($('floor').value==='6'))t=0;routeForFloor();pos()};
@@ -282,6 +287,7 @@ $('scrub').oninput=()=>{pause();t=+$('scrub').value/1000;pos()};
 E('exit',()=>jump(1));E('play',()=>playing?pause():play());E('go',()=>startTour(false));E('garden',()=>startTour(true));E('mode',()=>{lite=!lite;jump(current)});
 E('prev',()=>jump(current-1));E('next',()=>jump(current+1));E('plus',()=>zoom(.77));E('minus',()=>zoom(1/.77));
 E('emblemShortcut',()=>jump(36));E('north',()=>jump(26));E('reset',()=>jump(current));E('layers',()=>panel('layers'));E('info',()=>panel('info'));
+E('lighting',()=>{if(!lighting||lite)return;lighting.toggle();$('lighting').textContent=lighting.enhanced?'切换原始光照':'切换柔和光照';$('lighting').setAttribute('aria-pressed',String(lighting.enhanced));renderer.shadowMap.needsUpdate=true;render()});
 E('all',()=>{disabled.clear();document.querySelectorAll('#checks input').forEach(e=>e.checked=true);vis()});
 document.querySelectorAll('.close').forEach(o=>o.onclick=()=>panel());
 for(let [k,v] of Object.entries(layerNames)){let label=document.createElement('label'),input=document.createElement('input');input.type='checkbox';input.checked=true;input.id='l'+k;

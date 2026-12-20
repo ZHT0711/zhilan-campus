@@ -31,7 +31,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "false",
+        "shadowRadius": "72",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "11.40",
         "view": "0",
         "calls": "2131",
         "frame": "5",
@@ -84,19 +89,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-000.png",
-      "output_sha256": "12ce363d5f01dec06acbe4f7fcde1330bd1e0c11234718e383a9d676abcdfa73",
-      "output_bytes": 544415,
+      "output_sha256": "1fdff2b9ceaec5a394390f7b187e9f535dcd0a348f014f4296c958d8f0c8f4f6",
+      "output_bytes": 537583,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          39.28137380530656,
-          37.38875596561426,
-          44.671006342401014
+          34.19003148942936,
+          31.99274724177288,
+          39.20950972279816
         ],
         "rgb_mean": [
-          214.2951134731399,
-          219.428716604424,
-          210.59527865555876
+          217.03131212295318,
+          222.35341640333237,
+          214.0354129560471
         ]
       }
     },
@@ -122,7 +127,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "54.44281770812381",
+        "shadowMapSize": "1024",
         "sortedGlass": "877",
+        "renderSubmitMs": "6.10",
         "view": "1",
         "calls": "752",
         "frame": "9",
@@ -176,19 +186,19 @@
       "source_bytes": 6990344,
       "source_generator": "sculta-core 0.4",
       "output": "view-001.png",
-      "output_sha256": "958e1ad53d3dd88301cfbec05656e4b955f91ca4c801e29c894e6b17056ca50d",
-      "output_bytes": 383668,
+      "output_sha256": "685c2e376d5ac6f9a297ca04272e81fb4a2f80b53246de77e8f5cb783a0b6244",
+      "output_bytes": 516299,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          37.680806257592764,
-          36.35367055974419,
-          43.30392310290091
+          31.66938775488043,
+          30.853913281939874,
+          37.900862938775965
         ],
         "rgb_mean": [
-          212.45066001149095,
-          216.60327420281527,
-          207.69345733984488
+          214.35934286124677,
+          218.9748118356794,
+          211.1872536627406
         ]
       }
     },
@@ -214,7 +224,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "49.8800003372093",
+        "shadowMapSize": "1024",
         "sortedGlass": "877",
+        "renderSubmitMs": "5.60",
         "view": "2",
         "calls": "752",
         "frame": "13",
@@ -268,19 +283,19 @@
       "source_bytes": 6990344,
       "source_generator": "sculta-core 0.4",
       "output": "view-002.png",
-      "output_sha256": "f0841d47548c2f6e43c5a6bd150237a12dd86a35e786a89471ec5edb29adbe9d",
-      "output_bytes": 337269,
+      "output_sha256": "fb35ded22c50f1ed58e31aed3a6f0edc55eac5792875a67d3166875b207c2acb",
+      "output_bytes": 411682,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          43.971026796826735,
-          39.23596386110852,
-          56.018327414049324
+          39.22232207806509,
+          38.594735342158586,
+          53.74199207992895
         ],
         "rgb_mean": [
-          196.5818773340994,
-          201.94475653547832,
-          183.789304797472
+          198.3310787130135,
+          204.15783826486643,
+          186.96937158862397
         ]
       }
     },
@@ -306,7 +321,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "4.30",
         "view": "3",
         "calls": "424",
         "frame": "17",
@@ -360,19 +380,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-003.png",
-      "output_sha256": "5c0a57d7d54721e2cafb397f8610a21d0ac831f64af50ad9f1763ece5cfde9d8",
-      "output_bytes": 352233,
+      "output_sha256": "3c9e9f9be38e4fbae04a01b4c7f113c7dfda3cdc37874f58ead6091334a08892",
+      "output_bytes": 305412,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          53.23471050117736,
-          44.78941089095577,
-          52.22346266752175
+          56.98013149726318,
+          46.56776132443509,
+          60.93733364888376
         ],
         "rgb_mean": [
-          138.52783036483768,
-          148.88040649238724,
-          140.1478691467969
+          143.09254883654123,
+          159.72956549842,
+          154.30680479747198
         ]
       }
     },
@@ -398,7 +418,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "5.90",
         "view": "4",
         "calls": "441",
         "frame": "21",
@@ -452,19 +477,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-004.png",
-      "output_sha256": "61c17788538b1608af8bac16dd14ae7a3010f65ad38d61f05a66b019e2a2f324",
-      "output_bytes": 392014,
+      "output_sha256": "069acbf978d694cddf4fc727f9bf3d0ad115569d9117517e276dd4ca6f10df46",
+      "output_bytes": 429195,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          55.080434679550066,
-          44.414208830253614,
-          56.214241836656655
+          51.41642814150119,
+          39.10953091775574,
+          57.21795013650473
         ],
         "rgb_mean": [
-          156.0798333812123,
-          169.79145935076127,
-          159.0988918414249
+          165.34432347026717,
+          181.82791798333812,
+          172.0832627118644
         ]
       }
     },
@@ -490,7 +515,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "3.70",
         "view": "5",
         "calls": "512",
         "frame": "25",
@@ -544,19 +574,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-005.png",
-      "output_sha256": "687a49824b434b87bd172415b7553f649f57084ff23bd5fc2a553d183aa51a77",
-      "output_bytes": 128611,
+      "output_sha256": "636ddb0dae4fcee0d447a6d9b118132bb141201339ec33dbddd99d12f2a01e96",
+      "output_bytes": 157157,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          50.40039490288299,
-          43.86816004167358,
-          40.71270269385061
+          30.88573685923688,
+          23.8009030546012,
+          23.422127057870643
         ],
         "rgb_mean": [
-          169.87317940247056,
-          172.12858733122667,
-          165.7417301062913
+          163.55450517092788,
+          171.79785693766158,
+          172.2262546681988
         ]
       }
     },
@@ -582,7 +612,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "42.966401565874705",
+        "shadowMapSize": "1024",
         "sortedGlass": "136",
+        "renderSubmitMs": "1.70",
         "view": "6",
         "calls": "61",
         "frame": "29",
@@ -637,19 +672,19 @@
       "source_bytes": 480104,
       "source_generator": "sculta-core 0.4",
       "output": "view-006.png",
-      "output_sha256": "7a9576c28423c3a89744a60dcbf1714407d54dc7dd29803123a2965a2cc1d729",
-      "output_bytes": 387535,
+      "output_sha256": "abe39737ec300807416f11b63132444bc61c1fce59302b5bed1f6c08cb9e35a0",
+      "output_bytes": 484574,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          19.83491830209156,
-          20.24510539574252,
-          24.60217616293675
+          19.663644949716026,
+          21.26316479700163,
+          24.98892774753381
         ],
         "rgb_mean": [
-          230.0996136167768,
-          231.88078784831944,
-          224.28619362252226
+          226.80287345590347,
+          229.79258833668487,
+          223.88403906923298
         ]
       }
     },
@@ -675,7 +710,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "59.18603740748319",
+        "shadowMapSize": "1024",
         "sortedGlass": "136",
+        "renderSubmitMs": "1.40",
         "view": "7",
         "calls": "58",
         "frame": "33",
@@ -731,19 +771,19 @@
       "source_bytes": 468312,
       "source_generator": "sculta-core 0.4",
       "output": "view-007.png",
-      "output_sha256": "ed403362a8058b51ed731c9080bb2515f7175d8b89f29b7a3d6c079687367bdd",
-      "output_bytes": 375950,
+      "output_sha256": "f8cc0441e8e9807ad22e7936f94c7bf33e6de2d4fd4c6552a4a4487c72fcbe1e",
+      "output_bytes": 420714,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          17.959162421080766,
-          15.293770004705108,
-          14.013395024969295
+          15.52079664350946,
+          12.607800621395187,
+          10.698841420304296
         ],
         "rgb_mean": [
-          230.17236067222063,
-          234.5614047687446,
-          229.278952168917
+          230.23205975294456,
+          234.98521617351335,
+          230.3280960930767
         ]
       }
     },
@@ -769,7 +809,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "30.477992847298854",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "8.20",
         "view": "8",
         "calls": "1252",
         "frame": "37",
@@ -825,19 +870,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-008.png",
-      "output_sha256": "82787c60f72b9a6cfa56f7dc6221c1120d7023c29f257caeafbfbe86e02d04d0",
-      "output_bytes": 289949,
+      "output_sha256": "16a42fcaca0d3309da3a563cbf79cda4ac9d1d19057604bdebc44338bcd4e0bb",
+      "output_bytes": 323833,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          45.47615304364086,
-          48.961376124053416,
-          47.109974832430986
+          43.03417389384223,
+          44.293867413571924,
+          42.74752010198348
         ],
         "rgb_mean": [
-          184.4911174949727,
-          184.26477664464235,
-          180.6301716460787
+          191.76302212008045,
+          191.6597996265441,
+          190.04535119218616
         ]
       }
     },
@@ -863,7 +908,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "17.8176",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "8.50",
         "view": "9",
         "calls": "1025",
         "frame": "41",
@@ -919,19 +969,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-009.png",
-      "output_sha256": "0c938066d0e28810d0133a8f6dd568be74dcb36665312faab0b13eb956249c9e",
-      "output_bytes": 135181,
+      "output_sha256": "224777be720a94579a52dedd65af89c4308a5e433135b157fb529b4f192f71fd",
+      "output_bytes": 147293,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          50.34817039950818,
-          47.10473513284075,
-          44.84210513154692
+          37.79083992758138,
+          32.10335539673771,
+          31.23518467888365
         ],
         "rgb_mean": [
-          173.3906707842574,
-          170.06485923585177,
-          160.4101307095662
+          184.08822608445848,
+          187.46528081011203,
+          184.9562618500431
         ]
       }
     },
@@ -957,7 +1007,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "20.763999999999996",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "5.60",
         "view": "10",
         "calls": "509",
         "frame": "45",
@@ -1013,19 +1068,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-010.png",
-      "output_sha256": "1fa649fdc8bbf22a1d89acd0143b2aa58cd648e9b971f20f6050fef4af5bf711",
-      "output_bytes": 30998,
+      "output_sha256": "872fe3860e3121d7b96e2d9c13289f9c8fc3b6a8302f8a569b6118b0131dd2be",
+      "output_bytes": 30211,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          56.08945339659972,
-          49.23853978052122,
-          44.40390856058854
+          45.166508576025656,
+          34.27764147090052,
+          29.604689586713356
         ],
         "rgb_mean": [
-          174.4681973570813,
-          172.56421286986497,
-          162.8977441827061
+          181.342070525711,
+          186.97027578282103,
+          185.51918270611893
         ]
       }
     },
@@ -1051,7 +1106,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "6.10",
         "view": "11",
         "calls": "764",
         "frame": "49",
@@ -1107,19 +1167,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-011.png",
-      "output_sha256": "d52c5dd48cea656fb1fb999892ee56c091e01c66118ff5a96cc49e3fb6a9b353",
-      "output_bytes": 163896,
+      "output_sha256": "3635a7e77e959edfe2bde137f9c7ea39032969a8612524dca451875536577cf3",
+      "output_bytes": 141960,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          49.32028824308898,
-          50.435468258110454,
-          49.93095419863169
+          52.463295297529065,
+          54.05244773182108,
+          54.65093853050017
         ],
         "rgb_mean": [
-          144.07241669060616,
-          139.0756011203677,
-          131.69667839701236
+          143.31372306808387,
+          143.90045030163745,
+          141.96936871588625
         ]
       }
     },
@@ -1145,7 +1205,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "877",
+        "renderSubmitMs": "2.70",
         "view": "12",
         "calls": "274",
         "frame": "53",
@@ -1201,19 +1266,19 @@
       "source_bytes": 6990344,
       "source_generator": "sculta-core 0.4",
       "output": "view-012.png",
-      "output_sha256": "587deaea99560e9c20317e5e63023934ee51c429dc1f17451bce43ccb5b455af",
-      "output_bytes": 329965,
+      "output_sha256": "7ff50a18ee62fa9cb07d88b2eeae26b540bf7387a73da50cba41b7a7a1ea9560",
+      "output_bytes": 354494,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          49.01024201602991,
-          58.73416556894384,
-          57.83475038826841
+          48.233308902655466,
+          63.60858527302466,
+          63.108726787771616
         ],
         "rgb_mean": [
-          161.19131643205975,
-          151.18864765871876,
-          147.55010772766445
+          166.4581808388394,
+          156.05942186153405,
+          155.84300488365412
         ]
       }
     },
@@ -1239,7 +1304,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "877",
+        "renderSubmitMs": "2.50",
         "view": "13",
         "calls": "250",
         "frame": "57",
@@ -1295,19 +1365,19 @@
       "source_bytes": 6990344,
       "source_generator": "sculta-core 0.4",
       "output": "view-013.png",
-      "output_sha256": "17817093a010267d329f2d83cb4a08914dfb4efeaa2d4b37e35154b22f194cb1",
-      "output_bytes": 372863,
+      "output_sha256": "8b1f7b082f3e00748b2e72630f08dd78d77ddc9a3d50aaf4f3336ec19f4b7bdf",
+      "output_bytes": 466278,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          51.65112775127091,
-          59.53967583905672,
-          57.8008581603515
+          51.3395375336821,
+          65.4917539359284,
+          64.11115098127343
         ],
         "rgb_mean": [
-          152.14064277506463,
-          145.08456406205113,
-          141.1782045389256
+          162.56417121516805,
+          153.7416453605286,
+          153.49181126113186
         ]
       }
     },
@@ -1333,7 +1403,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "17.736950024172703",
+        "shadowMapSize": "1024",
         "sortedGlass": "877",
+        "renderSubmitMs": "3.10",
         "view": "14",
         "calls": "295",
         "frame": "61",
@@ -1389,19 +1464,19 @@
       "source_bytes": 6990344,
       "source_generator": "sculta-core 0.4",
       "output": "view-014.png",
-      "output_sha256": "26ef156e3ede09b5aec868d0fdb7f12e2f265336fe17ac82b184de2c0cdccec5",
-      "output_bytes": 525967,
+      "output_sha256": "4b0e4677b3a648f26b3058c6e44f9ed64e463e8758f890de272be372cf3eb368",
+      "output_bytes": 531021,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          44.215042479990196,
-          38.54083060699199,
-          47.33747293196771
+          44.267179806253864,
+          49.474116171669316,
+          61.42696100385833
         ],
         "rgb_mean": [
-          187.88266230968114,
-          173.43009982763573,
-          158.34196064349325
+          177.31094441252515,
+          167.9768263430049,
+          155.39980537201953
         ]
       }
     },
@@ -1427,7 +1502,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "26.042",
+        "shadowMapSize": "1024",
         "sortedGlass": "0",
+        "renderSubmitMs": "2.40",
         "view": "15",
         "calls": "37",
         "frame": "65",
@@ -1484,19 +1564,19 @@
       "source_bytes": 654084,
       "source_generator": "sculta-core 0.4",
       "output": "view-015.png",
-      "output_sha256": "bc8944e6c2f4b3fa5bf22070c6bcaf470701df844d9ec90b1a16e58eee7c4905",
-      "output_bytes": 210293,
+      "output_sha256": "94eb273ba1e483c8ed87f17c87b176f24d2c2c2a1461ce328a5ac60b7fb89356",
+      "output_bytes": 318056,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          40.9526345262002,
-          33.533246543779306,
-          29.077745677342705
+          33.8219521715239,
+          25.765508287762298,
+          21.269183563520606
         ],
         "rgb_mean": [
-          210.69652686009766,
-          217.1747084171215,
-          213.82934070669347
+          213.1584465670784,
+          220.93711936225222,
+          219.15486426314277
         ]
       }
     },
@@ -1522,7 +1602,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "14.07536203868306",
+        "shadowMapSize": "1024",
         "sortedGlass": "877",
+        "renderSubmitMs": "2.90",
         "view": "16",
         "calls": "284",
         "frame": "69",
@@ -1579,19 +1664,19 @@
       "source_bytes": 6990344,
       "source_generator": "sculta-core 0.4",
       "output": "view-016.png",
-      "output_sha256": "91f1f7272ba22fa856a58a1f9abc9309ca20c78cdc122c14304752174010a650",
-      "output_bytes": 450069,
+      "output_sha256": "b49a392fd5cfe217c436dcdbb4e9179fc805cef9cb2022d410cd4a6ed82582af",
+      "output_bytes": 460044,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          50.44006604624137,
-          49.48723429174239,
-          56.93781495251045
+          48.24478199620808,
+          46.77453371244567,
+          55.13691703870233
         ],
         "rgb_mean": [
-          189.2503260557311,
-          176.55980034472853,
-          163.06731327204827
+          193.34952312553864,
+          186.63381140476875,
+          174.47650890548692
         ]
       }
     },
@@ -1617,7 +1702,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "8.60",
         "view": "17",
         "calls": "942",
         "frame": "73",
@@ -1674,19 +1764,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-017.png",
-      "output_sha256": "749b2465d6137a714cbdd78d6d0345b55327b14dc0447453b03e46df2b456918",
-      "output_bytes": 151311,
+      "output_sha256": "eddfac1bf2b1e501d125540a9cf4f192aad6c0f2daba65bbd058cf2a9663be02",
+      "output_bytes": 157252,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          54.322103147877236,
-          59.15950266315932,
-          60.07289941585117
+          61.76973157896322,
+          67.02403907077355,
+          68.02480906202747
         ],
         "rgb_mean": [
-          159.35454754380925,
-          157.32532533754667,
-          146.83241166331513
+          162.29052714737145,
+          161.29467538063776,
+          155.40186225222638
         ]
       }
     },
@@ -1712,7 +1802,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "24",
+        "renderSubmitMs": "1.40",
         "view": "18",
         "calls": "48",
         "frame": "77",
@@ -1770,19 +1865,19 @@
       "source_bytes": 198008,
       "source_generator": "sculta-core 0.4",
       "output": "view-018.png",
-      "output_sha256": "73f0997a408ed4f3ff8cbc5d9c932ce484f884881d6e2d0245b873610a4181c7",
-      "output_bytes": 331283,
+      "output_sha256": "25b9b356a6b728a3bd53bf565d9e26451d70f3f6650b421adc0384a4f8e13693",
+      "output_bytes": 373636,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          24.611759075139236,
-          28.0790752311068,
-          31.48362644461055
+          24.455896444283365,
+          27.22313765677118,
+          29.645191462209482
         ],
         "rgb_mean": [
-          224.80817796610168,
-          226.7734436943407,
-          219.3880501292732
+          223.85485851766734,
+          226.80893134156852,
+          220.91435435219765
         ]
       }
     },
@@ -1808,7 +1903,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12.604456927610963",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "5.50",
         "view": "19",
         "calls": "482",
         "frame": "81",
@@ -1866,19 +1966,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-019.png",
-      "output_sha256": "88dc70b7fcc86a63df35f3be1f441f9776a5ab018b569bd87e631d1a142015ca",
-      "output_bytes": 146929,
+      "output_sha256": "7fa67f5c1aeca89106ae485bc94e2316e84c76811f9662918c9b4ec1d1e8c948",
+      "output_bytes": 166528,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          71.71544638475262,
-          64.36639411621056,
-          70.2687449398734
+          73.22630853820789,
+          62.10209177777768,
+          70.34570250511665
         ],
         "rgb_mean": [
-          135.5444060614766,
-          143.7349037632864,
-          128.05995978167192
+          134.57138896868716,
+          148.11299841999426,
+          133.6962453318012
         ]
       }
     },
@@ -1904,7 +2004,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "25.853951342106296",
+        "shadowMapSize": "1024",
         "sortedGlass": "62",
+        "renderSubmitMs": "2.00",
         "view": "20",
         "calls": "171",
         "frame": "85",
@@ -1963,19 +2068,19 @@
       "source_bytes": 1194308,
       "source_generator": "sculta-core 0.4",
       "output": "view-020.png",
-      "output_sha256": "a968affc59f8cceb03cbee24b8c81ab2b5c5668db21ce7aaf6712333ace07bcb",
-      "output_bytes": 420732,
+      "output_sha256": "cc5e3e2d96dff706059a54dace3dc2aec1ac0facd10b22f5f61ebb12cdc8c899",
+      "output_bytes": 531716,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          34.2265315012073,
-          33.24109718263005,
-          33.01272076776753
+          35.10827970884394,
+          33.95527653739905,
+          33.039677443247086
         ],
         "rgb_mean": [
-          219.08473068083885,
-          224.7408352484918,
-          218.51999138178684
+          218.01369505889113,
+          223.4061749497271,
+          218.63190534329215
         ]
       }
     },
@@ -2001,7 +2106,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "13.2566482943465",
+        "shadowMapSize": "1024",
         "sortedGlass": "7",
+        "renderSubmitMs": "1.50",
         "view": "21",
         "calls": "53",
         "frame": "89",
@@ -2061,19 +2171,19 @@
       "source_bytes": 306468,
       "source_generator": "sculta-core 0.4",
       "output": "view-021.png",
-      "output_sha256": "44fffdb4f8638ecfa573839204b9929a917206820cb071ba8808dcc8eaf8e888",
-      "output_bytes": 368973,
+      "output_sha256": "558447619df4849391fb1b55b67e70af5184510a1b3b679496ed463c16487bcb",
+      "output_bytes": 410086,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          38.558289673063165,
-          38.191234532904794,
-          37.74071060636951
+          38.63055409576991,
+          37.69669868124471,
+          36.330081526226586
         ],
         "rgb_mean": [
-          216.4846186440678,
-          222.58310183855215,
-          216.590521401896
+          216.82526716460788,
+          222.4744039069233,
+          217.8045540074691
         ]
       }
     },
@@ -2099,7 +2209,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "25.29114524018238",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "11.80",
         "view": "22",
         "calls": "1847",
         "frame": "93",
@@ -2159,19 +2274,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-022.png",
-      "output_sha256": "f9934641e07e345007fa1962e456b4c39a31fc8c46e78455378d1b4fb1332815",
-      "output_bytes": 278515,
+      "output_sha256": "d3f4515b8925c0acb6f3c6669bfe23e0d06cafbdb26e826fcae07eb3e2c25e08",
+      "output_bytes": 297344,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          67.08650298029055,
-          62.36888354012999,
-          68.06660954126203
+          64.76527426351775,
+          58.93875891510159,
+          65.1750265818533
         ],
         "rgb_mean": [
-          172.4385693766159,
-          178.6762596954898,
-          167.0067861246768
+          177.55482404481472,
+          186.08918486067222,
+          174.19172436081587
         ]
       }
     },
@@ -2197,7 +2312,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "20.40751244027551",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "3.80",
         "view": "23",
         "calls": "243",
         "frame": "97",
@@ -2257,19 +2377,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-023.png",
-      "output_sha256": "3120c1ec07b3548990e1506ff9ac596950b5d5235948efb034c5635a9eba90cf",
-      "output_bytes": 276547,
+      "output_sha256": "c0563028f1136390ea8c889d50aed7a83efb52a43e3dea0fb2baa8e160697353",
+      "output_bytes": 308394,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          45.542883482677034,
-          42.34195150383133,
-          47.550873522358074
+          39.96639559678401,
+          37.23660859941243,
+          40.313279514806354
         ],
         "rgb_mean": [
-          197.76928612467682,
-          200.35435435219765,
-          185.5634774490089
+          202.99755745475437,
+          206.67347888537776,
+          196.9747249353634
         ]
       }
     },
@@ -2295,7 +2415,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "false",
+        "shadowRadius": "72",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "6.00",
         "view": "24",
         "calls": "765",
         "frame": "101",
@@ -2355,19 +2480,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-024.png",
-      "output_sha256": "abae13488d33e60b471206d03b377facdadcb6a2985b73e7faca95f21f6e9691",
-      "output_bytes": 573323,
+      "output_sha256": "369cf9330ed1287677b92467da7424702f8342a5898ef1c3436030412b9d50d5",
+      "output_bytes": 579063,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          50.98751935855681,
-          48.15509578889413,
-          62.40587483552156
+          44.19803956853416,
+          40.879984581913085,
+          55.85308798565691
         ],
         "rgb_mean": [
-          191.48547615627695,
-          194.23336972134445,
-          174.1811634587762
+          198.86745331801205,
+          202.04150531456477,
+          182.8545777075553
         ]
       }
     },
@@ -2393,7 +2518,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "26.080401530651326",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "11.20",
         "view": "25",
         "calls": "1694",
         "frame": "105",
@@ -2453,19 +2583,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-025.png",
-      "output_sha256": "b4166a2a2ea8cd53ac5bd8e919134f68bd42e9cb0c0410d1c95ef3c9f942580a",
-      "output_bytes": 409501,
+      "output_sha256": "e7f0d98cd5a389a8612d2fb53477a2658077313c77e0dff38bb5f79dba094bf3",
+      "output_bytes": 443053,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          61.28417745378021,
-          56.88560239870296,
-          60.87953301165063
+          58.465920181034726,
+          53.96277593623926,
+          59.533218279185064
         ],
         "rgb_mean": [
-          157.4754029014651,
-          164.81443191611606,
-          159.1173283539213
+          162.88412309681127,
+          171.85215670784257,
+          165.44887891410514
         ]
       }
     },
@@ -2491,7 +2621,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "false",
+        "shadowRadius": "72",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "12.80",
         "view": "26",
         "calls": "2131",
         "frame": "109",
@@ -2551,19 +2686,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-026.png",
-      "output_sha256": "17a270b798ad0236cda3d769b97407560a868401d700f387f39364701f9056fc",
-      "output_bytes": 431991,
+      "output_sha256": "24d88e0313fa7c4679acf79122ee3270f57d86a87b5d829a279d2d7ba880ddb1",
+      "output_bytes": 435396,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          43.56339584485731,
-          41.664944948447705,
-          53.80929118634179
+          36.73478450788258,
+          35.099719249848285,
+          46.610320559961174
         ],
         "rgb_mean": [
-          203.95460499856364,
-          209.3801350186728,
-          194.9476256822752
+          208.8906930479747,
+          213.9957433208848,
+          200.8653547831083
         ]
       }
     },
@@ -2589,7 +2724,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "20.008739931340006",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "5.90",
         "view": "27",
         "calls": "565",
         "frame": "113",
@@ -2649,19 +2789,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-027.png",
-      "output_sha256": "fcf7f1d5b9c925de42efba871882383ea2e2464f0b1d03d2e147090144184cfd",
-      "output_bytes": 252980,
+      "output_sha256": "04dbe4847ce37e72b01641d3cfd073f7bdcce706d070ec9220eaab2d71fbf765",
+      "output_bytes": 318178,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          55.93870669852162,
-          50.51204093763234,
-          50.40414809302515
+          55.75270622999623,
+          47.249738026292135,
+          46.69515960416426
         ],
         "rgb_mean": [
-          180.63094728526286,
-          185.57342214880782,
-          177.68575553002012
+          187.82202671646078,
+          194.5594663889687,
+          189.66416116058605
         ]
       }
     },
@@ -2687,7 +2827,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "20.008739931340006",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "6.10",
         "view": "28",
         "calls": "747",
         "frame": "117",
@@ -2747,19 +2892,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-028.png",
-      "output_sha256": "41232f960ace2f2d5c19a33dd0989dda9ca8267cd56ff2f26767989115a9ce77",
-      "output_bytes": 255819,
+      "output_sha256": "76b85b8f1df4ebf09f80854aab0683e025f1c535e37a9d6db08ba477e2403892",
+      "output_bytes": 292180,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          56.19261948832049,
-          49.48095500886035,
-          62.14115263828324
+          53.49364913147957,
+          44.531266558088454,
+          59.346665125873784
         ],
         "rgb_mean": [
-          176.41629991381788,
-          184.65892775064637,
-          167.43863114047687
+          184.94939026141913,
+          194.10686153404194,
+          177.44622522263717
         ]
       }
     },
@@ -2785,7 +2930,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "31.4467934238135",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "3.50",
         "view": "29",
         "calls": "293",
         "frame": "121",
@@ -2845,19 +2995,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-029.png",
-      "output_sha256": "4987da06645f8bcff3bcbb40c8d65b9474c785bba0612b0ff6d2480f4eef899f",
-      "output_bytes": 347608,
+      "output_sha256": "0fc8d7b979b0aea91323d6f24692eb757239913d19fefa105702f7490492ee4b",
+      "output_bytes": 349261,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          57.550060146465476,
-          59.92244670047461,
-          63.693895899131476
+          58.38268588759191,
+          54.80964396526779,
+          62.14609780629185
         ],
         "rgb_mean": [
-          174.1770245619075,
-          159.10564062051134,
-          149.3101594369434
+          180.70274059178396,
+          169.06587043952888,
+          159.19843220338984
         ]
       }
     },
@@ -2883,7 +3033,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "15.297713031692021",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "2.90",
         "view": "30",
         "calls": "196",
         "frame": "125",
@@ -2943,19 +3098,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-030.png",
-      "output_sha256": "855a7b238c819c539dfc926c0ce92a4f722299dce11beb8d3d7833e0add1909c",
-      "output_bytes": 359000,
+      "output_sha256": "286e30ef160c3f51181c61d341c95b530714c92ac434700ac3e4af0b6682ecf4",
+      "output_bytes": 369231,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          52.86683505506414,
-          48.25016946337969,
-          45.18020659134727
+          48.22350944779883,
+          42.784670038864796,
+          40.62101187978977
         ],
         "rgb_mean": [
-          190.55651249640908,
-          188.62155846021258,
-          177.53668055156564
+          193.08666187877046,
+          195.89252226371732,
+          191.11065282964665
         ]
       }
     },
@@ -2981,7 +3136,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "3.20",
         "view": "31",
         "calls": "225",
         "frame": "129",
@@ -3041,19 +3201,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-031.png",
-      "output_sha256": "8b3ad0eff5d6f96d04693a479111c5707d9a26881a896a93e92da2c2124c7ce2",
-      "output_bytes": 181152,
+      "output_sha256": "7dadcf1a20b3b4b7146b4559eeea50922780c50928f9c11bc319be6b0d4671e5",
+      "output_bytes": 216428,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          55.73828589938687,
-          53.193425456327006,
-          51.79431740632617
+          61.32498637527509,
+          58.6175577775185,
+          56.897982258718855
         ],
         "rgb_mean": [
-          156.33378914105143,
-          158.58997989083596,
-          149.56863975869004
+          156.08687805228382,
+          161.66697213444414,
+          157.74632864119505
         ]
       }
     },
@@ -3079,7 +3239,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "3.00",
         "view": "32",
         "calls": "268",
         "frame": "133",
@@ -3139,19 +3304,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-032.png",
-      "output_sha256": "153f479c7b715697c93c0773836325720afb56022f7bdf58a5b3b36e1cafd443",
-      "output_bytes": 150694,
+      "output_sha256": "7a55ad2a5958a6f0329b40f404a8720b38cc77428fe9af1be4f359d97c9bd1bf",
+      "output_bytes": 176103,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          49.98404316168708,
-          43.71773611328876,
-          48.41634405602859
+          61.43847237675542,
+          44.9558379611793,
+          48.40422169728318
         ],
         "rgb_mean": [
-          122.14258618213157,
-          149.1335255673657,
-          141.83855860384946
+          114.29438092502154,
+          144.03240879057742,
+          138.57613257684574
         ]
       }
     },
@@ -3177,7 +3342,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "23.937422835384762",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "3.90",
         "view": "33",
         "calls": "245",
         "frame": "137",
@@ -3237,19 +3407,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-033.png",
-      "output_sha256": "c69501e11bd13a8a05a810cb2a70a8a2d3f09c764ec2319a88850f23437f1008",
-      "output_bytes": 255207,
+      "output_sha256": "66cf8b76dc3225f97ffd822497bc5b9566b597e49cf17cf199541c905c3f21e9",
+      "output_bytes": 328055,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          52.80814389863275,
-          49.43146275766407,
-          53.28003140377085
+          53.32978810121533,
+          49.22708217305512,
+          51.32352997872398
         ],
         "rgb_mean": [
-          183.4389263142775,
-          187.76706047112899,
-          175.17725509910946
+          185.93576414823326,
+          192.0167085607584,
+          183.90548405630565
         ]
       }
     },
@@ -3275,7 +3445,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "0",
+        "renderSubmitMs": "1.80",
         "view": "34",
         "calls": "130",
         "frame": "141",
@@ -3336,19 +3511,19 @@
       "source_bytes": 1802176,
       "source_generator": "sculta-core 0.4",
       "output": "view-034.png",
-      "output_sha256": "d9e836131b9961e27a0dd6c80997a8ee14f0b8abd17059a8b055fe335cb8fc2c",
-      "output_bytes": 367507,
+      "output_sha256": "8d53f715a9410ca5061a464f228269ce719aac93bf04fb8b8dc2e44fc0e101f3",
+      "output_bytes": 390291,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          53.78706837700356,
-          54.21406307039971,
-          55.345555372427945
+          54.632454883861634,
+          52.14927798180746,
+          52.13807127322918
         ],
         "rgb_mean": [
-          206.36686584314853,
-          208.24149238724505,
-          201.81843723068084
+          208.9265900603275,
+          212.39537058316574,
+          207.04334386670496
         ]
       }
     },
@@ -3374,7 +3549,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "4.60",
         "view": "35",
         "calls": "473",
         "frame": "145",
@@ -3435,19 +3615,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-035.png",
-      "output_sha256": "cb1d116eb13b0684fc24133b247e58f90399b23a4ec4c6941ff313c2ea2635b9",
-      "output_bytes": 190762,
+      "output_sha256": "65368c503c7d91f7b6ad1148907bc82da8e682d65d95e7a0e06e548a486e559e",
+      "output_bytes": 206428,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          46.472702430523256,
-          46.72882217926511,
-          48.16644200097004
+          47.60107551375816,
+          45.777872146878636,
+          48.797689537731515
         ],
         "rgb_mean": [
-          176.70893924159725,
-          178.08869721344442,
-          171.3694376615915
+          183.46416475150818,
+          185.66765440965239,
+          182.1275172364263
         ]
       }
     },
@@ -3473,7 +3653,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "0",
+        "renderSubmitMs": "1.60",
         "view": "36",
         "calls": "129",
         "frame": "149",
@@ -3534,19 +3719,19 @@
       "source_bytes": 1802176,
       "source_generator": "sculta-core 0.4",
       "output": "view-036.png",
-      "output_sha256": "72e8221dd880cc98a7812ee10053b218e56db77cd7b12e3ec0563739651e2794",
-      "output_bytes": 144482,
+      "output_sha256": "5d011a6fdea63f748bcbd0287c7fd66be0f6b876b416ca2085b16465a4425a46",
+      "output_bytes": 145922,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          54.4904246058899,
-          55.30691837608102,
-          38.09184085198428
+          60.978536997186595,
+          60.49314441837227,
+          40.21539289363973
         ],
         "rgb_mean": [
-          184.43035765584602,
-          180.5417351335823,
-          179.76735923585176
+          188.02786268313702,
+          188.18792875610455,
+          193.74838121229533
         ]
       }
     },
@@ -3572,7 +3757,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "44.77660103223557",
+        "shadowMapSize": "1024",
         "sortedGlass": "0",
+        "renderSubmitMs": "1.60",
         "view": "37",
         "calls": "40",
         "frame": "153",
@@ -3634,19 +3824,19 @@
       "source_bytes": 853844,
       "source_generator": "sculta-core 0.4",
       "output": "view-037.png",
-      "output_sha256": "0b528b31f8cfc72f3366216aafa6e4727f81448bd1b94bf44837ba9ef4cae49d",
-      "output_bytes": 306752,
+      "output_sha256": "b5070e79985528110437d76f46087fb71edd2b49b237289c67a1515f8a0c58ef",
+      "output_bytes": 366504,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          32.64677295938278,
-          26.887032906859922,
-          37.437228512663374
+          26.13029563789656,
+          20.835544226914386,
+          31.955682799895303
         ],
         "rgb_mean": [
-          220.47065498419994,
-          226.84580149382361,
-          218.0000603274921
+          222.71250359092215,
+          229.10569376615916,
+          220.58626831370296
         ]
       }
     },
@@ -3672,7 +3862,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "0",
+        "renderSubmitMs": "1.30",
         "view": "38",
         "calls": "36",
         "frame": "157",
@@ -3734,19 +3929,19 @@
       "source_bytes": 853844,
       "source_generator": "sculta-core 0.4",
       "output": "view-038.png",
-      "output_sha256": "cd1a70a85137ab2bec25cbc9c72f9d25fb28704c44bef97d2b43ee8369784828",
-      "output_bytes": 32808,
+      "output_sha256": "e54b86117bfee50f4b0211e70e25baf1572b2413f82ee65f233bbd0879d0b095",
+      "output_bytes": 42762,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          46.183758265259925,
-          43.555312945156814,
-          40.94756391354994
+          20.59333583518186,
+          17.00256782930752,
+          17.720656433373268
         ],
         "rgb_mean": [
-          181.84788925596092,
-          176.70468184429762,
-          164.74086900316001
+          176.14242459063487,
+          177.87368141338695,
+          173.45101982189027
         ]
       }
     },
@@ -3772,7 +3967,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "0",
+        "renderSubmitMs": "1.50",
         "view": "39",
         "calls": "36",
         "frame": "161",
@@ -3834,19 +4034,19 @@
       "source_bytes": 853844,
       "source_generator": "sculta-core 0.4",
       "output": "view-039.png",
-      "output_sha256": "a7a43350509a75e01f5599cac026365cbff6d42d391a0e03e195c4d70cf817b5",
-      "output_bytes": 21209,
+      "output_sha256": "6c48c416f9ff6c72a7993d013308ae890e749b9f036592ec96072ede3eb001eb",
+      "output_bytes": 20284,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          46.358890500126556,
-          44.51438406281927,
-          43.53171955415003
+          21.092991024256726,
+          16.41492443828701,
+          17.08498796929275
         ],
         "rgb_mean": [
-          194.20671430623383,
-          188.95112539500144,
-          175.85488580867568
+          174.11643205975295,
+          176.1184896581442,
+          171.78233481758116
         ]
       }
     },
@@ -3872,7 +4072,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "0",
+        "renderSubmitMs": "1.50",
         "view": "40",
         "calls": "23",
         "frame": "165",
@@ -3935,19 +4140,19 @@
       "source_bytes": 223068,
       "source_generator": "sculta-core 0.4",
       "output": "view-040.png",
-      "output_sha256": "a120c2091c8f1828c14c470150a3309508f0d71fa1cd7e53a4a14bf829f64c8c",
-      "output_bytes": 197417,
+      "output_sha256": "8616b044d6e08da07750820b150afd8e0c25345de5c77f0a49a8426fe5d60024",
+      "output_bytes": 197447,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          17.84977444703192,
-          40.014111746999276,
-          67.52011882537771
+          14.921068130674128,
+          39.17970761499687,
+          51.40109783710185
         ],
         "rgb_mean": [
-          227.16734846308532,
-          216.34253016374606,
-          184.29497773628268
+          227.1551450732548,
+          221.21221631715025,
+          198.27970123527723
         ]
       }
     },
@@ -3973,7 +4178,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "9.80",
         "view": "41",
         "calls": "1411",
         "frame": "169",
@@ -4036,19 +4246,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-041.png",
-      "output_sha256": "d6a3082c0fd94c58152aa6cbd7de7cd9bc2f4985e219bfd937f58b80da3299e6",
-      "output_bytes": 339764,
+      "output_sha256": "1eff2a7e9f9df8996a0c291cce35e40a0bd28b52c738ed90b5e6fee5352fbd11",
+      "output_bytes": 347255,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          58.06799812580074,
-          55.0675342591282,
-          53.43911134252432
+          59.753171746240454,
+          54.006445373682254,
+          51.530894763378384
         ],
         "rgb_mean": [
-          184.97805731111748,
-          186.81621660442403,
-          181.1736440677966
+          188.64402398735996,
+          193.4475122091353,
+          190.83416331513934
         ]
       }
     },
@@ -4074,7 +4284,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "13.30",
         "view": "42",
         "calls": "1632",
         "frame": "173",
@@ -4137,19 +4352,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-042.png",
-      "output_sha256": "b202b23129bacdcb16704e455bed668e0ae2c243e27978a3a6a3df65b73788f6",
-      "output_bytes": 403088,
+      "output_sha256": "ee09889b34671571ed5dea0a734604a3e13dfd07a21c750f5895e579af281007",
+      "output_bytes": 419719,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          64.00250660080589,
-          61.57768417543902,
-          60.142905445028475
+          63.9849346882007,
+          60.33226548686747,
+          59.31195575271812
         ],
         "rgb_mean": [
-          165.56070310255674,
-          162.83384803217467,
-          155.46651249640908
+          171.8280573111175,
+          174.59605429474288,
+          172.59778583740305
         ]
       }
     },
@@ -4175,7 +4390,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "8.90",
         "view": "43",
         "calls": "881",
         "frame": "177",
@@ -4238,19 +4458,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-043.png",
-      "output_sha256": "041320e31060ae1f8096e51b5176fa482390db859df756b34da7c6b13d726bb5",
-      "output_bytes": 262892,
+      "output_sha256": "ee5b23c6842ad0bbc5737d5c4722b32ee092718398c142c8ea74e751509534d6",
+      "output_bytes": 285317,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          67.09353955637792,
-          60.6365110573228,
-          57.21410335691665
+          71.11162340036296,
+          64.07570292125659,
+          60.660535871548
         ],
         "rgb_mean": [
-          172.88356506750932,
-          171.11928612467682,
-          162.08163099683998
+          173.97095087618501,
+          177.3603813559322,
+          173.19672436081586
         ]
       }
     },
@@ -4276,7 +4496,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "18.37303761024265",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "13.70",
         "view": "44",
         "calls": "1767",
         "frame": "181",
@@ -4339,19 +4564,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-044.png",
-      "output_sha256": "dac3b843a16b60599528367bdd97dd40a108e9e4c46327d0078ed6ec1a74e5a6",
-      "output_bytes": 334830,
+      "output_sha256": "c6f984dd5dae6ff918fd7c51273af1ea1cefed0362415e1430832f6e8d30407e",
+      "output_bytes": 346584,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          64.07943049573886,
-          62.853177614713374,
-          60.24991862789463
+          63.12828825352673,
+          60.464513367605186,
+          57.34137934710948
         ],
         "rgb_mean": [
-          183.45370511347315,
-          184.6316697787992,
-          179.85845949439818
+          187.1232605573111,
+          190.58453605285837,
+          187.6946962079862
         ]
       }
     },
@@ -4377,7 +4602,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "14.816616246633371",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "4.40",
         "view": "45",
         "calls": "445",
         "frame": "185",
@@ -4440,19 +4670,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-045.png",
-      "output_sha256": "cdb194f7a713443b88a4b3fd3fb06e6e5196fe2d50982483ac36fbf3f7075f35",
-      "output_bytes": 218882,
+      "output_sha256": "7ee4c50a6a90e49d3f2c09c33ccade8a62448bdbe33cd9edf6055dde9874cfd2",
+      "output_bytes": 214649,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          38.330323725805364,
-          28.809923571333293,
-          38.83394840634705
+          34.55849688748144,
+          32.0283143161656,
+          43.036446600904874
         ],
         "rgb_mean": [
-          154.67135952312555,
-          161.97118356794024,
-          130.8671495259983
+          162.19247701809826,
+          170.5841123240448,
+          142.35371804079287
         ]
       }
     },
@@ -4478,7 +4708,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "14.816616246633371",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "5.90",
         "view": "46",
         "calls": "521",
         "frame": "189",
@@ -4541,19 +4776,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-046.png",
-      "output_sha256": "f25351c0d7a0aa96af5a148290f67eae785c9935de36c7571af2396655404604",
-      "output_bytes": 222110,
+      "output_sha256": "12a84737e100090988fdcec404893d70bfc3142af4d1f4614427a0b216e9ab73",
+      "output_bytes": 246323,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          43.19669887495387,
-          32.63994305357565,
-          48.82032826349824
+          34.66608079183658,
+          27.43247652904948,
+          44.51546922855857
         ],
         "rgb_mean": [
-          162.63829215742604,
-          172.3287230680839,
-          138.96132792301063
+          171.80954826199368,
+          182.14180910657856,
+          150.66372019534617
         ]
       }
     },
@@ -4579,7 +4814,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "42.419377647485575",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "11.40",
         "view": "47",
         "calls": "1698",
         "frame": "193",
@@ -4642,19 +4882,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-047.png",
-      "output_sha256": "7b2e10163d465326e8d53f8ea04d1693b9c55b04d6a3778ed41f9e2245cdbbba",
-      "output_bytes": 448591,
+      "output_sha256": "ad7e6883a1c7ea3cf4500f00e8abea12e3a1499bc6b450ee8f90071cd041c737",
+      "output_bytes": 492176,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          52.74000407143914,
-          46.092373330393364,
-          50.38248679306891
+          53.45132730387119,
+          43.82024115396622,
+          53.28643058860547
         ],
         "rgb_mean": [
-          158.86871301350186,
-          167.7404172651537,
-          148.83551422005172
+          162.39611605860384,
+          173.82033467394427,
+          158.14309537489228
         ]
       }
     },
@@ -4680,7 +4920,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "false",
+        "shadowRadius": "72",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "9.40",
         "view": "48",
         "calls": "1322",
         "frame": "197",
@@ -4743,19 +4988,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-048.png",
-      "output_sha256": "3399df95daeefd6441b82a1b737cc40748db51e64660697baedd734fec23fa74",
-      "output_bytes": 225475,
+      "output_sha256": "d6dfab0bc8f6586b20f057581075f87f93265df7c33404b1a65248525c52e80a",
+      "output_bytes": 236767,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          38.39800725214202,
-          29.710516119505247,
-          39.72375221864389
+          34.10935952941359,
+          25.244893662313363,
+          36.91590687805082
         ],
         "rgb_mean": [
-          164.33051781097384,
-          173.35631427750647,
-          134.8822464808963
+          179.762494972709,
+          187.26365053145648,
+          153.80238078138467
         ]
       }
     },
@@ -4781,7 +5026,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "877",
+        "renderSubmitMs": "3.10",
         "view": "49",
         "calls": "176",
         "frame": "201",
@@ -4844,19 +5094,19 @@
       "source_bytes": 6990344,
       "source_generator": "sculta-core 0.4",
       "output": "view-049.png",
-      "output_sha256": "b2e38f094d32b80205aebf33623beb46e5d236c443c719c4ee2e9dcd9121a787",
-      "output_bytes": 52137,
+      "output_sha256": "1adc81f583eea519fa10f284175af33005cd56f70018e1434c02c01c2eb37669",
+      "output_bytes": 45919,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          45.829149845839076,
-          41.7566882616888,
-          39.03613281761561
+          22.543085507977757,
+          18.011553559530565,
+          18.178491219483167
         ],
         "rgb_mean": [
-          177.92918486067222,
-          175.13453318012066,
-          165.38796251077278
+          172.430511347314,
+          175.55125395001437,
+          173.04197357081298
         ]
       }
     },
@@ -4882,7 +5132,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "false",
+        "shadowRadius": "72",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "11.80",
         "view": "50",
         "calls": "1448",
         "frame": "205",
@@ -4945,19 +5200,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-050.png",
-      "output_sha256": "873d77be6286516b6c6639db85611aa5bd2919769798358c7879d1ec0a75d390",
-      "output_bytes": 364428,
+      "output_sha256": "6bf59d2bd2e9e2be25aca35236b10bf9993668502942740e09815fe3a569251a",
+      "output_bytes": 358845,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          47.327937707762665,
-          41.30906119794673,
-          49.02207973499572
+          40.91207244922938,
+          35.24586638617749,
+          44.98226867347309
         ],
         "rgb_mean": [
-          178.4025265728239,
-          182.174314852054,
-          166.98710499856364
+          189.18568873886815,
+          193.53392056880207,
+          181.06623814995692
         ]
       }
     },
@@ -4983,7 +5238,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "72",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "13.50",
         "view": "51",
         "calls": "1755",
         "frame": "209",
@@ -5046,19 +5306,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-051.png",
-      "output_sha256": "357799ebeaa740c385ab1aa62eeb920f4b968748d9d5715470f0d40f4a39ea38",
-      "output_bytes": 414262,
+      "output_sha256": "c17a160ce8a064edc9667ddd7a1229bd6e54eb88f37261c762ef8ab5844843c4",
+      "output_bytes": 722175,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          43.47739199551029,
-          34.471442604088395,
-          44.31381465481513
+          40.72644685143712,
+          33.431270763924715,
+          44.9784303673206
         ],
         "rgb_mean": [
-          167.54212510772766,
-          173.97508402757828,
-          144.66941252513647
+          174.27759767308245,
+          180.65845446710716,
+          155.30044527434646
         ]
       }
     },
@@ -5084,7 +5344,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "32.93766840564158",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "5.70",
         "view": "52",
         "calls": "483",
         "frame": "213",
@@ -5147,19 +5412,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-052.png",
-      "output_sha256": "3914f1a09f05f687f28a64f535a8611bfc83f1b62cbfe1f4dfe9f10b442e3fe8",
-      "output_bytes": 297367,
+      "output_sha256": "6b8eb0f4da8296fefbc026f9eba73b29f0755bbaf88b4dc7e40543130d1fd3c6",
+      "output_bytes": 486997,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          50.72917663170934,
-          41.94505180340769,
-          51.209254908909095
+          48.74351146332474,
+          38.77631966237693,
+          50.82311077976727
         ],
         "rgb_mean": [
-          165.79570166618788,
-          168.9969548980178,
-          140.38588695777077
+          173.27630709566216,
+          177.96214449870726,
+          152.59546681987933
         ]
       }
     },
@@ -5185,7 +5450,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "32.93766840564158",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "7.30",
         "view": "53",
         "calls": "647",
         "frame": "217",
@@ -5248,19 +5518,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-053.png",
-      "output_sha256": "307c81df8dbb27c972a0be7aa4b54a2607c9d9937d902fa6751295542f385a8c",
-      "output_bytes": 275959,
+      "output_sha256": "e96656364c5a77739cf38a8a26b4e0b93158d47dae6fbc1f4dd554e877389070",
+      "output_bytes": 369400,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          48.66399059763283,
-          38.608024951671304,
-          47.823698100156356
+          45.41563249720498,
+          34.41887291714213,
+          43.93432214912247
         ],
         "rgb_mean": [
-          175.01061907497845,
-          182.3914263142775,
-          158.87821531169203
+          183.55419994254524,
+          191.80983697213443,
+          174.07040864694054
         ]
       }
     },
@@ -5286,7 +5556,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "5",
+        "renderSubmitMs": "2.00",
         "view": "54",
         "calls": "170",
         "frame": "221",
@@ -5350,19 +5625,19 @@
       "source_bytes": 1277928,
       "source_generator": "sculta-core 0.4",
       "output": "view-054.png",
-      "output_sha256": "2f2260b970b5f48a44250d0568ee85ac59888e9cfabb25aa4e9d7c5949d38d4d",
-      "output_bytes": 244304,
+      "output_sha256": "b76a4a640d5d42bbd0ba336aaa9edf674380363a82569c2778ba97535496af69",
+      "output_bytes": 254960,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          66.04139024172713,
-          73.02458655786546,
-          74.66653091992454
+          72.92854455920066,
+          79.1497420521809,
+          79.27469811818207
         ],
         "rgb_mean": [
-          182.2547658718759,
-          178.23856363114047,
-          167.54988437230682
+          177.37731542660154,
+          175.34090132145934,
+          168.00972062625684
         ]
       }
     },
@@ -5388,7 +5663,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "7.30",
         "view": "55",
         "calls": "832",
         "frame": "225",
@@ -5452,19 +5732,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-055.png",
-      "output_sha256": "381ebc01ef7ceb4f7b3cb077ec6b27d7d8d8aa192070f5658d001840d29b1c74",
-      "output_bytes": 89704,
+      "output_sha256": "ea7970ad7c9c726a9893c1bee3eafd2075c4fd5001b2af14d203654a477193e5",
+      "output_bytes": 105591,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          63.30424500479842,
-          65.36920331253327,
-          55.584980561852056
+          67.29137243119294,
+          71.2874892328084,
+          65.55718271746893
         ],
         "rgb_mean": [
-          139.69110241309969,
-          131.63406564205687,
-          114.06825481183569
+          120.65658431485205,
+          116.84206118931341,
+          107.0667760700948
         ]
       }
     },
@@ -5490,7 +5770,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "7.90",
         "view": "56",
         "calls": "817",
         "frame": "229",
@@ -5554,19 +5839,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-056.png",
-      "output_sha256": "05af675b56764ed72718b2d4ca0419ad3568e2cebbad566f8d5e681c8fd95fb3",
-      "output_bytes": 80039,
+      "output_sha256": "95e3e8d7bd6de2b3ef906010098edaa5401961a13cd0ea791dd4685dfc9b0563",
+      "output_bytes": 70931,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          68.56181744646989,
-          71.36434453705846,
-          68.73242541420973
+          69.90978034490008,
+          73.70774374636888,
+          72.8296586081506
         ],
         "rgb_mean": [
-          119.26428612467681,
-          109.94857799482907,
-          103.8389356506751
+          93.01660945130709,
+          87.76779373743177,
+          86.46235205400747
         ]
       }
     },
@@ -5592,7 +5877,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "14.78625113272461",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "3.30",
         "view": "57",
         "calls": "247",
         "frame": "233",
@@ -5656,19 +5946,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-057.png",
-      "output_sha256": "1a5b40ca68cbacf3334244848f84b5f3abb8fb7957da1e390ed330677bd02d4d",
-      "output_bytes": 430402,
+      "output_sha256": "2c71d4e0d826d6701ae4e8974be95bb82eaa1e51b75202c937be73555ff493bf",
+      "output_bytes": 462555,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          52.44628609742894,
-          49.41634351814103,
-          49.424839191805795
+          51.78953012171924,
+          44.08197906280533,
+          44.9446189868568
         ],
         "rgb_mean": [
-          129.28799554725654,
-          139.33361605860384,
-          137.80735636311405
+          144.52985349037633,
+          160.51897515081873,
+          162.73195346164894
         ]
       }
     },
@@ -5694,7 +5984,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12.089626627816092",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "2.80",
         "view": "58",
         "calls": "156",
         "frame": "237",
@@ -5758,19 +6053,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-058.png",
-      "output_sha256": "06237ea804f1e66a900739ef61913bbe7ca18b7d6a899850fafb1d8814727bcb",
-      "output_bytes": 311984,
+      "output_sha256": "3a24ccfea29f8648abafe8053620b45b4ea32d91e2a40facaa4e63127afda2df",
+      "output_bytes": 313769,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          64.91685362413999,
-          63.687402911151246,
-          61.12486148479
+          59.97197084211956,
+          64.65106208575637,
+          64.44033549351347
         ],
         "rgb_mean": [
-          163.13213731686298,
-          154.38079790290146,
-          147.3577535191037
+          156.2077585463947,
+          152.7989428325194,
+          150.6793170066073
         ]
       }
     },
@@ -5796,7 +6091,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "16.16785761936318",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "3.40",
         "view": "59",
         "calls": "274",
         "frame": "241",
@@ -5860,19 +6160,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-059.png",
-      "output_sha256": "23a3133479082f2a9d5462e1907d40d5264a12862e656e3a03cfc7e34236debb",
-      "output_bytes": 325941,
+      "output_sha256": "e65fb0b8372f025a472bcc94dcf648849f8954c4e2805ec5e750c5f6d7a68aff",
+      "output_bytes": 490463,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          56.52912843231262,
-          46.45491566330003,
-          43.68494043385369
+          51.8638031412219,
+          39.88620989883268,
+          38.89797499828887
         ],
         "rgb_mean": [
-          188.30665685147946,
-          191.84433783395576,
-          183.85771904625108
+          189.91031671933354,
+          197.83509839126688,
+          195.34938092502153
         ]
       }
     },
@@ -5898,7 +6198,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "5.00",
         "view": "60",
         "calls": "479",
         "frame": "245",
@@ -5962,19 +6267,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-060.png",
-      "output_sha256": "3a0f6afc350f5d7aa0077b526bc46045dd96d0dd32599d02d7844a3d4f1d7f95",
-      "output_bytes": 158917,
+      "output_sha256": "7c01a5781ac02275191bb1f737d0e60f5279a9bdcacb96691eb831cf9270f43c",
+      "output_bytes": 161540,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          51.55305069351322,
-          52.940947412396596,
-          57.20089041416987
+          50.484807738208815,
+          53.60464364998115,
+          54.371543356628
         ],
         "rgb_mean": [
-          186.504744326343,
-          189.78694125251366,
-          173.7532074116633
+          187.29024633725942,
+          191.27491381786842,
+          181.69226299913817
         ]
       }
     },
@@ -6000,7 +6305,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "19.697896435914167",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "3.50",
         "view": "61",
         "calls": "212",
         "frame": "249",
@@ -6064,19 +6374,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-061.png",
-      "output_sha256": "135c735483b62d8174ecff1f284221622a555f5cd882fa152f3f036dbea78e3f",
-      "output_bytes": 287991,
+      "output_sha256": "e0c129db9bc8a8f21eb5926c0fb3b9ecd6bd6d2f2f3b2b61ea981371d83d26bc",
+      "output_bytes": 383023,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          58.13987298187601,
-          50.35930021665263,
-          53.45484578826767
+          52.859495467780725,
+          43.64742278539773,
+          47.02968567097447
         ],
         "rgb_mean": [
-          187.50563559322035,
-          193.56811189313416,
-          182.1366288422867
+          187.04495547256536,
+          194.73678971559897,
+          187.33270468256248
         ]
       }
     },
@@ -6102,7 +6412,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "36.49854791632127",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "3.40",
         "view": "62",
         "calls": "187",
         "frame": "253",
@@ -6166,19 +6481,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-062.png",
-      "output_sha256": "a9355177d71c5dfbc922c203cb6f1b0ad38283d66209f6b174074f0b00e99868",
-      "output_bytes": 424752,
+      "output_sha256": "6d2b17b7e82922d57d06f74912ba18859ae05a0f5ab2811227de4f5f84d204d2",
+      "output_bytes": 541558,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          58.160952724168496,
-          50.29795553412289,
-          62.524715235725886
+          59.9231599729979,
+          50.40318780660117,
+          64.01705390506743
         ],
         "rgb_mean": [
-          178.5737546681988,
-          189.4671164895145,
-          168.36029876472278
+          177.9787431772479,
+          189.89599827635737,
+          171.01572464808962
         ]
       }
     },
@@ -6204,7 +6519,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "20.710142442774263",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "3.00",
         "view": "63",
         "calls": "270",
         "frame": "257",
@@ -6268,19 +6588,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-063.png",
-      "output_sha256": "b612960911f0bbcdc34ef41eae97f8511fa62de5715ec681ffcf1d39db2e6a43",
-      "output_bytes": 212895,
+      "output_sha256": "81f7d0ff550d0d0e9cd32c325bd7a1cc9c7b5517e9b57e594ab82db437583f33",
+      "output_bytes": 253507,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          48.51541980075752,
-          41.91037878528474,
-          46.21797676571903
+          43.55407281110116,
+          36.98224332278633,
+          40.18253913373427
         ],
         "rgb_mean": [
-          185.3483560758403,
-          191.06764794599252,
-          177.76189816144785
+          190.50489442688882,
+          196.98868141338696,
+          187.54478957196207
         ]
       }
     },
@@ -6306,7 +6626,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "false",
+        "shadowRadius": "72",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "15.20",
         "view": "64",
         "calls": "1454",
         "frame": "261",
@@ -6370,19 +6695,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-064.png",
-      "output_sha256": "143dca541bce159d6c0d04ca2a4a5a4bb61c8d4866c6878cd8aab21e3d1c6322",
-      "output_bytes": 474658,
+      "output_sha256": "f42ce3c9551e524caa64a2b215fdbd6012cac2b8214db48baf2890c9eb1d7129",
+      "output_bytes": 485128,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          48.58881338895733,
-          43.3546528480562,
-          54.42029512874569
+          43.10344553827019,
+          37.04598638257295,
+          46.83225525660899
         ],
         "rgb_mean": [
-          188.0463243320885,
-          195.80224432634301,
-          176.45393924159725
+          196.1831197931629,
+          203.64391051422004,
+          187.6561706406205
         ]
       }
     },
@@ -6408,7 +6733,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "true",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "38.84701275516561",
+        "shadowMapSize": "1024",
         "sortedGlass": "2395",
+        "renderSubmitMs": "17.50",
         "view": "65",
         "calls": "2063",
         "frame": "265",
@@ -6472,19 +6802,19 @@
       "source_bytes": 20621972,
       "source_generator": "sculta-core 0.4",
       "output": "view-065.png",
-      "output_sha256": "02bcff3081dcac8407518fbe1f788e45cd328aa1fc568ac4f1467e95e4baf63e",
-      "output_bytes": 483388,
+      "output_sha256": "907c24e7b87cade9dbccc702013b4216ce9a789d938c44b1efbde9b4c3497aa1",
+      "output_bytes": 651970,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          58.10805050540477,
-          50.49264323684069,
-          51.853035147246565
+          57.939430513288,
+          48.18264733966802,
+          48.317652043287325
         ],
         "rgb_mean": [
-          167.94946351623096,
-          177.57449870726802,
-          168.3856542660155
+          170.95090347601263,
+          182.76416834243034,
+          176.37833381212295
         ]
       }
     },
@@ -6510,7 +6840,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12.729492439213749",
+        "shadowMapSize": "1024",
         "sortedGlass": "118",
+        "renderSubmitMs": "2.40",
         "view": "66",
         "calls": "201",
         "frame": "269",
@@ -6575,19 +6910,19 @@
       "source_bytes": 1687372,
       "source_generator": "sculta-core 0.4",
       "output": "view-066.png",
-      "output_sha256": "f456c20ae7f00ce9fdd58457ac4bbf951235089082ee817e67dd59e22ef0caa9",
-      "output_bytes": 256501,
+      "output_sha256": "d88d9dbd2a458a35fac93448cce7c1e53725c6a173ffccfb41bd0835bbaf59c6",
+      "output_bytes": 289453,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          50.67678299854011,
-          48.216457782204536,
-          46.12018577062899
+          51.667737375156555,
+          47.54685150531645,
+          44.52638883346246
         ],
         "rgb_mean": [
-          211.24077348463086,
-          215.8941654696926,
-          210.9846064349325
+          211.56895719620798,
+          217.28094872163172,
+          213.97212223498994
         ]
       }
     },
@@ -6613,7 +6948,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "62.640000268518506",
+        "shadowMapSize": "1024",
         "sortedGlass": "0",
+        "renderSubmitMs": "1.60",
         "view": "67",
         "calls": "24",
         "frame": "273",
@@ -6679,19 +7019,19 @@
       "source_bytes": 142264,
       "source_generator": "sculta-core 0.4",
       "output": "view-067.png",
-      "output_sha256": "b197e711d6cc71994684a3fd4292af7536e44f425e246ae17deaa15624ba5de9",
-      "output_bytes": 317614,
+      "output_sha256": "c9c6d9c42f1e00424fbd953855185f708bec6515882c8f20948a85758f5c0112",
+      "output_bytes": 325530,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          12.802633470145777,
-          13.049691705287032,
-          15.594877506953383
+          14.799848919243527,
+          15.425593331352779,
+          15.58195376075019
         ],
         "rgb_mean": [
-          232.71416906061478,
-          234.92004740017236,
-          227.32557742028152
+          230.42100545820168,
+          233.76053002010917,
+          228.1770317437518
         ]
       }
     },
@@ -6717,7 +7057,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "0",
+        "renderSubmitMs": "1.30",
         "view": "68",
         "calls": "14",
         "frame": "277",
@@ -6784,19 +7129,19 @@
       "source_bytes": 66948,
       "source_generator": "sculta-core 0.4",
       "output": "view-068.png",
-      "output_sha256": "adf90d17367c02a74ab2ac5e7ea0c75de77f2ed37b3d879a294351ba35e913af",
-      "output_bytes": 387866,
+      "output_sha256": "49eda47909866952494d7768972f4cd568181a2dd22995dfe57f3b78ee0f698f",
+      "output_bytes": 415486,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          64.8391196205708,
-          67.83217930118614,
-          67.91705893800074
+          65.4421947926679,
+          67.47925746780892,
+          67.12515531999001
         ],
         "rgb_mean": [
-          166.3401953461649,
-          162.15251723642632,
-          152.81170281528296
+          158.43616704969835,
+          158.31448290721056,
+          153.0612331226659
         ]
       }
     },
@@ -6822,7 +7167,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "33.85511222843604",
+        "shadowMapSize": "1024",
         "sortedGlass": "14",
+        "renderSubmitMs": "2.80",
         "view": "69",
         "calls": "64",
         "frame": "281",
@@ -6890,19 +7240,19 @@
       "source_bytes": 772612,
       "source_generator": "sculta-core 0.4",
       "output": "view-069.png",
-      "output_sha256": "680b5e7af7095b47ae28b775b406c9142c01fabe0a7484363711277132cdfcd0",
-      "output_bytes": 670283,
+      "output_sha256": "2b20a956d66e969be71b9c9e1d95f1dc01307cff67e12d28cf37711f1672ff5c",
+      "output_bytes": 819161,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          47.438948910227786,
-          52.489589739968714,
-          58.62561704834866
+          47.005583351850284,
+          51.14969149158333,
+          53.24046294607845
         ],
         "rgb_mean": [
-          209.94764076414825,
-          200.85743823613905,
-          184.85171286986497
+          208.12047687446136,
+          203.7866331513933,
+          191.99886239586326
         ]
       }
     },
@@ -6928,7 +7278,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "27.274126127155743",
+        "shadowMapSize": "1024",
         "sortedGlass": "0",
+        "renderSubmitMs": "1.50",
         "view": "70",
         "calls": "10",
         "frame": "285",
@@ -6997,19 +7352,19 @@
       "source_bytes": 172880,
       "source_generator": "sculta-core 0.4",
       "output": "view-070.png",
-      "output_sha256": "174219641e2024dba44d14b23dc840105e5fa7608511069b5adc734863f8c6c1",
-      "output_bytes": 564898,
+      "output_sha256": "7ebc6e272676651362207b5a84228cf5210b2c2afa8143179a2315250600bf5e",
+      "output_bytes": 652901,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          46.256776607523676,
-          38.33636945449211,
-          33.10796802450718
+          40.20206586228683,
+          31.23924677700093,
+          25.57005946702504
         ],
         "rgb_mean": [
-          214.08422866992242,
-          221.1700430910658,
-          217.17200876185004
+          214.8897558172939,
+          223.11644211433497,
+          220.40717825337546
         ]
       }
     },
@@ -7035,7 +7390,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "0",
+        "renderSubmitMs": "3.10",
         "view": "71",
         "calls": "45",
         "frame": "289",
@@ -7105,19 +7465,19 @@
       "source_bytes": 380288,
       "source_generator": "sculta-core 0.4",
       "output": "view-071.png",
-      "output_sha256": "8aa1fef67f6e869f2d97eb44dfe4f74827cf18f3bec06d048836e21c278bbf08",
-      "output_bytes": 60973,
+      "output_sha256": "8ab1e6d7cb9a7b9cdad11a2168a9808f6d57d3dab9b695ec45ce4cf2361c282f",
+      "output_bytes": 113265,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          65.62725196623839,
-          61.65883409166084,
-          59.49878811052578
+          69.6073727432193,
+          67.06150126957958,
+          66.8576870841767
         ],
         "rgb_mean": [
-          149.67822464808964,
-          145.06719908072392,
-          134.40756607296754
+          155.83630925021546,
+          155.04337043952887,
+          148.19448793450158
         ]
       }
     },
@@ -7143,7 +7503,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "0",
+        "renderSubmitMs": "3.90",
         "view": "72",
         "calls": "101",
         "frame": "293",
@@ -7214,19 +7579,19 @@
       "source_bytes": 595492,
       "source_generator": "sculta-core 0.4",
       "output": "view-072.png",
-      "output_sha256": "88a6857ae1f0640b3136e39126c2596812c1512c092e5921baa23efc0c07855a",
-      "output_bytes": 333156,
+      "output_sha256": "069c04f70040e7d75152c41f26109a83d537824dc3488e99872b6e2d07c706c6",
+      "output_bytes": 358608,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          66.54084923519392,
-          67.44658767541307,
-          65.6751651686305
+          66.28362525658892,
+          65.0602890897142,
+          61.55283301987799
         ],
         "rgb_mean": [
-          188.3381880206837,
-          191.5208955759839,
-          187.63047471990808
+          193.22747917265153,
+          198.38919922436082,
+          196.38103059465672
         ]
       }
     },
@@ -7252,7 +7617,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "0",
+        "renderSubmitMs": "3.10",
         "view": "73",
         "calls": "48",
         "frame": "297",
@@ -7324,19 +7694,19 @@
       "source_bytes": 851104,
       "source_generator": "sculta-core 0.4",
       "output": "view-073.png",
-      "output_sha256": "4583a6b37d81f5686ff13fda1220fe0ff7b6542e6f8f9fb394552d34a6daf5d7",
-      "output_bytes": 173309,
+      "output_sha256": "5a149ea273986e929dce5b6902ff5b4e9a85c6fe579d55d1cc76dd72cbaedf75",
+      "output_bytes": 177957,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          68.22714679028901,
-          68.610764146144,
-          65.37274474801877
+          74.24071787992062,
+          73.22018957157458,
+          69.1699255383674
         ],
         "rgb_mean": [
-          148.32290721057169,
-          148.58686943407068,
-          146.01286627405918
+          157.1264047687446,
+          161.15409652398736,
+          161.30321315713874
         ]
       }
     },
@@ -7362,7 +7732,12 @@
         "festival": "81",
         "loadedCampus": "2131",
         "showFestival": "false",
+        "lighting": "daylight",
+        "shadows": "true",
+        "shadowRadius": "12",
+        "shadowMapSize": "1024",
         "sortedGlass": "0",
+        "renderSubmitMs": "3.10",
         "view": "74",
         "calls": "16",
         "frame": "301",
@@ -7435,27 +7810,27 @@
       "source_bytes": 69524,
       "source_generator": "sculta-core 0.4",
       "output": "view-074.png",
-      "output_sha256": "5f815eecea8803e2f2fc362a7efed82c75b8362177344531928c41e91a41b13d",
-      "output_bytes": 340470,
+      "output_sha256": "6d02e6bafeaea53624233f10a817789c034be8e4fcdcb07d17a0257ac2f39024",
+      "output_bytes": 474898,
       "rendered_frames_after_ready": 3,
       "pixels": {
         "rgb_stddev": [
-          63.319405576863275,
-          65.35285307300119,
-          64.7619068237549
+          67.51642594923746,
+          69.24146948313492,
+          69.71426289990019
         ],
         "rgb_mean": [
-          164.2199662453318,
-          161.7268629704108,
-          155.2535090491238
+          163.24521114622235,
+          162.31785047400172,
+          157.9595798621086
         ]
       }
     }
   ],
-  "input": "capture-bootstrap.html",
-  "html_sha256": "8d2376b558667421bee4f13ac4e5202dc99d9a3db84788bb2c6084ffe6abcae2",
-  "input_viewer_bundle_sha256": "c2bda2b7ef3ecf0dfe6e23f3427472ee822461ae9613c77719f82cd94f86aa39",
-  "executed_viewer_bundle_sha256": "c2bda2b7ef3ecf0dfe6e23f3427472ee822461ae9613c77719f82cd94f86aa39",
+  "input": ".rebuild-check/bootstrap.html",
+  "html_sha256": "32cfd9a7f7df600987de8e8b11e386f231af099d5d49f1238fe6583912d71c18",
+  "input_viewer_bundle_sha256": "7f5f0a64687b56ff25359e6bea711154f8225f0d07fc0f2ec812c280ab109ade",
+  "executed_viewer_bundle_sha256": "7f5f0a64687b56ff25359e6bea711154f8225f0d07fc0f2ec812c280ab109ade",
   "view_count": 75,
   "selected_indices": [
     0,
@@ -7614,7 +7989,11 @@
   "page_errors": [],
   "console": [],
   "blocked_requests": [],
-  "elapsed_seconds": 23.982,
-  "coordinate_frame": "Three.js Y-up; actual responsive 1180-square camera",
-  "image_kind": "Sculta GLB rendered by the live WebGL viewer; not a photograph"
+  "elapsed_seconds": 27.996,
+  "appearance_revision": 18,
+  "display_sources": {
+    "viewer.js": "b757feaeda4ec36b72f1051e9be9e8bc5a57344ec35c233a731cc4d687bdc4cc",
+    "visual-lighting.mjs": "5601f31015112ffac1e83aeaabdbe048e5d6b717502ba845cd8d793c98939e13",
+    "template.html": "2bbabfce57a3e288e4cb44dae7b84b2de73c461b90f68fecc4ddf271294b49d0"
+  }
 }

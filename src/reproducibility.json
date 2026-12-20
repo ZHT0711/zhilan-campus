@@ -11,8 +11,8 @@
     "floor": 7374,
     "errors": []
   },
-  "html_sha256": "6a14cb7e5e59062d147bf7e5f53639ddd5a64287dd7cb1f22d29fd34cc5d2259",
-  "verification_status": "passed full clean Git-exported rebuild",
+  "html_sha256": "f51e100e08dd64351ab9d8d3c3e14edb830b0078019eb9d4c0e6de1b5db42286",
+  "verification_status": "visual18 capture and display rebuild verified; no new full geometry/route clean rerun",
   "dependencies": {
     "three": "0.180.0",
     "esbuild": "0.28.2",
@@ -21,9 +21,9 @@
   "snapshots_count": 75,
   "snapshots_kind": "actual WebGL camera; screenshot pixel replay can vary by GPU",
   "source_count": 63,
-  "verification_evidence": "verification14/clean-rebuild.json",
+  "verification_evidence": "verification-visual18/README.md",
   "source_hash_policy": "LF for current source; archived historical bytes preserved",
-  "verification": {
+  "historical_verification_v14": {
     "full_clean_rebuild": true,
     "all_glb_byte_exact": true,
     "all_preset_png_byte_exact": true,
@@ -40,5 +40,17 @@
     "final_web": "checks/web-final14.json",
     "portable_capture_smoke": true,
     "webgl_fallback_capture_rejected": true
+  },
+  "verification": {
+    "full_clean_rebuild": false,
+    "html_byte_exact": true,
+    "actual_camera_pngs_verified": 75,
+    "geometry_sources_preserved_from_audit16": true,
+    "preservation": "verification-visual18/preservation.json",
+    "visual_runtime": "verification-visual18/runtime.json",
+    "historical_route_versions": [
+      12,
+      13
+    ]
   }
 }

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "source": "viewer.js",
+      "stale_capture_rejected": true
+    },
+    {
+      "source": "visual-lighting.mjs",
+      "stale_capture_rejected": true
+    },
+    {
+      "source": "template.html",
+      "stale_capture_rejected": true
+    }
+  ],
+  "input_sources_unchanged": true
+}

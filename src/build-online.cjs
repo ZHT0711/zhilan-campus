@@ -23,6 +23,8 @@ function inputPath(name){
 const json=name=>JSON.parse(fs.readFileSync(inputPath('src/'+name),'utf8'));
 const views=json('views.json').views,models=json('model-map.json').models,previews=json('preview-map.json'),camera=json('camera-map.json');
 if(!camera.complete||camera.view_count!==views.length||camera.captures.length!==views.length)throw Error('Incomplete actual-camera mapping');
+ for(const name of ['viewer.js','visual-lighting.mjs','template.html'])
+  if(camera.display_sources?.[name]!==hash(fs.readFileSync(inputPath('src/'+name))))throw Error('Display source changed; regenerate actual-camera PNGs: '+name);
 const outputs=new Map,assetPaths={},assetProofs={},picPaths={},viewPaths={},modelProof=[],pngProof=[];
 const legacy=require(inputPath('src/build-history-online.cjs'))({inputPath,hash});
 for(const [name,bytes]of legacy.outputs)outputs.set(name,bytes);
@@ -122,7 +124,7 @@ html=html.replace(historyHref,'href="history/site.html"');
 if(/__(?:assets|pics|viewpics|routes|js|crest|cover)__/.test(html))throw Error('Unresolved network-entry placeholder');
 html=html.replace(/\r\n/g,'\n').split('\n').map(s=>s.replace(/[ \t]+$/,'')).join('\n');
 outputs.set('site.html',Buffer.from(html));
-const manifest={version:14,runtime_revision:15,entry:'site.html',view_count:views.length,model_count:modelProof.length,
+const manifest={version:14,runtime_revision:15,appearance_revision:18,entry:'site.html',view_count:views.length,model_count:modelProof.length,
  html_bytes:Buffer.byteLength(html),html_sha256:hash(Buffer.from(html)),bundle_output:bundleOutput,bundle_sha256:hash(bundleBytes),
  offline_html_sha256:hash(fs.readFileSync(inputPath('index.html'))),
  core_viewer_sha256:hash(fs.readFileSync(inputPath('src/viewer.js'))),
@@ -130,7 +132,9 @@ const manifest={version:14,runtime_revision:15,entry:'site.html',view_count:view
  source_models:'unchanged Sculta GLBs; gzip payloads verified byte-for-byte',
  source_cameras:'unchanged core views initializer; network I/O, keyboard handling and tour-start ownership differ',
  runtime_integrity:'Compressed and decoded SHA-256 checked before parsing; bounded body size and 20000ms request deadline; failed requests permit retry',
- png_origin:'original verified actual-camera PNGs, not newly captured network-entry pixels',models:modelProof,pngs:pngProof};
+ png_origin:'actual-camera PNGs recaptured from the current offline daylight viewer; GPU-dependent pixels',
+ appearance_source_sha256:hash(fs.readFileSync(inputPath('src/visual-lighting.mjs'))),
+ display_sources:camera.display_sources,models:modelProof,pngs:pngProof};
 manifest.historical_companion={entry:legacy.manifest.entry,manifest:'history/web-assets/manifest.json',view_count:34,archive_sha256:legacy.manifest.archive_sha256};
 outputs.set('web-assets/manifest.json',Buffer.from(JSON.stringify(manifest,null,2)+'\n'));
 if(process.argv.includes('--check')){

@@ -201,3 +201,13 @@ npm run audit:geometry -- Campus Block Gym Gallery Dining Dorm FourStairs Office
 全部相交条目初始为 `unreviewed`，group分布仅供定位，不自动豁免树木、地基或同组构件。`CONTACT_CHECK_INCOMPLETE` 原样保留；lint未报相交不等于全校零穿墙。后续几何修改仍须Sculta精确clearance、相关路线/实走、独立GLB和对应相机PNG复验。Block等独立源不能由Campus的报告代替。
 
 本轮51/51独立模型严格复导字节一致；Campus413、Block420、Dining78条提示全部具名映射，数量不相加成全校实体碰撞数。Gym、Gallery、FourStairs本轮lint未报相交，但各自其他提示及接触图覆盖限制仍保留。完整各模型统计与重点模型逐条证据见 `src/verification-model16`。35项受控测试包括实际Sculta小场景、单实例ID、过期源/GLB/清单、重复配对及非法参数；不冒称穷举未知语法。
+
+## 视效18的修改与补图契约
+
+`src/visual-lighting.mjs`只控制显示，不改Sculta模型和材料颜色/透明度。程序化天空不是现场HDR；原始光照仍可切换。仅近景投影，透明玻璃不作为不透明遮挡物。不要为消除告警挪楼、修改路线或隐藏构件。
+
+修改viewer、光照模块或template后，先 `npm run prepare:capture`，再用 `src/camera14/capture.py`对 `.rebuild-check/bootstrap.html`在新目录采集全部机位。禁止用模型名共用图片、拿预设图冒充新机位或修改旧图片SHA来掩盖过期。完成后同步75张PNG和两份camera-map，并把三份实际显示源SHA记录在映射的 `display_sources` 中。映射的输入路径仅保留仓库相对路径，公开前清理私人路径和原始浏览器输出。
+
+再运行 `npm run build`、`npm run build:online`、`npm run check:cameras`、`npm run check:visual`、`npm run check:visual:browser`和原网络回归。更新当前 `reproducibility.json` HTML SHA，不能把旧版完整清洁复建证据变成此次已执行的证明；旧记录保留在 `historical_verification_v14`。当前模型和历史文件未改仍须逐字节核实。
+
+机位图的像素来源是当前离线viewer；网络注入的请求、键盘和面板模块另有回归，不声称PNG都从公网再次采集。性能数据只描述本机提交耗时和主绘制次数，不拿它当GPU帧率。具体证据与限制见 `src/verification-visual18`。

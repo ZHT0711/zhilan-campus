@@ -1,0 +1,104 @@
+{
+  "passed": true,
+  "runtime_revision": 15,
+  "scope": "Headless Chromium on temporary loopback HTTP",
+  "limits": {
+    "navigation_s": 50,
+    "ready_s": 26,
+    "scenario_s": 300,
+    "runtime_request_ms": 20000
+  },
+  "entry_sha256": "a5431b7acfa4002a2982dca46fb897dd2b0b4f37e81bdfca75c74efd341401b7",
+  "bundle_sha256": "5c12b71e38422a4375ca15b0ad54079decb8a7255ea6d6010a56e37a76a0470b",
+  "cases": [
+    {
+      "name": "rapid tour ownership",
+      "passed": true,
+      "seconds": 5.118,
+      "starts": [
+        {
+          "clicks": 1,
+          "tour": "playing",
+          "queue_size": 2,
+          "duplicate_callback_count": 1
+        },
+        {
+          "clicks": 2,
+          "tour": "playing",
+          "queue_size": 2,
+          "duplicate_callback_count": 1
+        },
+        {
+          "clicks": 5,
+          "tour": "playing",
+          "queue_size": 2,
+          "duplicate_callback_count": 1
+        }
+      ]
+    },
+    {
+      "name": "changed gzip rejected",
+      "passed": true,
+      "seconds": 0.262,
+      "load_error": "Model gzip checksum mismatch",
+      "download_preserved": true,
+      "parsed_changed_model": false
+    },
+    {
+      "name": "changed raw GLB rejected",
+      "passed": true,
+      "seconds": 0.26,
+      "load_error": "Model GLB checksum mismatch",
+      "download_preserved": true,
+      "parsed_changed_model": false
+    },
+    {
+      "name": "HTTP failure retry",
+      "passed": true,
+      "seconds": 0.591,
+      "retry_source_sha256": "a62f48a72f12e37310339faf39892bc47dceff5d391f6b37c74f2f555f98642f",
+      "fallback_cleared": true
+    },
+    {
+      "name": "actual 20-second deadline and retry",
+      "passed": true,
+      "seconds": 20.376,
+      "actual_timeout_s": 19.999,
+      "retry_passed": true
+    },
+    {
+      "name": "missing view PNG fallback",
+      "passed": true,
+      "seconds": 0.217,
+      "explicit_state": "preset-fallback",
+      "matched_retry": true
+    },
+    {
+      "name": "both PNGs missing and retry",
+      "passed": true,
+      "seconds": 0.217,
+      "explicit_state": "unavailable",
+      "matched_retry": true
+    },
+    {
+      "name": "switch while old model loads",
+      "passed": true,
+      "seconds": 0.559,
+      "selected": 6,
+      "rendered_model": "Route",
+      "stale_selection_discarded": true
+    },
+    {
+      "name": "keyboard behavior",
+      "passed": true,
+      "seconds": 2.079,
+      "modified_and_prevented_ignored": true,
+      "editable_input_preserved": true,
+      "button_space_and_escape_passed": true,
+      "floor_select_escape_exits_tour": true
+    }
+  ],
+  "failures": [],
+  "page_errors": [],
+  "protected_unchanged": true
+}

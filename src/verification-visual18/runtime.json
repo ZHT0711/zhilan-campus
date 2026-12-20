@@ -1,0 +1,357 @@
+{
+  "passed": true,
+  "cases": [
+    "lighting daylight",
+    "1 bounded 1024 shadow map",
+    "lighting daylight",
+    "1 daylight camera unchanged",
+    "lighting original",
+    "1 original camera unchanged",
+    "1 original disables shadows",
+    "lighting original",
+    "lighting daylight",
+    "lighting original",
+    "lighting daylight",
+    "lighting original",
+    "lighting daylight",
+    "1 bounded fresh shadow draw overhead",
+    "lighting original",
+    "1 original exact baseline pixels",
+    "lighting daylight",
+    "lighting daylight",
+    "8 bounded 1024 shadow map",
+    "lighting daylight",
+    "8 daylight camera unchanged",
+    "lighting original",
+    "8 original camera unchanged",
+    "8 original disables shadows",
+    "lighting original",
+    "lighting daylight",
+    "lighting original",
+    "lighting daylight",
+    "lighting original",
+    "lighting daylight",
+    "8 bounded fresh shadow draw overhead",
+    "lighting original",
+    "8 original exact baseline pixels",
+    "lighting daylight",
+    "lighting daylight",
+    "17 bounded 1024 shadow map",
+    "lighting daylight",
+    "17 daylight camera unchanged",
+    "lighting original",
+    "17 original camera unchanged",
+    "17 original disables shadows",
+    "lighting original",
+    "lighting daylight",
+    "lighting original",
+    "lighting daylight",
+    "lighting original",
+    "lighting daylight",
+    "17 bounded fresh shadow draw overhead",
+    "lighting original",
+    "17 original exact baseline pixels",
+    "lighting daylight",
+    "lighting daylight",
+    "54 bounded 1024 shadow map",
+    "lighting daylight",
+    "54 daylight camera unchanged",
+    "lighting original",
+    "54 original camera unchanged",
+    "54 original disables shadows",
+    "lighting original",
+    "lighting daylight",
+    "lighting original",
+    "lighting daylight",
+    "lighting original",
+    "lighting daylight",
+    "54 bounded fresh shadow draw overhead",
+    "lighting original",
+    "54 original exact baseline pixels",
+    "lighting daylight",
+    "lighting daylight",
+    "55 bounded 1024 shadow map",
+    "lighting daylight",
+    "55 daylight camera unchanged",
+    "lighting original",
+    "55 original camera unchanged",
+    "55 original disables shadows",
+    "lighting original",
+    "lighting daylight",
+    "lighting original",
+    "lighting daylight",
+    "lighting original",
+    "lighting daylight",
+    "55 bounded fresh shadow draw overhead",
+    "lighting original",
+    "55 original exact baseline pixels",
+    "lighting daylight",
+    "lighting daylight",
+    "56 bounded 1024 shadow map",
+    "lighting daylight",
+    "56 daylight camera unchanged",
+    "lighting original",
+    "56 original camera unchanged",
+    "56 original disables shadows",
+    "lighting original",
+    "lighting daylight",
+    "lighting original",
+    "lighting daylight",
+    "lighting original",
+    "lighting daylight",
+    "56 bounded fresh shadow draw overhead",
+    "lighting original",
+    "56 original exact baseline pixels",
+    "lighting daylight",
+    "lighting daylight",
+    "65 bounded 1024 shadow map",
+    "lighting daylight",
+    "65 daylight camera unchanged",
+    "lighting original",
+    "65 original camera unchanged",
+    "65 original disables shadows",
+    "lighting original",
+    "lighting daylight",
+    "lighting original",
+    "lighting daylight",
+    "lighting original",
+    "lighting daylight",
+    "65 bounded fresh shadow draw overhead",
+    "lighting original",
+    "65 original exact baseline pixels",
+    "lighting daylight",
+    "gym transparent instancing still sorted",
+    "distant overview disables shadows",
+    "current GLB download name",
+    "download exact Sculta bytes",
+    "route floor 0 renders",
+    "route floor 0 finite camera",
+    "route floor 1 renders",
+    "route floor 1 finite camera",
+    "route floor 2 renders",
+    "route floor 2 finite camera",
+    "route floor 3 renders",
+    "route floor 3 finite camera",
+    "route floor 4 renders",
+    "route floor 4 finite camera",
+    "route floor 5 renders",
+    "route floor 5 finite camera",
+    "route floor 6 renders",
+    "route floor 6 finite camera",
+    "festival layer remains hideable",
+    "390 light switch accessible",
+    "390 no horizontal overflow",
+    "768 light switch accessible",
+    "768 no horizontal overflow",
+    "1440 light switch accessible",
+    "1440 no horizontal overflow",
+    "no page errors"
+  ],
+  "performance": [
+    {
+      "index": 1,
+      "daylight": {
+        "median_render_submit_ms": 3.7,
+        "max_render_submit_ms": 5.1,
+        "draw_calls": 752,
+        "shadow_cache": "steady-state, no scene/camera-target change"
+      },
+      "original": {
+        "median_render_submit_ms": 3.4,
+        "max_render_submit_ms": 3.8,
+        "draw_calls": 752,
+        "shadow_cache": "steady-state, no scene/camera-target change"
+      },
+      "fresh_shadow_updates": [
+        {
+          "render_submit_ms": 7.7,
+          "draw_calls": 752
+        },
+        {
+          "render_submit_ms": 3.8,
+          "draw_calls": 752
+        },
+        {
+          "render_submit_ms": 3.9,
+          "draw_calls": 752
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "daylight": {
+        "median_render_submit_ms": 8.55,
+        "max_render_submit_ms": 9.5,
+        "draw_calls": 1252,
+        "shadow_cache": "steady-state, no scene/camera-target change"
+      },
+      "original": {
+        "median_render_submit_ms": 7.25,
+        "max_render_submit_ms": 7.9,
+        "draw_calls": 1252,
+        "shadow_cache": "steady-state, no scene/camera-target change"
+      },
+      "fresh_shadow_updates": [
+        {
+          "render_submit_ms": 7.5,
+          "draw_calls": 1252
+        },
+        {
+          "render_submit_ms": 9.3,
+          "draw_calls": 1252
+        },
+        {
+          "render_submit_ms": 7.6,
+          "draw_calls": 1252
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "daylight": {
+        "median_render_submit_ms": 7.199999999999999,
+        "max_render_submit_ms": 8.7,
+        "draw_calls": 942,
+        "shadow_cache": "steady-state, no scene/camera-target change"
+      },
+      "original": {
+        "median_render_submit_ms": 6.55,
+        "max_render_submit_ms": 7.5,
+        "draw_calls": 942,
+        "shadow_cache": "steady-state, no scene/camera-target change"
+      },
+      "fresh_shadow_updates": [
+        {
+          "render_submit_ms": 12.7,
+          "draw_calls": 942
+        },
+        {
+          "render_submit_ms": 6.2,
+          "draw_calls": 942
+        },
+        {
+          "render_submit_ms": 6.3,
+          "draw_calls": 942
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "daylight": {
+        "median_render_submit_ms": 1.7,
+        "max_render_submit_ms": 2.0,
+        "draw_calls": 170,
+        "shadow_cache": "steady-state, no scene/camera-target change"
+      },
+      "original": {
+        "median_render_submit_ms": 1.5,
+        "max_render_submit_ms": 1.8,
+        "draw_calls": 170,
+        "shadow_cache": "steady-state, no scene/camera-target change"
+      },
+      "fresh_shadow_updates": [
+        {
+          "render_submit_ms": 2.6,
+          "draw_calls": 170
+        },
+        {
+          "render_submit_ms": 1.7,
+          "draw_calls": 170
+        },
+        {
+          "render_submit_ms": 1.7,
+          "draw_calls": 170
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "daylight": {
+        "median_render_submit_ms": 6.6,
+        "max_render_submit_ms": 7.4,
+        "draw_calls": 832,
+        "shadow_cache": "steady-state, no scene/camera-target change"
+      },
+      "original": {
+        "median_render_submit_ms": 5.8,
+        "max_render_submit_ms": 6.2,
+        "draw_calls": 832,
+        "shadow_cache": "steady-state, no scene/camera-target change"
+      },
+      "fresh_shadow_updates": [
+        {
+          "render_submit_ms": 6.4,
+          "draw_calls": 832
+        },
+        {
+          "render_submit_ms": 6.2,
+          "draw_calls": 832
+        },
+        {
+          "render_submit_ms": 6.7,
+          "draw_calls": 832
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "daylight": {
+        "median_render_submit_ms": 5.8,
+        "max_render_submit_ms": 6.1,
+        "draw_calls": 817,
+        "shadow_cache": "steady-state, no scene/camera-target change"
+      },
+      "original": {
+        "median_render_submit_ms": 5.45,
+        "max_render_submit_ms": 5.7,
+        "draw_calls": 817,
+        "shadow_cache": "steady-state, no scene/camera-target change"
+      },
+      "fresh_shadow_updates": [
+        {
+          "render_submit_ms": 14.3,
+          "draw_calls": 817
+        },
+        {
+          "render_submit_ms": 6.7,
+          "draw_calls": 817
+        },
+        {
+          "render_submit_ms": 11.4,
+          "draw_calls": 817
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "daylight": {
+        "median_render_submit_ms": 13.8,
+        "max_render_submit_ms": 14.4,
+        "draw_calls": 2063,
+        "shadow_cache": "steady-state, no scene/camera-target change"
+      },
+      "original": {
+        "median_render_submit_ms": 11.85,
+        "max_render_submit_ms": 15.9,
+        "draw_calls": 2063,
+        "shadow_cache": "steady-state, no scene/camera-target change"
+      },
+      "fresh_shadow_updates": [
+        {
+          "render_submit_ms": 13.2,
+          "draw_calls": 2063
+        },
+        {
+          "render_submit_ms": 12.8,
+          "draw_calls": 2063
+        },
+        {
+          "render_submit_ms": 17.5,
+          "draw_calls": 2063
+        }
+      ]
+    }
+  ],
+  "page_errors": [],
+  "timing_scope": "CPU/driver render-submit duration and observed render requests; not measured GPU FPS"
+}

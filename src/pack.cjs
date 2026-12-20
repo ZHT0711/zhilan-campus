@@ -15,6 +15,8 @@ const viewCount=vm.runInNewContext(viewArray[1],{__roofcam__:JSON.parse(fs.readF
 if(process.env.ZHILAN_BOOTSTRAP!=='1'&&fs.existsSync(captureMap)){
  const map=JSON.parse(fs.readFileSync(captureMap,'utf8')),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
  if(!map.complete||map.view_count!==viewCount||map.captures.length!==viewCount)throw Error('Incomplete camera captures');
+ const normalizedJS=js.replace(/\r\n/g,'\n').split('\n').map(s=>s.replace(/[ \t]+$/,'')).join('\n').trim();
+ if(hash(Buffer.from(normalizedJS))!==map.input_viewer_bundle_sha256)throw Error('Display changed; regenerate actual-camera captures');
  for(const r of map.captures){
   if(path.basename(r.output)!==r.output||r.index<0||r.index>=viewCount||viewpics[r.index])throw Error('Invalid camera mapping');
   const b=fs.readFileSync(path.join(captureDir,r.output));

@@ -1,0 +1,21 @@
+{
+  "version": 14,
+  "full": false,
+  "model_count": 51,
+  "preview_count": 48,
+  "view_count": 75,
+  "html_byte_exact": true,
+  "html_sha256": "f51e100e08dd64351ab9d8d3c3e14edb830b0078019eb9d4c0e6de1b5db42286",
+  "historical_versions": [
+    12,
+    13
+  ],
+  "current_routes": {
+    "objects": 71621,
+    "queries": 10413,
+    "paths": 500,
+    "walk": 1680,
+    "floor": 7374,
+    "errors": []
+  }
+}

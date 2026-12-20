@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "text_files": 378,
+  "glb_metadata": 67,
+  "png_files": 150,
+  "png_readable_chunks": 0,
+  "embedded_resources": 409,
+  "compressed_resources": 24,
+  "scope": "Public tree text plus readable PNG/GLB, decoded gzip GLBs and inline HTML resources",
+  "limitations": "Pattern-based inspection; not a guarantee against unknown encodings or sensitive information visible in pixels"
+}
